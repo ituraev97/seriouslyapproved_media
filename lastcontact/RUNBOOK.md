@@ -130,7 +130,7 @@ Scripts assume episode work dir /home/claude/av/mia and web dir /home/claude/av/
 ## 3D aircraft models (added 2026-11-17, owner request: more realistic 3D)
 - Real CC BY 4.0 models from Sketchfab are on the orphan branch `lc-models` of this repo:
   `git clone --depth 1 --branch lc-models https://github.com/ituraev97/seriouslyapproved_media /home/claude/lc-models`
-  Types: b767, b767_detail, learjet45, learjet55, b737, b737_800, a320, b777, crj900, citationx, c172, sr22 (`<type>/model.glb`, credits in CREDITS.json).
+  Types: b767, b767_detail, learjet45, learjet55, b737, b737_800, a320, b777, crj900, citationx, c172, sr22, md11 (FedEx), md11_ups (UPS MD-11F), a300 (American A300-600R), a300_blank, b747 (Air France 747-400), b747_8 (Air China 747-8I), b757 (DHL 757-200PF), b757_pax (Delta), dc10 (FedEx DC-10-30F), atr72, atr42, a330, a350, b787, b787_b, a220, a220_b, dash8 (Q400), dash8_b, pc12, robinson_r66 (`<type>/model.glb`, credits + livery, paintable material names, nose axis and scale-to-metres in CREDITS.json). No license-clean model found (2026-11-29): E170/E175/E190, King Air, MU-2, R44/Bell 407.
 - Render speed (2026-11-20): SwiftShader on 2 cores ≈ 0.7 s/frame for 3D with HDRI env; never run other heavy jobs (music synth, x264) in parallel with build.py browser. Background jobs die when a turn ends — run long encodes in the foreground (timeout ≤ 600 s).
 - Load with three.js GLTFLoader instead of the procedural airplane; normalise scale from the bounding box to the real length of the type.
 - Lighting: HDRI from Poly Haven (CC0), e.g. `kloofendal_48d_partly_cloudy_puresky` 2k
