@@ -83,6 +83,11 @@ Engine: Chatterbox **Turbo** on the office PC / relay since 2026-11-28 (≈4.5×
 - Acronyms: letters with hyphens when spelled (`F-B-I`), as a word only if people say it as a word (NASA).
 - Check the Whisper QA report: any line with similarity < 0.86 or a misread name is re-voiced before rendering.
 
+## Last video — measured automatically (2026-11-29)
+"Jazz 646 at LaGuardia: What the NTSB Has Found So Far (CRJ-900)": FIX in the next episode:
+- frozen picture 26% of the runtime (limit 10%), longest 19 s
+- served at 1080p max (1105 kbit/s) — upload the 1440p master (deliver.py)
+
 ## This channel
 - MEASURED 2026-11-29 on your latest long video: 26% of the runtime was a frozen picture (24 pieces, up to 19 s), one cut every 16.6 s. Next episode: a new picture or a camera move at least every 4–6 s (3D reconstruction angles, charts, real photos with moves), no still held > 4 s.
 - VARIETY FIX (audit 2026-11-28): every episode 007–011 opens with ~40 s of the same white 3D plane + "<Date>. <time>, <place>." and the same title/how/status cards (RUNBOOK §structure) → second 0 = a real NTSB clip or photo of THIS flight, 3D cold open ≤ 15 s, the first line must not start with a date. Thumbnails: all 6 = the same "ntsb" template (tools/thumbkit/STYLE.md) — rotate 3 (ntsb / evidence document / real photo solo), never a white 3D plane two episodes running. Music 004–007 = the same synth bed → tools/cinema library, seed by episode number, used_music.json. NO REMAKES (owner 2026-11-28): only new cases; when nothing fresh, a mysterious/unexplained NOT worn-out aviation story. 3D aircraft = correct type + the operator’s real livery (UPS story = UPS plane), never a plain white model; otherwise real photos/footage.
