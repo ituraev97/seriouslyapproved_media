@@ -22,7 +22,13 @@
   "007-usairways1549-hudson-2009": {
    "ep": "009",
    "share_percent": 59.0,
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "old_video": {
+    "id": "ZyAXPnBqvl0",
+    "status": "unlisted",
+    "date": "2026-11-28",
+    "by": "owner request"
+   }
   }
  }
 }
