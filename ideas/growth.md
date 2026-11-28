@@ -33,6 +33,7 @@ Audit of the last 4 long videos per channel found the same problem everywhere: o
 - A clip/still used in any of the previous 5 episodes: ≤ 10 s in the new one. Generic stock (Capitol, courthouse, aircraft, city skyline, military jets): ≤ 20 s per video in total.
 - The same document page/photo at most twice per video — show the next page, a different crop of a different line, or another document.
 - Graphics: no card type more than ~12 times or 8% of runtime; nothing holds still > 6 s.
+- IN-SCENE HANDLE (owner 2026-11-29: "just write our YouTube user"): in 3D/composited scenes with a natural surface for signage — airport billboard, hangar wall, terminal screen, ground vehicle, building sign, a TV in the background — put THIS channel's YouTube @handle (listed under "This channel") as if it were a real ad: correct perspective, lighting and wear, readable at phone size for 1–3 s, about once per 3–5 minutes. NEVER on the aircraft/vehicle/person/document the story is about, never on evidence, never in a way that looks like part of the real event.
 - SUPER-REALISTIC (owner 2026-11-28): every 3D model / AI picture must show THE specific thing — correct model/type and its real markings (airline livery and logo, ship name and hull number, police/army insignia, company branding, the real building). A UPS crash shows a UPS MD-11, not a white airliner. Generic white/placeholder models are banned; if it cannot be made convincingly, use real photos or footage instead.
 **Sound:** never generate the music bed in code (fixed chords/seed = the same track every episode). Use `tools/cinema/library/music_*` (6 moods × several tracks), choose by mood, and keep `used_music.json`: a track used in the last 4 episodes of this channel is not used again.
 **Packaging and structure:**
@@ -65,6 +66,7 @@ Engine: Chatterbox **Turbo** on the office PC / relay since 2026-11-28 (≈4.5×
 - Fresh incidents first: crashes ≤ 7 days old with an NTSB preliminary are what the niche watches now (competitors 0.3–2 M views); evergreen classics second.
 - Thumbnails: the aircraft at the critical moment + a RED CIRCLE on the failure point + 2–4 words or a plain question ('WHAT HAPPENED?'). Less HUD/telemetry text — it is unreadable on a phone.
 - MONETIZATION PUSH: channel is 4 weeks old; first goal 1,000 subs via Shorts (1–2/day, best-first by the HOOK scorecard), each Short linked to its long.
+- IN-SCENE HANDLE: this channel's YouTube handle is @lastcontactfiles — use exactly this text for in-scene signage (see Variety & promise).
 
 ## Voice
 - This channel's voice: Chatterbox Turbo, relay voice "lc" (=lc_a), calm male; Kokoro fallback ONLY this blend: am_echo:0.6+am_liam:0.4. Do not use any other channel's voice.

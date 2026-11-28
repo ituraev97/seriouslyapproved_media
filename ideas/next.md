@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-28
+# Ideas for today — 2026-11-29
 
 Written automatically by the analytics dashboard. Verdict: Shorts держатся (16 за неделю, медиана 151, лучшие 432–704), а 5 long за неделю дают медиану 24. Свежий R1ZjT-Su1lg (UPS 2976) — 3 просмотра. В нише сейчас взлетают Learjet и Cessna в Миссисипи.
 
