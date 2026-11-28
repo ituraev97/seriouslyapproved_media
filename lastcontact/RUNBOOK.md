@@ -1,6 +1,9 @@
 # LAST CONTACT — production runbook (episode = 15-min long video + Shorts + TikToks)
 
 > **LATEST OWNER DECISIONS — read first, they override older sections below (2026-11-24)**
+> - **NO REMAKES (owner 2026-11-28: "why remake? make new videos").** The remake queue in `lastcontact/remakes.json` is cancelled — every long run makes a NEW case. Never re-upload a published case.
+> - **TOPICS (owner 2026-11-28):** fresh NTSB cases first. When nothing fresh has official material, take a MYSTERIOUS / unexplained aviation story that is NOT worn out: disappearances, never-solved crashes, strange final transmissions, ghost flights, bizarre near-misses — U.S. or worldwide, with an official report (NTSB, BEA, AAIB, ATSB, TSB, ICAO) or solid archival sources. Before choosing, search YouTube for the case: if big channels already have several videos > 500k views on it (MH370, Payne Stewart, Tenerife, Air France 447, Germanwings…), skip it unless we have a genuinely new official angle. Facts rules unchanged: no speculation presented as fact, open questions phrased as questions.
+> - **SUPER-REALISTIC AIRCRAFT (owner 2026-11-28: "white 3D models are not OK — if it is about the UPS plane, show the UPS plane"):** the aircraft on screen must be THE aircraft: correct type AND the operator's real livery (colours, cheatline, tail logo, titles, registration from the report) — see "3D aircraft models → Liveries". If the exact type or livery cannot be made convincingly, use REAL photos/footage of that aircraft/type instead of 3D. Plain white or "clean" generic models are banned. 3D cold open ≤ 15 s; second 0 = a real clip or photo of THIS flight/aircraft.
 > - Thumbnails v6 (section "Thumbnails v6" near the end): thumb_A and thumb_B are made with `tools/thumbkit/thumbkit.py` + AI pictures from `tools/img_client.py` (request them at the START of the run); only thumb_C uses this channel's old generator. Every run must at least request the AI pictures; if they do not arrive in time, say so in the report.
 > - EMOTION FIRST: every thumbnail shows a strong emotion (rage, shock, fear, disbelief) — never a calm face; the AI may only re-light a real face, never change it.
 > - Promise rule + subtitles + minimal bleeps (section "Promise, clips & subtitles" at the end).
@@ -78,7 +81,7 @@ Tools: `tools/lc_voice.py` (wraps `tools/tts_client.py`; read both docstrings). 
 1. Freshest U.S. accident/incident WITH official material: NTSB investigation pages (ntsb.gov/investigations), NTSB press releases/investigative updates, preliminary reports (ntsb.gov/investigations/Documents/<ID> Prelim.pdf), CAROL/docket (data.ntsb.gov), FAA statements (faa.gov/newsroom/statements/accident_incidents).
 2. Demand check: `claude/yt_research.py` (YouTube Data API key in `claude/youtube-api-key.md`), last 7–30 days.
 3. No repeats: `lastcontact/used_cases.json`. A big case may get a follow-up ("NTSB update") when new official info appears.
-4. Fallback on quiet days: well-known U.S. accidents with NTSB FINAL reports (docket photos, CVR transcripts as text).
+4. Fallback on quiet days (owner 2026-11-28): a mysterious / unexplained, NOT worn-out aviation story (see LATEST OWNER DECISIONS → TOPICS) with an official final report or solid archival sources. Never a remake of our own published case.
 
 ## Rules (mandatory)
 - Facts only from official sources; media only as "according to". Every number in sources.md. "Preliminary" until final report. Never state or imply cause/blame before the NTSB final report; open questions phrased as questions.
@@ -132,7 +135,7 @@ Scripts assume episode work dir /home/claude/av/mia and web dir /home/claude/av/
 - Load with three.js GLTFLoader instead of the procedural airplane; normalise scale from the bounding box to the real length of the type.
 - Lighting: HDRI from Poly Haven (CC0), e.g. `kloofendal_48d_partly_cloudy_puresky` 2k
   (`curl -A "Mozilla/5.0" https://api.polyhaven.com/files/<id>` → hdri.2k.hdr.url), RGBELoader, ACES tone mapping, shadows on.
-- Liveries: NEVER show airline/company logos. Use "clean" mode (remove base-color maps, paint #eceef0) unless the model is already plain white (b767, citationx).
+- Liveries (owner 2026-11-28 — REPLACES the old "never show logos / clean white" rule): paint the operator's REAL livery on the model. Build the texture per episode: base colour + cheatline/belly colours on the right materials, the tail logo and the fuselage titles drawn as decal textures (canvas/PIL from a traced vector or a cut-out of a real photo of that airframe — Wikimedia Commons / NTSB docket / airline press photos, credit the source), the registration (N-number from the report) on the rear fuselage and wings. Check a frame against a real photo of the aircraft before rendering the rest; if it does not read as that airline at phone size, do not use 3D for that shot — use the real photo/footage. Correct TYPE matters as much as livery: MD-11 ≠ 767, A300 ≠ A320. Missing type → see next line, and list it in `lastcontact/models_wanted.md` (type + why) so the owner's PC can fetch it.
 - If a new type is needed: search Sketchfab API (downloadable=true, license CC Attribution or CC0, no NonCommercial/NoDerivs);
   download needs the owner's Sketchfab API token — it is NOT stored anywhere; if no model fits, use the closest type and say "illustrative model" on screen.
 - Description must credit every model used: "3D model: <title> by <author> (Sketchfab), CC BY 4.0, <url>".
