@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-29
+# Ideas for today — 2026-11-30
 
 Written automatically by the analytics dashboard. Verdict: Медиана Shorts — 156, лучшие 498–703 (TUv0SBHPpzU — 703, score 4,51). Long Jazz 646 1v-9NupH9CA — 118 за 7 ч (hot 5,9), лучший long недели; остальные long — 4–28.
 
