@@ -1,45 +1,45 @@
 # Ideas for today — 2026-11-29
 
-Written automatically by the analytics dashboard. Verdict: Shorts держатся (16 за неделю, медиана 151, лучшие 432–704), а 5 long за неделю дают медиану 24. Свежий R1ZjT-Su1lg (UPS 2976) — 3 просмотра. В нише сейчас взлетают Learjet и Cessna в Миссисипи.
+Written automatically by the analytics dashboard. Verdict: Медиана Shorts — 156, лучшие 498–703 (TUv0SBHPpzU — 703, score 4,51). Long Jazz 646 1v-9NupH9CA — 118 за 7 ч (hot 5,9), лучший long недели; остальные long — 4–28.
 
 ## 20261128-lastcontact-2 · P1 · long
 **Florida Learjet 60: Every Fact the NTSB Has Released So Far, in 3D**
 
-Why: Брейкаут Airborne Aviation vSwCjYSmwyM «The Learjet Mystery SOLVED?» — 303 364 за 38 ч (outlier 144.8), там же kwqC-pBtntM (outlier 10.4). Наш auG5vaqY4kI — лучший long канала (42).
-Evidence: https://youtu.be/vSwCjYSmwyM, https://youtu.be/kwqC-pBtntM, https://youtu.be/auG5vaqY4kI
+Why: Это главный поисковый запрос канала: «learjet 60» (51) и «learjet 60 crash» (40). Прорыв ≤72 ч: Airborne Aviation vSwCjYSmwyM «The Learjet Mystery SOLVED?» — outlier 48,17, 337 тыс.; zMr8CllL-eI — outlier 28,18.
+Evidence: https://youtu.be/vSwCjYSmwyM, https://youtu.be/zMr8CllL-eI, https://youtu.be/RJl7SoKny-A
 
-## 20261128-lastcontact-2 · P1 · short
+## 20261129-lastcontact-2 · P1 · short
 **Cessna 210 Off Mississippi: What Investigators Have Confirmed So Far #shorts**
 
-Why: Самый горячий брейкаут ниши: TALEYE M6Gh8Sf5iJk — 52 143 (outlier 244.5), AP Way mxmC_V-6HtY — outlier 62.7, Rewynd3D 6g1I3mMGiVU — outlier 23.1. Новость Guardian 25.11.
-Evidence: https://youtu.be/M6Gh8Sf5iJk, https://youtu.be/mxmC_V-6HtY, https://youtu.be/6g1I3mMGiVU
+Why: Новости ≤72 ч: Bradenton Herald 28.11 — «Cause of Fort Myers family's fatal plane crash remains unknown», People 27.11 — предупреждение диспетчера. Прорыв: Rewynd3D 6g1I3mMGiVU — outlier 24,68, 14 тыс.
+Evidence: https://youtu.be/6g1I3mMGiVU
 
-## 20261128-lastcontact-1 · P2 · short
-**Florida Learjet 60: Why Were Tail Pieces Found Miles Away? (NTSB Facts) #shorts**
+## 20261128-lastcontact-3 · P2 · short
+**27,000 Feet in About a Minute: What the Learjet 60 Flight Data Shows #shorts**
 
-Why: Short Rewynd3D BUKj_u5cSNQ по Learjet — outlier 13.9 за 16 ч; наш Learjet-Short RfCPQX8hFuw — 470.
-Evidence: https://youtu.be/BUKj_u5cSNQ, https://youtu.be/RfCPQX8hFuw
+Why: Прорыв ≤72 ч: Airborne Aviation vSwCjYSmwyM «The Instruments Ran Out Of Numbers» — outlier 48; Rewynd3D 8wjp7eRKng0 (Learjet, Short) — outlier 12,68. Плюс запрос «learjet 60» (51).
+Evidence: https://youtu.be/vSwCjYSmwyM, https://youtu.be/8wjp7eRKng0
 
-## 20261128-lastcontact-4 · P2 · short
-**Miami MD-11 Runway Overrun: The Last 56 Seconds in NTSB Data #shorts**
+## 20261129-lastcontact-4 · P2 · short
+**A 5.0 Earthquake Hit LAX During Landings. Why Pilots Went Around #shorts**
 
-Why: Свежий брейкаут TALEYE MgK12x7VXMM «The Last 56 Seconds of the Miami FedEx MD-11…» — outlier 42.5 за 8 ч.
-Evidence: https://youtu.be/MgK12x7VXMM
+Why: Прорыв ≤72 ч: TALEYE xJhxcXvQ7Z4 «'Go Around!' – The Moment a 5.0 Earthquake Hit LAX» — outlier 133,76 за 4 ч; землетрясение 5.0 в Калифорнии есть в трендах Google.
+Evidence: https://youtu.be/xJhxcXvQ7Z4, https://youtu.be/E_xdLdY3ZuQ
 
-## 20261128-lastcontact-4 · P3 · short
-**Aloha 243: The Roof Tore Off at 24,000 Feet — and the 737 Landed (NTSB) #shorts**
+## 20261128-lastcontact-5 · P3 · long
+**Aloha 243: How a 737 Lost Its Roof and Still Landed — What the NTSB Found**
 
-Why: Тот же тип истории «катастрофа, но выжили», что у TUv0SBHPpzU (704) и 5Vn-2Dw41_s (583). Есть финальный отчёт NTSB.
-Evidence: https://youtu.be/TUv0SBHPpzU, https://youtu.be/5Vn-2Dw41_s
+Why: Evergreen с финальным отчётом NTSB для графика 4 long в неделю. Формат «известный рейс + цифра выживших» дал TUv0SBHPpzU 703 (score 4,51).
+Evidence: https://youtu.be/TUv0SBHPpzU
 
 ## What works on this channel now
-- Shorts «выжили вопреки» с цифрой: TUv0SBHPpzU «307 On Board, 99% Survived — Asiana 214» — 704, 5Vn-2Dw41_s «Southwest 1380… 32,648 ft» — 583
-- Shorts-вопрос: VtCc-fDFYVo «Why Weren't the Geese That Hit Flight 1549 Local?» — 498
-- Learjet 60: RfCPQX8hFuw — 470, лучший long auG5vaqY4kI — 42
+- 1v-9NupH9CA «Jazz 646 at LaGuardia: What the NTSB Has Found So Far (CRJ-900)» — 118 за 6,8 ч, hot 5,9, vph 29.
+- TUv0SBHPpzU «307 On Board, 99% Survived — Asiana 214» — 703 (4,51); 5Vn-2Dw41_s «Southwest 1380: Engine Failure at 32,648 ft» — 583 (3,74), AVP 65%.
+- Паттерн: свежее событие или известный рейс плюс точная цифра (32,648 ft, 307 on board) плюс «NTSB» в заголовке.
 
 ## What does not work
-- Long с хвостом «What the NTSB Found»: R1ZjT-Su1lg — 3, j8cbIEZbC5k — 12, oFxKJB0ANKQ — 12
-- Технические Shorts без вопроса: 3B21qqby0cg «Two White, Two Red…» — 31, dlrT03nJqMg «29 Feet» — 29
+- Shorts без цифры и с размытым хуком: dlrT03nJqMg «29 Feet: UPS 2976 Takeoff» — 31, gR7Y_Poy-JE «76 on board. 20 seconds» — 40, 3B21qqby0cg — 31.
+- Long по старым делам: R1ZjT-Su1lg (UPS 2976) — 4, j8cbIEZbC5k (SW1380) — 12. На cl8ekvhsgGk к 10% длительности осталось 39%, к 20% — 17%.
 
 ## Fix
-Убрать из заголовков long хвост «What the NTSB Found» (R1ZjT-Su1lg — 3) и перейти с 4 long в неделю на 1 long в 2 дня.
+Learjet 60 long (P1 со вчера) поставить первым в очередь: это главный поисковый запрос канала (51 + 40), а прорыв конкурента vSwCjYSmwyM ещё свежий.
