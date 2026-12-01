@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-01
+# Ideas for today — 2026-12-02
 
 Written automatically by the analytics dashboard. Verdict: Свежий инцидент работает: long 1v-9NupH9CA (Jazz 646, LaGuardia) — 135 просмотров, score 5,0 при медиане long 27, а Shorts держат медиану 156; Learjet 60 — главный поисковый запрос (51+40), но long по нему не вышел уже 4-й день.
 
