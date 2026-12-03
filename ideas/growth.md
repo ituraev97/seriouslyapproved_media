@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-02)
+# FIX FIRST — automatic health check of this channel (2026-12-03)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
