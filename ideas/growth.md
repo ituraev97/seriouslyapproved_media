@@ -2,6 +2,23 @@
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
+# DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
+Measured 2026-12-03 with the YouTube API: in our own niches, channels 1–3 months old with under 20k subscribers got 0.4–4.5 MILLION views
+on long videos this month, on the SAME topics we covered (Florida Learjet: theirs 4.5M, ours 54; Midway: 1.2M vs 131; NEOM: 370k vs 63).
+The niche and the topic are fine. We lose on the title, the thumbnail and speed. So:
+1. TOPIC: take it from the "PROVEN THIS MONTH" list at the end of this file (long videos of SMALL channels that won this month) or a clear
+   sibling of one (same event, same person, same kind of story). A topic with no proven sibling is not produced as a long video.
+   News-type topics (crash, arrest, verdict, game scandal): publish within 48 h of the event, 8–12 minutes. Late = skip.
+2. TITLE: human stakes in plain words, the way the winners write: "The Last 77 Seconds of ...", "... Was Even Worse Than We Thought",
+   "The Twins Who Sold Out El Chapo". FORBIDDEN in titles: agency names as the hook (NTSB, DOJ, DEA said/found), "So Far", "What X Has Said",
+   model codes in brackets "(CRJ-900)", case numbers, hedging. Accuracy stays in the VIDEO, not in the title. Never lie; simplify.
+3. THUMBNAIL: bright and colourful, readable at phone size, PEOPLE in it (a face, or people visible inside the plane/ship/cell),
+   one phrase of 2–3 words about the people ("9 ON BOARD", "NO WARNING"). FORBIDDEN: dark grey/black backgrounds, document or "REPORT"
+   badges, HUD/terminal text, a number nobody understands ("0.0%"), a frame from the video. Look at the winners thumbnails first
+   (https://i.ytimg.com/vi/<id>/mqdefault.jpg for ids in the list) and beat them in the same visual language.
+4. FIRST 30 SECONDS: open on the most dramatic moment and the open question; no channel intro, no source list, no "in this video".
+5. Shorts are trailers of the current long video (same event, title points to the long), not separate small topics.
+
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
 
@@ -154,3 +171,21 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 ## Voice
 - This channel's voice: Chatterbox Turbo, relay voice "lc" (=lc_a), calm male. Kokoro is retired (2026-11-29): if the relay is late, move the post, never voice with Kokoro.
 - Voice audit 2026-11-28: long narration too calm (pitch variation 3.2). Use tone "hype" for the emergency moments (engine failure, impact, the mayday call) on ~25% of paragraphs; keep context calm. Target 150–165 wpm, no pause > 0.6 s.
+
+## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
+views | minutes | channel (subs, channel age) | title | id
+- 4,499,852 | 8 min | TALEYE (4,520 subs, 2 mo) | The Last 77 Seconds of the Florida Learjet 60 Before The Crash | Szd5g7vt8R8
+- 2,765,055 | 10 min | reci (8,830 subs, 2 mo) | Learjet Crash Update:  It Wasn’t What We Thought | NHOOknJyAaE
+- 2,609,914 | 22 min | Rewynd3D (14,700 subs, 2 mo) | The Florida Learjet Crash: What Really Happened Inside The Cockpit? | lNA03U4litA
+- 1,946,109 | 10 min | Fault Lines Official (11,100 subs, 1 mo) | The Florida Learjet Crash Reconstructed in 3D: The Last 60 Seconds (New Details) | dcfldWqanJc
+- 1,616,846 | 11 min | BlackboxAnalyst (19,300 subs, 13 mo) | NTSB Found WORSE Evidence in Learjet 60 Crash Florida | PsnPEzm1CN8
+- 1,351,012 | 12 min | Reconstructed (25,400 subs, 2 mo) | How 9 People Died in the Florida Learjet Crash | r0GEWIvgeDc
+- 1,307,946 | 21 min | Flight Investigator (9,600 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
+- 1,243,820 | 18 min | Flight Investigator (9,600 subs, 2 mo) | The Florida Learjet Plane Crash Was Even Worse Than We Thought | qzvnnh4I0Kg
+- 1,201,728 | 9 min | Piston TV (919 subs, 12 mo) | The Florida Learjet’s History, Six Months Before the Crash | busucrp97L0
+- 992,900 | 19 min | AP Way (4,820 subs, 2 mo) | The REAL Cause of Deadly Learjet 60 Crash in Florida | vFsx0ioIi4g
+- 670,382 | 19 min | AP Way (4,820 subs, 2 mo) | The Last 68 Seconds of the Florida Learjet 60 Crash Rebuilt in 3D | cNtqWuChUFw
+- 664,695 | 28 min | The US Sun (42,400 subs, 11 mo) | Final 30 seconds of terror for 9 screaming Learjet passengers killed in crash | The US Sun | ANNuVIqe8e8
+- 654,334 | 42 min | Ask The Captain (48,700 subs, 5 mo) | Florida Learjet Crash: The Tail Question & Unfair Pilot Blame | di4U5JUNfLs
+- 555,771 | 9 min | Fault Lines Official (11,100 subs, 1 mo) | The Florida Learjet Crash Explained: 60 Seconds From 35,000 Feet (What We Know) - Final Mayday Call | _peYDAe_PQI
+- 545,925 | 19 min | Airborne Aviation (2,530 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
