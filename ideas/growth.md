@@ -45,6 +45,30 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
      that pays for it, promise 3 concrete things (the limit, the hidden sources, the first warning sign), then follow it through the body in
      order / by timeline (minute 1, hour 1, week 1, week 4). Winners use flat AI slides; our 3D glass body is the advantage. No medical advice,
      numbers from NIH ODS / textbooks, say what the research does NOT show.
+8. THUMBNAILS — measured 2026-12-04 on 1,041 winning thumbnails (small channels, 20k+ views this month) vs 470 losers vs 68 of ours.
+   In EVERY niche winners are: BRIGHTER (brightness 110–150 of 255; ours 70–110), with LESS near-black area (10–35%; ours 35–60%),
+   LESS saturated (natural photo / painting look, not a neon poster), with MORE real picture detail (people, objects fill the frame;
+   ours were flat background + text), and with almost NO yellow/red paint (ours 5–15x more). Losers differ from winners the same way we do.
+   MANDATORY: run `python3 tools/cinema/thumb_check.py THUMB.jpg --channel <id>` (no LLM; benchmarks = winners of this niche). FAIL = redo.
+   The old advice "bright subject on a dark background" is WRONG for us: do not use it.
+   What the winners show (looked at 640 of them):
+   - lastcontact: the aircraft in daylight + a PERSON (pilot, victim, investigator face) + one red arrow or circle on the failure point +
+     2–3 words in a white/red box ("NO ONE SURVIVED", "ONE FATAL MISTAKE?", "NEW EVIDENCE!"). Cutaway plane with coloured people inside wins often.
+   - coldwarrant: 1–3 BIG real faces of the named criminals (mugshot / news photo), each face ≥ 1/4 of the frame, 2–3 words
+     ("KILLED IN PRISON", "THE REAL SHOT CALLER", "SNITCHES"). No silhouettes, no waveforms, no "WIRETAP" badges.
+   - sworn: the real face of the fraudster (court / news photo), often two faces; text = the sum or the verdict in plain words
+     ("$53M TOWN MONEY GONE FOR 22 YEARS", "NOBODY LISTENED", "LIFE RUINED").
+   - reel41: a painted or colourised SCENE with soldiers' faces and an emotion (surprise, fear, eating, cold), short question or exclamation
+     in the corner ("THEY EAT THIS?!", "HE SPEAKS GERMAN?!", "SEALED ALIVE"). Ships-from-above and smoke on black lose.
+   - megaplans: bright aerial of the structure filling the frame + sometimes a leader's face + 2–3 words ("STILL NOT BUILT", "NEOM FAILED!",
+     "TOO SLOW?", "WHO'S LAUGHING NOW?"). Blue sky, sand, water. Never a satellite map texture or a number card.
+   - howmade: NO text at all. A bright, clean factory hall, a conveyor full of ONE strange object repeated many times, workers in coloured
+     uniforms looking at it. The stranger the raw material, the better.
+   - bookplume long (body): the organ or body drawn large and bright + the everyday object (bottle, food) + 2–4 words
+     ("AFTER 70?", "JUST 2 SPOONS", "INSIDE YOUR BRAIN"). Cartoon or realistic both win; clinical dark renders do not.
+   - hotfix: the game's own bright key art / characters or a creator's shocked face; for retrospectives the console or box on a plain
+     bright background with 2 words ("PIRACY WON", "THE END.").
+   Text on any thumbnail: at most 4 words, white with black outline, ONE accent colour; it must add to the title, not repeat it.
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
@@ -201,18 +225,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 4,500,491 | 8 min | TALEYE (4,530 subs, 2 mo) | The Last 77 Seconds of the Florida Learjet 60 Before The Crash | Szd5g7vt8R8
-- 2,765,122 | 10 min | reci (8,830 subs, 2 mo) | Learjet Crash Update:  It Wasn’t What We Thought | NHOOknJyAaE
-- 2,610,014 | 22 min | Rewynd3D (14,700 subs, 2 mo) | The Florida Learjet Crash: What Really Happened Inside The Cockpit? | lNA03U4litA
-- 1,616,939 | 11 min | BlackboxAnalyst (19,300 subs, 13 mo) | NTSB Found WORSE Evidence in Learjet 60 Crash Florida | PsnPEzm1CN8
-- 1,308,099 | 21 min | Flight Investigator (9,600 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
-- 1,243,965 | 18 min | Flight Investigator (9,600 subs, 2 mo) | The Florida Learjet Plane Crash Was Even Worse Than We Thought | qzvnnh4I0Kg
-- 1,201,763 | 9 min | Piston TV (918 subs, 12 mo) | The Florida Learjet’s History, Six Months Before the Crash | busucrp97L0
-- 993,071 | 19 min | AP Way (4,850 subs, 2 mo) | The REAL Cause of Deadly Learjet 60 Crash in Florida | vFsx0ioIi4g
-- 670,677 | 19 min | AP Way (4,850 subs, 2 mo) | The Last 68 Seconds of the Florida Learjet 60 Crash Rebuilt in 3D | cNtqWuChUFw
-- 665,566 | 28 min | The US Sun (42,400 subs, 11 mo) | Final 30 seconds of terror for 9 screaming Learjet passengers killed in crash | The US Sun | ANNuVIqe8e8
-- 654,404 | 42 min | Ask The Captain (48,700 subs, 5 mo) | Florida Learjet Crash: The Tail Question & Unfair Pilot Blame | di4U5JUNfLs
-- 546,139 | 19 min | Airborne Aviation (2,540 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
-- 445,204 | 22 min | Rewynd3D (14,700 subs, 2 mo) | What Happened Inside the United Airline Flight 175? | GZLfUvXO84A
-- 406,727 | 29 min | Raymond Whitaker (56,600 subs, 5 mo) | Funeral Director Explains 9 Things Done to Aaliyah's Body After the Overloaded Plane Crash | JkuZBCRUaOE
-- 3,290,696 | 22 min | Flying for Money (81,700 subs, 62 mo) | Could Any Pilot Have Saved This Learjet 60? | 959OK-xTJSU
+- 4,501,219 | 8 min | TALEYE (4,540 subs, 2 mo) | The Last 77 Seconds of the Florida Learjet 60 Before The Crash | Szd5g7vt8R8
+- 2,765,179 | 10 min | reci (8,830 subs, 2 mo) | Learjet Crash Update:  It Wasn’t What We Thought | NHOOknJyAaE
+- 2,610,209 | 22 min | Rewynd3D (14,800 subs, 2 mo) | The Florida Learjet Crash: What Really Happened Inside The Cockpit? | lNA03U4litA
+- 1,617,018 | 11 min | BlackboxAnalyst (19,300 subs, 13 mo) | NTSB Found WORSE Evidence in Learjet 60 Crash Florida | PsnPEzm1CN8
+- 1,308,403 | 21 min | Flight Investigator (9,600 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
+- 1,244,139 | 18 min | Flight Investigator (9,600 subs, 2 mo) | The Florida Learjet Plane Crash Was Even Worse Than We Thought | qzvnnh4I0Kg
+- 1,201,806 | 9 min | Piston TV (919 subs, 12 mo) | The Florida Learjet’s History, Six Months Before the Crash | busucrp97L0
+- 993,266 | 19 min | AP Way (4,870 subs, 2 mo) | The REAL Cause of Deadly Learjet 60 Crash in Florida | vFsx0ioIi4g
+- 671,245 | 19 min | AP Way (4,870 subs, 2 mo) | The Last 68 Seconds of the Florida Learjet 60 Crash Rebuilt in 3D | cNtqWuChUFw
+- 666,869 | 28 min | The US Sun (42,400 subs, 11 mo) | Final 30 seconds of terror for 9 screaming Learjet passengers killed in crash | The US Sun | ANNuVIqe8e8
+- 654,505 | 42 min | Ask The Captain (48,700 subs, 5 mo) | Florida Learjet Crash: The Tail Question & Unfair Pilot Blame | di4U5JUNfLs
+- 546,766 | 19 min | Airborne Aviation (2,540 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
+- 452,090 | 22 min | Rewynd3D (14,800 subs, 2 mo) | What Happened Inside the United Airline Flight 175? | GZLfUvXO84A
+- 407,875 | 29 min | Raymond Whitaker (56,800 subs, 5 mo) | Funeral Director Explains 9 Things Done to Aaliyah's Body After the Overloaded Plane Crash | JkuZBCRUaOE
+- 3,291,674 | 22 min | Flying for Money (81,700 subs, 62 mo) | Could Any Pilot Have Saved This Learjet 60? | 959OK-xTJSU
