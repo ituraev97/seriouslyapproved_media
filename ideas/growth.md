@@ -1,6 +1,7 @@
 # FIX FIRST — automatic health check of this channel (2026-12-05)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
+- Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
 
 # DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
 Measured 2026-12-03 with the YouTube API: in our own niches, channels 1–3 months old with under 20k subscribers got 0.4–4.5 MILLION views
