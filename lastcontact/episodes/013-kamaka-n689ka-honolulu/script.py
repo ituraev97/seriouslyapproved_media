@@ -1,3 +1,4 @@
+# NOTE (published cut): lines a3, t5, q2 were dropped at build time for length; pauses +0.45 s. Plan: av/mia/plan.py (not committed).
 # EPISODE 013 - Kamaka Air Cessna 208B N689KA, Honolulu, Dec 17 2024. NTSB ANC25FA010 FINAL report released Nov 20 2026. Fact-checked (independent agent, 25 FIX applied). No names of people.
 LINES = [
  ('o1', 'December seventeenth, twenty twenty four. Honolulu. A Cessna Caravan lifts off runway four left. Shortly after becoming airborne, the airplane begins a shallow turn to the left, and the tower controller asks the crew to verify they are turning right.', 'hype', 'open'),

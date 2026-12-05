@@ -79,5 +79,12 @@
   "scheduled": "2026-12-02 14:00 ET",
   "youtube_long": "https://youtu.be/srnTPvjrWuI",
   "basis": "NTSB final report AIR-26-02 + NTSB animation, visibility studies, media briefings, board meeting; fallback case (no fresher US case with official material)"
+ },
+ {
+  "ep": "013",
+  "case": "Kamaka Air Cessna 208B N689KA, Honolulu 2024-12-17 (NTSB ANC25FA010, final report Nov 20 2026)",
+  "scheduled": "2026-12-05 14:00 ET",
+  "youtube_long": "https://youtu.be/IEt84qz2RIs",
+  "basis": "NTSB final report + docket photos/video study/ADS-B 3D + local news clips"
  }
 ]

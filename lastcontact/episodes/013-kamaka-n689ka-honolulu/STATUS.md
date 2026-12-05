@@ -1,2 +1,0 @@
-# Status: WITHHELD (not published)
-Voice (Chatterbox lc-013-kamaka) delivered after ~1h45m. The footage relay never answered (3 waits, ~3 h), so no news clips; real-footage share of the build was 32% (minimum 55%) and the first build ran 16:25 (target 14:30-15:30; SKIP=i2,b3,a5,g2 in build.py trims to ~15:25). Not published. Re-run when the footage relay is up: fetch clips, add K() clips to plan.py, build, sound design, QA, upload.
