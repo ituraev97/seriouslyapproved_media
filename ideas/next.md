@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-04
+# Ideas for today — 2026-12-05
 
-Written automatically by the analytics dashboard. Verdict: Серия о Potomac провалилась: 2F-5szEqr-Q 13 (score 0.08), nFYaQ6yq_mQ 29 (0.19), лонг srnTPvjrWuI 0 за 31 ч; сильнее всего UPS-анимация fRr_b2JwoL4 548 (3.51) при медиане 156.
+Written automatically by the analytics dashboard. Verdict: Серия о Potomac слабая (2F-5szEqr-Q 13, score 0.09; лонг srnTPvjrWuI 0 за 55 ч), тогда как лонг Jazz 646 1v-9NupH9CA дал 145 (8.53), а шорт Southwest 1380 5Vn-2Dw41_s — 589 (4.01).
 
 ## 20261204-lastcontact-1 · P1 · short
 **Two American Airlines 737s Collided on a DCA Taxiway. What's Confirmed So Far #shorts**
 
-Why: Свежий прорыв: Captain Steeeve об этом инциденте — 83 719 за 7 ч, outlier 5.97 (4znbHPmGRMU).
+Why: Прорыв конкурента: Captain Steeeve об инциденте — 253 124 за 31 ч, outlier 3.97 (4znbHPmGRMU).
 Evidence: https://youtu.be/4znbHPmGRMU
 
-## 20261204-lastcontact-2 · P1 · short
-**'Tone Deaf': The NTSB Chair on the Army's Attempt to Resume DC Training Flights #shorts**
+## 20261205-lastcontact-2 · P1 · short
+**A Plane Dropped Leaflets Over Cuba, Then Crash-Landed in the Florida Keys #shorts**
 
-Why: KWCH (4 декабря): глава NTSB раскритиковала попытку Армии возобновить учебные полёты до мер безопасности.
-Evidence: https://youtu.be/R0Ha_TW1jP0, https://youtu.be/O0038f6O-SI
+Why: CBS News (~3 ч): самолёт совершил аварийную посадку на Florida Keys после разброса листовок над Кубой.
+Evidence: https://youtu.be/5Vn-2Dw41_s
 
-## 20261203-lastcontact-2 · P2 · long
-**Amazon 767 in Miami: The Last Seconds Before the Crash, Reconstructed From NTSB Data (3D)**
+## 20261205-lastcontact-3 · P2 · short
+**Plane Crash Northwest of Flagstaff: What Officials Have Confirmed So Far #shorts**
 
-Why: Лонг-реконструкция Jazz 646 (1v-9NupH9CA, score 6.27) показал, что свежее происшествие в 3D раздаётся; о данных самописца Amazon сообщала ABC News.
-Evidence: https://youtu.be/1v-9NupH9CA, https://youtu.be/4_m0Cx4e9Oo
+Why: AZ Family, ABC News и azcentral (1–12 ч): катастрофа в Аризоне, NTSB опубликовал первые сведения.
+Evidence: https://youtu.be/fRr_b2JwoL4
 
 ## 20261203-lastcontact-4 · P2 · short
 **Learjet 60, 2008: The Pilots Braked. The Jet Sped Up. What the NTSB Final Report Found #shorts**
 
-Why: «learjet 60» — главный поиск канала (51), Fault Lines на этом сюжете даёт outlier 4.59 (Os_hZuxk8RU, 33 ч).
+Why: «learjet 60» — главный поиск канала (51), Fault Lines на этом сюжете даёт outlier 3.57 (Os_hZuxk8RU).
 Evidence: https://youtu.be/Os_hZuxk8RU, https://youtu.be/Z1vDTOAopIY
 
-## 20261204-lastcontact-5 · P3 · short
-**Oregon Helicopter Midair: The NTSB Says They Were Flying Close Before It Happened #shorts**
+## 20261205-lastcontact-5 · P2 · long
+**Asiana 214: 307 On Board, 99% Survived — What the NTSB Final Report Found**
 
-Why: FLYING Magazine (3 декабря) о первых данных NTSB по столкновению вертолётов в Орегоне.
-Evidence: https://youtu.be/O0038f6O-SI
+Why: «asiana flight 214» — 43 поисковых просмотра, наш шорт TUv0SBHPpzU дал 710 (score 4.83).
+Evidence: https://youtu.be/TUv0SBHPpzU
 
 ## What works on this channel now
-- fRr_b2JwoL4 «NTSB Animation: UPS 2976 Pylon Failure» — 548 (score 3.51): анимация поломки в заголовке.
-- 1v-9NupH9CA «Jazz 646 at LaGuardia» — лонг 141 (6.27) при медиане 22.5.
-- 5Vn-2Dw41_s «Southwest 1380: Engine Failure at 32,648 ft» — 588 (3.77): рейс + точная цифра.
+- 5Vn-2Dw41_s «Southwest 1380: Engine Failure at 32,648 ft» — 589 (4.01), удержание 63%: рейс + точная цифра.
+- fRr_b2JwoL4 «NTSB Animation: UPS 2976 Pylon Failure» — 548 (3.73): анимация поломки.
+- TUv0SBHPpzU «307 On Board, 99% Survived — Asiana 214» — 710 (4.83), а «asiana flight 214» ищут (43).
 
 ## What does not work
-- 2F-5szEqr-Q (13) и nFYaQ6yq_mQ (29): абстрактные цифры без названия катастрофы.
-- srnTPvjrWuI (0): лонг вышел с QA FAIL — голос лишь на 7.5 dB выше фона.
+- 2F-5szEqr-Q (13) и nFYaQ6yq_mQ (22, 0.15): абстрактные цифры без названия катастрофы.
+- srnTPvjrWuI (0): лонг об уже много раз рассказанной теме не получил показов.
 
 ## Fix
-Переименовать 2F-5szEqr-Q в «Potomac Midair: 75 Feet Apart on Route 4» и остановить серию однотипных Potomac-шортов.
+Остановить однотипные Potomac-шорты и переименовать 2F-5szEqr-Q в «Potomac Midair: 75 Feet Apart on Route 4».

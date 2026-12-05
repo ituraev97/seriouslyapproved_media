@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-04)
+# FIX FIRST — automatic health check of this channel (2026-12-05)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -255,18 +255,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 4,501,219 | 8 min | TALEYE (4,540 subs, 2 mo) | The Last 77 Seconds of the Florida Learjet 60 Before The Crash | Szd5g7vt8R8
-- 2,765,179 | 10 min | reci (8,830 subs, 2 mo) | Learjet Crash Update:  It Wasn’t What We Thought | NHOOknJyAaE
-- 2,610,209 | 22 min | Rewynd3D (14,800 subs, 2 mo) | The Florida Learjet Crash: What Really Happened Inside The Cockpit? | lNA03U4litA
-- 1,617,018 | 11 min | BlackboxAnalyst (19,300 subs, 13 mo) | NTSB Found WORSE Evidence in Learjet 60 Crash Florida | PsnPEzm1CN8
-- 1,308,403 | 21 min | Flight Investigator (9,600 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
-- 1,244,139 | 18 min | Flight Investigator (9,600 subs, 2 mo) | The Florida Learjet Plane Crash Was Even Worse Than We Thought | qzvnnh4I0Kg
-- 1,201,806 | 9 min | Piston TV (919 subs, 12 mo) | The Florida Learjet’s History, Six Months Before the Crash | busucrp97L0
-- 993,266 | 19 min | AP Way (4,870 subs, 2 mo) | The REAL Cause of Deadly Learjet 60 Crash in Florida | vFsx0ioIi4g
-- 671,245 | 19 min | AP Way (4,870 subs, 2 mo) | The Last 68 Seconds of the Florida Learjet 60 Crash Rebuilt in 3D | cNtqWuChUFw
-- 666,869 | 28 min | The US Sun (42,400 subs, 11 mo) | Final 30 seconds of terror for 9 screaming Learjet passengers killed in crash | The US Sun | ANNuVIqe8e8
-- 654,505 | 42 min | Ask The Captain (48,700 subs, 5 mo) | Florida Learjet Crash: The Tail Question & Unfair Pilot Blame | di4U5JUNfLs
-- 546,766 | 19 min | Airborne Aviation (2,540 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
-- 452,090 | 22 min | Rewynd3D (14,800 subs, 2 mo) | What Happened Inside the United Airline Flight 175? | GZLfUvXO84A
-- 407,875 | 29 min | Raymond Whitaker (56,800 subs, 5 mo) | Funeral Director Explains 9 Things Done to Aaliyah's Body After the Overloaded Plane Crash | JkuZBCRUaOE
-- 3,291,674 | 22 min | Flying for Money (81,700 subs, 62 mo) | Could Any Pilot Have Saved This Learjet 60? | 959OK-xTJSU
+- 2,765,297 | 10 min | reci (8,830 subs, 2 mo) | Learjet Crash Update:  It Wasn’t What We Thought | NHOOknJyAaE
+- 2,610,431 | 22 min | Rewynd3D (14,900 subs, 2 mo) | The Florida Learjet Crash: What Really Happened Inside The Cockpit? | lNA03U4litA
+- 1,617,143 | 11 min | BlackboxAnalyst (19,300 subs, 13 mo) | NTSB Found WORSE Evidence in Learjet 60 Crash Florida | PsnPEzm1CN8
+- 1,308,771 | 21 min | Flight Investigator (9,600 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
+- 1,244,366 | 18 min | Flight Investigator (9,600 subs, 2 mo) | The Florida Learjet Plane Crash Was Even Worse Than We Thought | qzvnnh4I0Kg
+- 1,201,862 | 9 min | Piston TV (919 subs, 12 mo) | The Florida Learjet’s History, Six Months Before the Crash | busucrp97L0
+- 993,841 | 19 min | AP Way (4,900 subs, 2 mo) | The REAL Cause of Deadly Learjet 60 Crash in Florida | vFsx0ioIi4g
+- 672,681 | 19 min | AP Way (4,900 subs, 2 mo) | The Last 68 Seconds of the Florida Learjet 60 Crash Rebuilt in 3D | cNtqWuChUFw
+- 668,509 | 28 min | The US Sun (42,400 subs, 11 mo) | Final 30 seconds of terror for 9 screaming Learjet passengers killed in crash | The US Sun | ANNuVIqe8e8
+- 654,700 | 42 min | Ask The Captain (48,700 subs, 5 mo) | Florida Learjet Crash: The Tail Question & Unfair Pilot Blame | di4U5JUNfLs
+- 547,346 | 19 min | Airborne Aviation (2,540 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
+- 489,764 | 35 min | Razzu kaliya (9,330 subs, 7 mo) | Plane Crash Ke Baad Barfili Wadi Mein Phans Gaya Pilot, Zinda Bachna Namumkin Tha! | svbYpkHqMwQ
+- 461,413 | 22 min | Rewynd3D (14,900 subs, 2 mo) | What Happened Inside the United Airline Flight 175? | GZLfUvXO84A
+- 409,901 | 29 min | Raymond Whitaker (57,100 subs, 5 mo) | Funeral Director Explains 9 Things Done to Aaliyah's Body After the Overloaded Plane Crash | JkuZBCRUaOE
+- 400,141 | 29 min | AfterRadar (3,140 subs, 4 mo) | The Learjet Mystery SOLVED? | Reasons behind the Crash | 8gRsVB8_O18
