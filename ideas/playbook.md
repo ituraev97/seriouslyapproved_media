@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Long: наши 880–926 s держат 21–26% (auG5vaqY4kI — 25.8%, _M1-RE_wTyw — 21.2%), но у cl8ekvhsgGk к 8% ролика (~74 s) остаётся только 28% — значит, проблема в начале, а не в длине. Победители: dixo5ylS5Z0 (New York Post) — 485 s и 4.76M, O0NdP7RZxe0 (Pilot Debrief) — 2284 s и 4.53M. Формат ~15 мин сохраняем (12–15). Shorts 21–32 s: TUv0SBHPpzU (26 s) — 703, 5Vn-2Dw41_s (32 s) — 583 и 65.2%, RfCPQX8hFuw (21 s) — 163% (пересматривают).
+Long: 14–16 мин — наш Jazz 646 (1v-9NupH9CA, 924 s, 145 просм.): к 10% остаётся 38.3%, к 25% — 19.1%, к 50% — 10.4%, т.е. отток идёт сразу после хука; Learjet-победители конкурентов 829 s (LktQRU8OD4Y, 3 046 072) и 1021 s (vQSz3PO-zA0, 6 465 140) — те же 14–17 мин. Shorts: 26–33 с (xOLfd7_u5Ck 33 s — 830 просм., TUv0SBHPpzU 26 s — 711).
 
 ## Pacing
-Самолёт и момент ЧП на экране в первые 5 s, контекст — после первого показа события; дальше «here's why» с данными NTSB, таймлайн по секундам, без утверждения причины до финального отчёта (cl8ekvhsgGk теряет 72% зрителей к ~74 s).
+Cold open — реальный кадр/фото этого рейса со second 0, 3D-сцена ≤15 с; затем хронология по минутам (Apollo 13 Rewynd3D начинает со слов экипажа и «93 секунды до»); вывод NTSB в конце. Узкое место нашего лонга — сразу после хука (38% к 10%).
 
 ## Hooks (first 10 s)
-- Время + место + «за секунды до…» (TALEYE: «Saturday morning, Los Angeles, 9:30. A Delta jet is a few hundred feet above the city, seconds from landing at LAX»). Пример: "32,000 feet over Pennsylvania. Southwest 1380 is still climbing. In a few seconds, a fan blade will break off at its root."
-- Событие → «Here's why» → данные (TALEYE: «The sea came in anyway. Here's why. This is the official tide gauge…»). Пример: "Both engines lost thrust at 2,818 feet. Here's why that number matters. This is the flight data the NTSB published."
-- Число на борту + «обычный рейс, который…» (Disasterthon: «67 people were aboard… What should have been a routine flight…»). Пример: "76 people were aboard. It should have been a routine landing at LaGuardia. On the taxiway, the tower had just cleared a rescue truck to cross the runway."
+- ЖИВОЕ ЧЕЛОВЕЧЕСКОЕ «ЧТО ОНА ПЫТАЛАСЬ СКАЗАТЬ» (LktQRU8OD4Y): вопрос-загадка про последние слова пилота. Пример: «What was the co-pilot trying to tell the captain in the last 40 seconds?»
+- ЦИФРЫ СЕКУНД (наш Jazz 646): «76 on board. 20 seconds.» вместо даты. Пример: «A rescue truck crossed the runway. 20 seconds later a CRJ-900 hit it.» (registry: первая фраза не начинается с даты.)
+- ПРОФЕССИОНАЛ РЕАГИРУЕТ (5HX3xfzkNwA, 329k): «Not one, but two tail impacts during the same landing.» Пример: «Two tail strikes on one landing at Heathrow — and the crew never knew.»
 
 ## Title formulas
-- '[Реплика]': [Пилоты/эксперты] Break Down [Катастрофа] — "'They Shouldn't Have Been Flying': Pilots Break Down Deadly Florida Plane Crash" (4.76M); цитата — только из официальных источников.
-- The [Тип] Crash Was Worse Than We Thought — "The Learjet Plane Crash Was Worse Than We Thought!" (4.53M); только когда уже есть финальный отчёт NTSB. Пример: "Southwest 1380 Was Closer to Disaster Than It Looked"
-- [Число на борту], [исход] — [Рейс] (NTSB) — наш "307 On Board, 99% Survived — Asiana 214 (NTSB)" (703).
+- [Эмоциональный вопрос] + [тип самолёта]: «Learjet 60 Crash: What Was She Trying to Tell the Captain?» (3.05M).
+- Shocking New Details in Deadly [Тип] Crash! (6.47M) — формула «новые детали + тип». Пример: «New NTSB Details in the [Type] Crash».
+- Конкретика NTSB + место: «Jazz 646 at LaGuardia: What the NTSB Has Found So Far (CRJ-900)». Для Shorts: «307 On Board, 99% Survived — Asiana 214 (NTSB)».
 
 ## Thumbnails
-- Реальный кадр падения (видеорегистратор) с красным кругом или эллипсом вокруг самолёта и красной стрелкой (O0NdP7RZxe0, 4.53M), либо сплит: падение + огненный шар и «WHAT HAPPENED?» белым и красным (dixo5ylS5Z0, 4.76M). Жертв не показывать; лицо эксперта — только реальное, из законного видео.
-- Огромный числовой контраст белым и жёлтым поверх реального аэрофото места + красный тег «NTSB PRELIMINARY REPORT» (наш 1v-9NupH9CA: «76 ABOARD. 20 SECONDS.») — лучший наш макет, оставить в ротации.
-- Кадр из салона или с земли с подписью «FOOTAGE FROM / INSIDE THE PLANE» узким шрифтом, белым и жёлтым, + красная стрелка на деталь (OVU1oxW5sB8, 301k). 3D-разрез самолёта с перепуганными пассажирами и фраза ATC «GO AROUND» у TALEYE (xJhxcXvQ7Z4) нам не подходят: LiveATC и логотипы авиакомпаний запрещены.
+- ЛИЦО члена экипажа слева (спокойная улыбка в наушниках) + красная стрелка → самолёт справа на фоне грозовых туч/или кадр падения: повторяется у обоих Learjet-победителей (6.47M и 3.05M). Контраст «человек до» → «момент катастрофы».
+- Красная стрелка на точку отказа/в кабину; 0–4 слова. У нас: «76 ABOARD. 20 SECONDS.» белым+жёлтым с чёрной обводкой поверх реального кадра места и красная плашка «NTSB PRELIMINARY REPORT».
+- Реальный кадр (дашкам/drone с места), не HUD: «меньше телеметрии — нечитаемо на телефоне» (registry).
 
 ## Avoid
-- Одно и то же открытие «дата + время» в каждом ролике (1v-9NupH9CA: «Sunday, March 22nd, 2026. 11:37 at night…», 5Vn-2Dw41_s: «April 17th, 2018, 11:03…»): владелец запретил повторять шаблон «<Date>…», чередовать с хуками 2 и 3.
-- Кадры не того события (Short про Asiana 214 с плашкой «FILE FOOTAGE · USMC… NOT SFO», TUv0SBHPpzU) и безликая белая 3D-модель (5Vn-2Dw41_s). У победителей реальная съёмка именно этого рейса.
+- Старт с даты и справки вместо момента: Jazz 646 теряет 62% зрителей к 10% длины; ставить в начало 20-секундный момент столкновения.
+- Обложки с HUD/телеметрией и одинаковым шаблоном у всех 6 последних (registry) против лица+стрелки у победителей.

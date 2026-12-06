@@ -234,10 +234,9 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - Audio: the relay now repairs small level problems itself (music up to ~4 dB too loud, loudness, peaks) and releases the video; `autofix` in done_<RUN>.json lists what it changed. Anything else (voice, picture, repeats, Shorts layout) is still rejected - fix and re-request.
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
 
-## Last video — measured automatically (2026-11-29)
-"Jazz 646 at LaGuardia: What the NTSB Has Found So Far (CRJ-900)": FIX in the next episode:
-- frozen picture 26% of the runtime (limit 10%), longest 19 s
-- served at 1080p max (1105 kbit/s) — upload the 1440p master (deliver.py)
+## Last video — measured automatically (2026-12-06)
+"Honolulu Caravan Crash, 2 Dead: Why the Flaps Looked 15° Apart": FIX in the next episode:
+- flat sound: loudness range 2.8 LU (need 4+)
 
 ## This channel
 - QA 2026-11-29: z7scWirSNdY HELD — plain white CRJ-900 flying TAIL-FIRST for the whole Short. Use aircraft.js (nose-first) + real livery; never one static shot for a whole Short; picture must fill the 9:16 frame; captions; music ≥12 dB under voice (was 7.7).
