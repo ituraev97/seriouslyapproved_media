@@ -1,0 +1,149 @@
+{
+ "duration": 928.853,
+ "events": [
+  {
+   "t": 0.0,
+   "type": "open"
+  },
+  {
+   "t": 11.6,
+   "type": "reveal",
+   "strength": 1
+  },
+  {
+   "t": 26.24,
+   "type": "doc"
+  },
+  {
+   "t": 145.59,
+   "type": "chapter"
+  },
+  {
+   "t": 159.8,
+   "type": "chapter"
+  },
+  {
+   "t": 200.98,
+   "type": "chapter"
+  },
+  {
+   "t": 282.01,
+   "type": "chapter"
+  },
+  {
+   "t": 353.95,
+   "type": "chapter"
+  },
+  {
+   "t": 353.95,
+   "type": "doc"
+  },
+  {
+   "t": 374.97,
+   "type": "doc"
+  },
+  {
+   "t": 374.97,
+   "type": "number"
+  },
+  {
+   "t": 385.64,
+   "type": "doc"
+  },
+  {
+   "t": 395.96,
+   "type": "chapter"
+  },
+  {
+   "t": 514.066,
+   "type": "cut",
+   "ambience": "amb_engine"
+  },
+  {
+   "t": 514.17,
+   "type": "chapter"
+  },
+  {
+   "t": 627.82,
+   "type": "doc"
+  },
+  {
+   "t": 654.43,
+   "type": "doc"
+  },
+  {
+   "t": 697.65,
+   "type": "reveal",
+   "strength": 1
+  },
+  {
+   "t": 703.93,
+   "type": "chapter"
+  },
+  {
+   "t": 703.93,
+   "type": "doc"
+  },
+  {
+   "t": 718.75,
+   "type": "doc"
+  },
+  {
+   "t": 730.42,
+   "type": "doc"
+  },
+  {
+   "t": 743.9,
+   "type": "doc"
+  },
+  {
+   "t": 757.38,
+   "type": "doc"
+  },
+  {
+   "t": 766.15,
+   "type": "doc"
+  },
+  {
+   "t": 774.48,
+   "type": "doc"
+  },
+  {
+   "t": 782.81,
+   "type": "doc"
+  },
+  {
+   "t": 803.25,
+   "type": "doc"
+  },
+  {
+   "t": 813.06,
+   "type": "doc"
+  },
+  {
+   "t": 822.87,
+   "type": "chapter"
+  },
+  {
+   "t": 840.43,
+   "type": "chapter"
+  },
+  {
+   "t": 868.22,
+   "type": "doc"
+  },
+  {
+   "t": 876.563,
+   "type": "cut",
+   "ambience": "amb_room"
+  },
+  {
+   "t": 876.66,
+   "type": "chapter"
+  },
+  {
+   "t": 919.47,
+   "type": "chapter"
+  }
+ ]
+}

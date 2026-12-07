@@ -1,0 +1,1727 @@
+1
+00:00:00,500 --> 00:00:03,380
+Seven forty-three and fifty-seven seconds,
+
+2
+00:00:03,380 --> 00:00:05,711
+on a snowy Sunday night in Bangor,
+
+3
+00:00:05,711 --> 00:00:06,122
+Maine.
+
+4
+00:00:06,122 --> 00:00:09,070
+The engines of a Challenger six-fifty begin
+
+5
+00:00:09,070 --> 00:00:11,401
+to spool up on runway three-three.
+
+6
+00:00:11,601 --> 00:00:13,426
+Thirty-three seconds later,
+
+7
+00:00:13,426 --> 00:00:16,197
+the flight data recorder stops recording.
+
+8
+00:00:16,197 --> 00:00:17,751
+The accident killed all
+
+9
+00:00:17,751 --> 00:00:19,103
+six people on board.
+
+10
+00:00:19,303 --> 00:00:21,305
+In those thirty-three seconds,
+
+11
+00:00:21,305 --> 00:00:22,973
+the airplane accelerates,
+
+12
+00:00:22,973 --> 00:00:24,374
+lifts off the runway,
+
+13
+00:00:24,374 --> 00:00:25,909
+and rolls to the right.
+
+14
+00:00:25,909 --> 00:00:27,510
+The last radio altimeter
+
+15
+00:00:27,510 --> 00:00:29,179
+value is thirty-one feet,
+
+16
+00:00:29,179 --> 00:00:31,180
+which the NTSB says was likely
+
+17
+00:00:31,180 --> 00:00:32,982
+affected by the roll angle.
+
+18
+00:00:33,182 --> 00:00:34,167
+On March sixth,
+
+19
+00:00:34,167 --> 00:00:36,927
+the NTSB published its preliminary report.
+
+20
+00:00:36,927 --> 00:00:39,226
+It says a preliminary review of the
+
+21
+00:00:39,226 --> 00:00:41,788
+flight data did not reveal any evidence
+
+22
+00:00:41,788 --> 00:00:44,613
+of a flight control malfunction or failure,
+
+23
+00:00:44,613 --> 00:00:47,372
+and that both engines continued to develop
+
+24
+00:00:47,372 --> 00:00:50,132
+takeoff power until the recording stopped.
+
+25
+00:00:50,132 --> 00:00:52,037
+The report also describes the
+
+26
+00:00:52,037 --> 00:00:53,942
+sequence at the de-icing pad,
+
+27
+00:00:53,942 --> 00:00:55,913
+starting about twenty-four and
+
+28
+00:00:55,913 --> 00:00:57,424
+a half minutes earlier.
+
+29
+00:00:57,624 --> 00:00:59,248
+This is LAST CONTACT.
+
+30
+00:00:59,248 --> 00:01:01,954
+We will walk through that timeline,
+
+31
+00:01:01,954 --> 00:01:03,269
+minute by minute,
+
+32
+00:01:03,269 --> 00:01:06,285
+using only what the NTSB has published.
+
+33
+00:01:06,285 --> 00:01:08,295
+And we will be clear about
+
+34
+00:01:08,295 --> 00:01:09,919
+what it does not say.
+
+35
+00:01:09,919 --> 00:01:11,156
+The NTSB has not
+
+36
+00:01:11,156 --> 00:01:13,244
+announced a probable cause.
+
+37
+00:01:13,644 --> 00:01:16,224
+The airplane was a Bombardier C L
+
+38
+00:01:16,224 --> 00:01:18,648
+six hundred dash two B sixteen,
+
+39
+00:01:18,648 --> 00:01:22,011
+the model sold as the Challenger six-fifty.
+
+40
+00:01:22,011 --> 00:01:25,373
+Registration November one zero Kilo Juliet.
+
+41
+00:01:25,573 --> 00:01:27,019
+It was operated as a
+
+42
+00:01:27,019 --> 00:01:29,333
+Part ninety-one business flight,
+
+43
+00:01:29,333 --> 00:01:31,286
+which means private flying,
+
+44
+00:01:31,286 --> 00:01:32,370
+not an airline.
+
+45
+00:01:32,370 --> 00:01:33,600
+On board were two
+
+46
+00:01:33,600 --> 00:01:35,552
+pilots and four passengers.
+
+47
+00:01:35,752 --> 00:01:38,838
+At fourteen twenty central time that Sunday,
+
+48
+00:01:38,838 --> 00:01:40,802
+the airplane left William P.
+
+49
+00:01:40,802 --> 00:01:43,047
+Hobby Airport in Houston, Texas.
+
+50
+00:01:43,047 --> 00:01:44,730
+According to the report,
+
+51
+00:01:44,730 --> 00:01:46,484
+this was the first leg of
+
+52
+00:01:46,484 --> 00:01:49,079
+a two-leg flight across the Atlantic,
+
+53
+00:01:49,079 --> 00:01:51,534
+to Chalons Vatry Airport in France.
+
+54
+00:01:51,734 --> 00:01:53,672
+Bangor was the fuel stop.
+
+55
+00:01:53,672 --> 00:01:56,694
+At nine minutes past six, Eastern time,
+
+56
+00:01:56,694 --> 00:01:59,950
+the airplane landed on runway three-three,
+
+57
+00:01:59,950 --> 00:02:01,655
+and taxied to the ramp
+
+58
+00:02:01,655 --> 00:02:03,747
+of the fixed base operator,
+
+59
+00:02:03,747 --> 00:02:05,375
+the F B O, to refuel.
+
+60
+00:02:05,575 --> 00:02:08,283
+The flight data recorder shows it arrived
+
+61
+00:02:08,283 --> 00:02:10,067
+on the ramp at six fifteen,
+
+62
+00:02:10,067 --> 00:02:12,180
+and both engines were shut down.
+
+63
+00:02:12,180 --> 00:02:14,955
+The auxiliary power unit kept the airplane
+
+64
+00:02:14,955 --> 00:02:16,276
+powered while it was
+
+65
+00:02:16,276 --> 00:02:18,456
+fueled with Jet A-one. Afterward,
+
+66
+00:02:18,456 --> 00:02:20,371
+the NTSB lists the total fuel
+
+67
+00:02:20,371 --> 00:02:22,749
+on board as about nineteen thousand,
+
+68
+00:02:22,749 --> 00:02:25,193
+eight hundred and seventy-two pounds.
+
+69
+00:02:25,593 --> 00:02:29,098
+Bangor International Airport has one main runway,
+
+70
+00:02:29,098 --> 00:02:30,600
+fifteen thirty-three,
+
+71
+00:02:30,600 --> 00:02:33,390
+about eleven thousand four hundred feet
+
+72
+00:02:33,390 --> 00:02:35,607
+long and two hundred feet wide.
+
+73
+00:02:35,607 --> 00:02:39,398
+Runway three-three points toward the north-northwest.
+
+74
+00:02:39,798 --> 00:02:41,701
+The seven twenty-six p.m.
+
+75
+00:02:41,701 --> 00:02:44,746
+observation reported visibility of three
+
+76
+00:02:44,746 --> 00:02:46,193
+quarters of a mile,
+
+77
+00:02:46,193 --> 00:02:49,771
+a temperature of minus sixteen degrees Celsius,
+
+78
+00:02:49,771 --> 00:02:52,054
+a dew point of minus nineteen,
+
+79
+00:02:52,054 --> 00:02:53,805
+and wind from zero four
+
+80
+00:02:53,805 --> 00:02:55,785
+zero degrees at six knots.
+
+81
+00:02:55,785 --> 00:02:58,373
+The conditions reported during the
+
+82
+00:02:58,373 --> 00:03:00,733
+anti-icing included light snow.
+
+83
+00:03:00,933 --> 00:03:03,435
+The NTSB lists the conditions at the
+
+84
+00:03:03,435 --> 00:03:07,189
+accident site as instrument meteorological conditions,
+
+85
+00:03:07,189 --> 00:03:08,023
+in darkness.
+
+86
+00:03:08,223 --> 00:03:09,906
+Cold and snow like this is
+
+87
+00:03:09,906 --> 00:03:12,365
+why jets are de-iced before departure.
+
+88
+00:03:12,565 --> 00:03:14,208
+On January twenty-eighth,
+
+89
+00:03:14,208 --> 00:03:16,836
+the airport director said the weather on
+
+90
+00:03:16,836 --> 00:03:18,610
+the field was affecting the
+
+91
+00:03:18,610 --> 00:03:20,581
+progress of the investigation.
+
+92
+00:03:20,981 --> 00:03:23,113
+First, a short explanation,
+
+93
+00:03:23,113 --> 00:03:25,560
+because the next few minutes of
+
+94
+00:03:25,560 --> 00:03:28,719
+this story depend on two words. Deicing,
+
+95
+00:03:28,719 --> 00:03:29,903
+and anti-icing.
+
+96
+00:03:30,103 --> 00:03:31,577
+Deicing removes snow,
+
+97
+00:03:31,577 --> 00:03:32,981
+ice or frost that is
+
+98
+00:03:32,981 --> 00:03:34,666
+already on the airplane.
+
+99
+00:03:34,666 --> 00:03:36,631
+Anti-icing puts a different,
+
+100
+00:03:36,631 --> 00:03:38,737
+thicker fluid on the surfaces,
+
+101
+00:03:38,737 --> 00:03:40,211
+to help keep new snow
+
+102
+00:03:40,211 --> 00:03:41,755
+and ice from sticking.
+
+103
+00:03:41,955 --> 00:03:43,348
+At a de-icing pad,
+
+104
+00:03:43,348 --> 00:03:45,748
+a truck with an extendable boom
+
+105
+00:03:45,748 --> 00:03:48,225
+sprays the fluid over the wings,
+
+106
+00:03:48,225 --> 00:03:50,237
+the tail and the fuselage.
+
+107
+00:03:50,437 --> 00:03:52,965
+The reason is basic physics. Snow,
+
+108
+00:03:52,965 --> 00:03:54,973
+ice and frost on a wing can
+
+109
+00:03:54,973 --> 00:03:57,129
+change how air flows over it.
+
+110
+00:03:57,129 --> 00:03:58,542
+That is the general
+
+111
+00:03:58,542 --> 00:04:00,401
+reason for the procedure.
+
+112
+00:04:00,401 --> 00:04:01,219
+It is not a
+
+113
+00:04:01,219 --> 00:04:03,301
+finding about this accident.
+
+114
+00:04:03,501 --> 00:04:05,308
+The footage on screen is
+
+115
+00:04:05,308 --> 00:04:06,813
+file footage of U.S.
+
+116
+00:04:06,813 --> 00:04:09,448
+Air National Guard crews de-icing a
+
+117
+00:04:09,448 --> 00:04:11,481
+K C one thirty-five tanker.
+
+118
+00:04:11,481 --> 00:04:13,890
+It is not the accident airplane.
+
+119
+00:04:14,090 --> 00:04:16,816
+That protection does not last forever.
+
+120
+00:04:16,816 --> 00:04:18,897
+The time it lasts has a name:
+
+121
+00:04:18,897 --> 00:04:19,901
+holdover time.
+
+122
+00:04:19,901 --> 00:04:22,484
+The NTSB defines it as the estimated
+
+123
+00:04:22,484 --> 00:04:25,713
+period for which de-icing or anti-icing fluid
+
+124
+00:04:25,713 --> 00:04:28,367
+will prevent the accumulation of ice,
+
+125
+00:04:28,367 --> 00:04:30,448
+snow or frost on an aircraft.
+
+126
+00:04:30,648 --> 00:04:32,507
+Holdover times are estimates,
+
+127
+00:04:32,507 --> 00:04:34,943
+taken from published guideline tables.
+
+128
+00:04:34,943 --> 00:04:37,058
+They depend on the type of fluid,
+
+129
+00:04:37,058 --> 00:04:38,596
+the outside temperature,
+
+130
+00:04:38,596 --> 00:04:39,622
+and the type and
+
+131
+00:04:39,622 --> 00:04:41,609
+intensity of the precipitation.
+
+132
+00:04:42,009 --> 00:04:43,462
+Now back to the ramp.
+
+133
+00:04:43,462 --> 00:04:46,230
+At seven thirteen and forty-two seconds,
+
+134
+00:04:46,230 --> 00:04:48,029
+the airplane began taxiing
+
+135
+00:04:48,029 --> 00:04:49,551
+toward the de-ice pad.
+
+136
+00:04:49,551 --> 00:04:52,389
+At seven seventeen and forty-six seconds,
+
+137
+00:04:52,389 --> 00:04:53,565
+it stopped there,
+
+138
+00:04:53,565 --> 00:04:55,710
+and the engines were shut down.
+
+139
+00:04:55,910 --> 00:04:58,071
+Airport security camera footage,
+
+140
+00:04:58,071 --> 00:04:59,691
+which the NTSB reviewed,
+
+141
+00:04:59,691 --> 00:05:02,121
+shows the airplane facing northwest.
+
+142
+00:05:02,121 --> 00:05:04,079
+The de-icing started at seven
+
+143
+00:05:04,079 --> 00:05:06,240
+nineteen and twenty-six seconds,
+
+144
+00:05:06,240 --> 00:05:07,455
+and ended at seven
+
+145
+00:05:07,455 --> 00:05:09,481
+twenty-seven and four seconds.
+
+146
+00:05:09,481 --> 00:05:11,169
+That is seven minutes and
+
+147
+00:05:11,169 --> 00:05:13,464
+thirty-eight seconds of treatment,
+
+148
+00:05:13,464 --> 00:05:15,625
+using about forty-one gallons of
+
+149
+00:05:15,625 --> 00:05:17,110
+Type One de-ice fluid.
+
+150
+00:05:17,310 --> 00:05:20,942
+Then, at seven twenty-seven and forty-three seconds,
+
+151
+00:05:20,942 --> 00:05:22,409
+the anti-icing began.
+
+152
+00:05:22,409 --> 00:05:24,784
+About twenty-eight gallons of Type
+
+153
+00:05:24,784 --> 00:05:27,089
+Four anti-ice fluid were applied.
+
+154
+00:05:27,089 --> 00:05:29,394
+The application finished at seven
+
+155
+00:05:29,394 --> 00:05:31,489
+thirty and fifty-five seconds.
+
+156
+00:05:31,689 --> 00:05:33,221
+The report notes the
+
+157
+00:05:33,221 --> 00:05:34,983
+weather at that moment.
+
+158
+00:05:34,983 --> 00:05:37,741
+Three quarters of a mile visibility,
+
+159
+00:05:37,741 --> 00:05:40,346
+light snow, minus sixteen degrees,
+
+160
+00:05:40,346 --> 00:05:42,261
+wind from zero four zero.
+
+161
+00:05:42,261 --> 00:05:43,487
+And it was dark.
+
+162
+00:05:43,687 --> 00:05:44,687
+For reference,
+
+163
+00:05:44,687 --> 00:05:47,402
+the report measures holdover time from
+
+164
+00:05:47,402 --> 00:05:50,260
+the start of the anti-icing application,
+
+165
+00:05:50,260 --> 00:05:53,546
+at seven twenty-seven and forty-three seconds.
+
+166
+00:05:53,946 --> 00:05:55,564
+The report then includes the
+
+167
+00:05:55,564 --> 00:05:57,356
+holdover guidance that applied.
+
+168
+00:05:57,556 --> 00:05:59,657
+According to the F A A holdover
+
+169
+00:05:59,657 --> 00:06:01,893
+time guidelines for the winter of
+
+170
+00:06:01,893 --> 00:06:04,603
+twenty twenty-five to twenty twenty-six,
+
+171
+00:06:04,603 --> 00:06:06,230
+three quarters of a mile
+
+172
+00:06:06,230 --> 00:06:07,788
+of visibility at night,
+
+173
+00:06:07,788 --> 00:06:09,482
+at a temperature of minus
+
+174
+00:06:09,482 --> 00:06:10,905
+one degree or colder,
+
+175
+00:06:10,905 --> 00:06:12,667
+corresponds to a corrected
+
+176
+00:06:12,667 --> 00:06:14,768
+snowfall intensity of moderate.
+
+177
+00:06:14,968 --> 00:06:16,635
+And for moderate snowfall
+
+178
+00:06:16,635 --> 00:06:18,302
+at minus sixteen degrees,
+
+179
+00:06:18,302 --> 00:06:20,102
+the report states a maximum
+
+180
+00:06:20,102 --> 00:06:22,103
+holdover time of nine minutes,
+
+181
+00:06:22,103 --> 00:06:23,570
+counted from the start
+
+182
+00:06:23,570 --> 00:06:25,437
+of the anti-ice application.
+
+183
+00:06:25,637 --> 00:06:28,710
+These figures come from the NTSB report
+
+184
+00:06:28,710 --> 00:06:31,153
+and the published F A A tables.
+
+185
+00:06:31,153 --> 00:06:33,359
+The report does not say what
+
+186
+00:06:33,359 --> 00:06:35,565
+they mean for this accident.
+
+187
+00:06:35,965 --> 00:06:37,999
+After the anti-icing finished,
+
+188
+00:06:37,999 --> 00:06:40,032
+the airplane stayed on the pad
+
+189
+00:06:40,032 --> 00:06:42,676
+for four minutes and fifty-one seconds.
+
+190
+00:06:42,676 --> 00:06:45,590
+At seven thirty-five and forty-six seconds,
+
+191
+00:06:45,590 --> 00:06:47,353
+it began to taxi. By then,
+
+192
+00:06:47,353 --> 00:06:50,200
+eight minutes and three seconds had passed
+
+193
+00:06:50,200 --> 00:06:53,182
+since the start of the anti-ice application.
+
+194
+00:06:53,382 --> 00:06:56,136
+The cockpit voice recorder captured the crew
+
+195
+00:06:56,136 --> 00:06:58,514
+during the taxi to runway three-three.
+
+196
+00:06:58,514 --> 00:07:00,767
+According to the preliminary review,
+
+197
+00:07:00,767 --> 00:07:02,645
+they discussed holdover times.
+
+198
+00:07:02,845 --> 00:07:05,530
+The pilot said it was, quote, standard,
+
+199
+00:07:05,530 --> 00:07:06,218
+end quote,
+
+200
+00:07:06,218 --> 00:07:08,765
+to have fourteen to eighteen minutes.
+
+201
+00:07:08,765 --> 00:07:10,141
+And that if the wait
+
+202
+00:07:10,141 --> 00:07:12,138
+was more than thirty minutes,
+
+203
+00:07:12,138 --> 00:07:13,790
+they would return to the
+
+204
+00:07:13,790 --> 00:07:15,235
+ramp to de-ice again.
+
+205
+00:07:15,235 --> 00:07:16,543
+The copilot agreed.
+
+206
+00:07:16,743 --> 00:07:19,031
+At seven forty and sixteen seconds,
+
+207
+00:07:19,031 --> 00:07:21,841
+the airplane stopped about two hundred feet
+
+208
+00:07:21,841 --> 00:07:24,848
+before the runway three-three hold-short line.
+
+209
+00:07:24,848 --> 00:07:27,332
+At seven forty and fifty-four seconds,
+
+210
+00:07:27,332 --> 00:07:29,816
+the tower controller asked the crew to
+
+211
+00:07:29,816 --> 00:07:32,430
+report when they were ready for takeoff.
+
+212
+00:07:32,430 --> 00:07:34,718
+The copilot said they would advise.
+
+213
+00:07:34,918 --> 00:07:37,665
+At seven forty-two and fifty seconds,
+
+214
+00:07:37,665 --> 00:07:40,337
+the copilot told the tower they were
+
+215
+00:07:40,337 --> 00:07:43,306
+ready for takeoff on runway three-three.
+
+216
+00:07:43,306 --> 00:07:45,236
+About three seconds later,
+
+217
+00:07:45,236 --> 00:07:48,503
+the controller gave the runway visual range,
+
+218
+00:07:48,503 --> 00:07:51,546
+greater than six thousand feet, the wind,
+
+219
+00:07:51,546 --> 00:07:53,105
+zero six zero degrees
+
+220
+00:07:53,105 --> 00:07:54,812
+magnetic at nine knots,
+
+221
+00:07:54,812 --> 00:07:57,411
+and cleared the flight for takeoff.
+
+222
+00:07:57,411 --> 00:07:58,821
+Fly runway heading.
+
+223
+00:07:59,021 --> 00:08:01,645
+At seven forty-two and fifty-six seconds,
+
+224
+00:08:01,645 --> 00:08:04,525
+the airplane resumed taxiing onto the runway.
+
+225
+00:08:04,525 --> 00:08:06,957
+At seven forty-three and four seconds,
+
+226
+00:08:06,957 --> 00:08:08,302
+the copilot read back
+
+227
+00:08:08,302 --> 00:08:10,350
+the takeoff clearance correctly.
+
+228
+00:08:10,350 --> 00:08:11,886
+According to the report,
+
+229
+00:08:11,886 --> 00:08:14,318
+there were no more radio transmissions
+
+230
+00:08:14,318 --> 00:08:16,302
+between the crew and the tower.
+
+231
+00:08:16,502 --> 00:08:18,428
+Using only the NTSB times,
+
+232
+00:08:18,428 --> 00:08:21,318
+we calculate that engine power began to
+
+233
+00:08:21,318 --> 00:08:24,652
+increase sixteen minutes and fourteen seconds
+
+234
+00:08:24,652 --> 00:08:27,394
+after the anti-ice application began.
+
+235
+00:08:27,394 --> 00:08:29,394
+That is our own arithmetic,
+
+236
+00:08:29,394 --> 00:08:30,876
+not an NTSB finding,
+
+237
+00:08:30,876 --> 00:08:32,358
+and the NTSB has not
+
+238
+00:08:32,358 --> 00:08:33,766
+said what it means.
+
+239
+00:08:34,166 --> 00:08:37,375
+At seven forty-three and fifty-seven seconds,
+
+240
+00:08:37,375 --> 00:08:40,085
+according to the flight data recorder,
+
+241
+00:08:40,085 --> 00:08:42,225
+engine power began to increase
+
+242
+00:08:42,225 --> 00:08:46,290
+toward the selected takeoff setting, eighty-five percent.
+
+243
+00:08:46,290 --> 00:08:48,644
+The flaps were at twenty degrees.
+
+244
+00:08:48,644 --> 00:08:50,427
+The pitch trim was set to
+
+245
+00:08:50,427 --> 00:08:52,638
+minus four point eight degrees.
+
+246
+00:08:52,638 --> 00:08:53,850
+The wing and cowl
+
+247
+00:08:53,850 --> 00:08:55,633
+anti-ice systems were on.
+
+248
+00:08:55,833 --> 00:08:58,329
+At seven forty-four and five seconds,
+
+249
+00:08:58,329 --> 00:09:00,082
+the copilot announced that
+
+250
+00:09:00,082 --> 00:09:01,566
+takeoff power was set,
+
+251
+00:09:01,566 --> 00:09:04,804
+and that the airspeed indicator was functioning.
+
+252
+00:09:04,804 --> 00:09:06,760
+At ten seconds, eighty knots.
+
+253
+00:09:06,960 --> 00:09:08,380
+Next comes a callout
+
+254
+00:09:08,380 --> 00:09:10,580
+that matters for pilots. V one.
+
+255
+00:09:10,580 --> 00:09:11,929
+The decision speed,
+
+256
+00:09:11,929 --> 00:09:13,917
+the point where a takeoff is
+
+257
+00:09:13,917 --> 00:09:16,756
+normally continued rather than rejected.
+
+258
+00:09:16,756 --> 00:09:18,460
+The copilot called it at
+
+259
+00:09:18,460 --> 00:09:21,158
+seven forty-four and eighteen seconds,
+
+260
+00:09:21,158 --> 00:09:22,364
+at a speed of one
+
+261
+00:09:22,364 --> 00:09:24,423
+hundred and thirty-six knots.
+
+262
+00:09:24,623 --> 00:09:27,601
+The flight data recorder shows something different.
+
+263
+00:09:27,601 --> 00:09:29,352
+At the moment of that callout,
+
+264
+00:09:29,352 --> 00:09:31,512
+the airplane was accelerating through
+
+265
+00:09:31,512 --> 00:09:33,556
+one hundred and twenty-seven knots.
+
+266
+00:09:33,556 --> 00:09:35,949
+The report simply records the difference.
+
+267
+00:09:35,949 --> 00:09:37,292
+It does not explain it.
+
+268
+00:09:37,492 --> 00:09:38,786
+Four seconds later,
+
+269
+00:09:38,786 --> 00:09:41,442
+the copilot called V R, rotation speed,
+
+270
+00:09:41,442 --> 00:09:43,758
+one hundred and thirty-nine knots.
+
+271
+00:09:43,758 --> 00:09:46,755
+The recorder shows the airplane accelerating
+
+272
+00:09:46,755 --> 00:09:48,798
+through one hundred and forty,
+
+273
+00:09:48,798 --> 00:09:51,931
+and the nose wheel weight-on-wheels indication
+
+274
+00:09:51,931 --> 00:09:53,838
+changing from ground to air.
+
+275
+00:09:53,838 --> 00:09:55,404
+Two seconds after that,
+
+276
+00:09:55,404 --> 00:09:56,494
+the main wheels.
+
+277
+00:09:56,694 --> 00:09:59,448
+Seven forty-four and twenty-five seconds.
+
+278
+00:09:59,448 --> 00:10:01,531
+The radio altitude is six feet.
+
+279
+00:10:01,531 --> 00:10:03,143
+The pitch angle is about
+
+280
+00:10:03,143 --> 00:10:04,822
+thirteen degrees nose up.
+
+281
+00:10:04,822 --> 00:10:06,434
+And the angle of attack,
+
+282
+00:10:06,434 --> 00:10:08,449
+the angle between the wing and
+
+283
+00:10:08,449 --> 00:10:10,397
+the air it is moving through,
+
+284
+00:10:10,397 --> 00:10:12,144
+is about nineteen degrees.
+
+285
+00:10:12,344 --> 00:10:14,636
+One second later, eleven feet.
+
+286
+00:10:14,636 --> 00:10:16,240
+Pitch eleven degrees.
+
+287
+00:10:16,240 --> 00:10:17,691
+A slight left roll,
+
+288
+00:10:17,691 --> 00:10:19,143
+one to two degrees.
+
+289
+00:10:19,143 --> 00:10:20,594
+The angle of attack
+
+290
+00:10:20,594 --> 00:10:22,427
+is about twenty degrees,
+
+291
+00:10:22,427 --> 00:10:26,018
+and both stick shakers activate, independently,
+
+292
+00:10:26,018 --> 00:10:27,622
+for about one second.
+
+293
+00:10:27,822 --> 00:10:29,496
+A stick shaker is a cockpit
+
+294
+00:10:29,496 --> 00:10:32,039
+warning that vibrates the control column.
+
+295
+00:10:32,039 --> 00:10:34,209
+It is designed to alert pilots when
+
+296
+00:10:34,209 --> 00:10:35,636
+the wing is nearing its
+
+297
+00:10:35,636 --> 00:10:37,000
+stall angle of attack.
+
+298
+00:10:37,000 --> 00:10:38,736
+The report does not say what
+
+299
+00:10:38,736 --> 00:10:41,279
+these activations mean for this accident.
+
+300
+00:10:41,479 --> 00:10:44,720
+At seven forty-four and twenty-seven seconds,
+
+301
+00:10:44,720 --> 00:10:47,169
+fourteen feet. Pitch nine degrees.
+
+302
+00:10:47,169 --> 00:10:49,834
+The angle of attack is about sixteen.
+
+303
+00:10:49,834 --> 00:10:52,354
+And the airplane transitions from a
+
+304
+00:10:52,354 --> 00:10:54,227
+left roll to a right roll.
+
+305
+00:10:54,427 --> 00:10:56,371
+The airplane is not equipped,
+
+306
+00:10:56,371 --> 00:10:57,713
+and is not required,
+
+307
+00:10:57,713 --> 00:10:59,188
+to record the position
+
+308
+00:10:59,188 --> 00:11:00,596
+of the control wheel.
+
+309
+00:11:00,596 --> 00:11:02,272
+But the report notes that
+
+310
+00:11:02,272 --> 00:11:04,149
+as the right roll increased,
+
+311
+00:11:04,149 --> 00:11:06,832
+both ailerons deflected to their limits,
+
+312
+00:11:06,832 --> 00:11:08,307
+consistent with a full
+
+313
+00:11:08,307 --> 00:11:10,653
+left-wing-down control wheel input.
+
+314
+00:11:10,653 --> 00:11:12,464
+The report does not say who
+
+315
+00:11:12,464 --> 00:11:13,939
+made the input or why.
+
+316
+00:11:14,139 --> 00:11:16,738
+At seven forty-four and thirty seconds,
+
+317
+00:11:16,738 --> 00:11:18,871
+just before the recording stops,
+
+318
+00:11:18,871 --> 00:11:20,470
+the pitch angle is about
+
+319
+00:11:20,470 --> 00:11:21,803
+six degrees nose up.
+
+320
+00:11:21,803 --> 00:11:24,869
+The bank angle is about seventy-seven degrees,
+
+321
+00:11:24,869 --> 00:11:25,935
+right wing down.
+
+322
+00:11:25,935 --> 00:11:28,201
+Both stick shakers activate again,
+
+323
+00:11:28,201 --> 00:11:30,067
+in the final second of data.
+
+324
+00:11:30,267 --> 00:11:33,113
+The radio altimeter reads thirty-one feet.
+
+325
+00:11:33,113 --> 00:11:35,147
+The report says that value was
+
+326
+00:11:35,147 --> 00:11:37,451
+likely affected by the roll angle.
+
+327
+00:11:37,651 --> 00:11:39,038
+Thirty-three seconds.
+
+328
+00:11:39,038 --> 00:11:41,680
+From the first increase in engine power,
+
+329
+00:11:41,680 --> 00:11:43,530
+to the end of the recording.
+
+330
+00:11:43,930 --> 00:11:46,812
+A preliminary review of the flight data,
+
+331
+00:11:46,812 --> 00:11:47,820
+the NTSB says,
+
+332
+00:11:47,820 --> 00:11:49,981
+did not reveal any evidence of
+
+333
+00:11:49,981 --> 00:11:52,863
+a flight control malfunction or failure.
+
+334
+00:11:52,863 --> 00:11:55,528
+And both engines continued to develop
+
+335
+00:11:55,528 --> 00:11:58,554
+takeoff power until the recording stopped.
+
+336
+00:11:58,754 --> 00:12:01,513
+Several airport cameras captured the takeoff.
+
+337
+00:12:01,513 --> 00:12:02,984
+According to the report,
+
+338
+00:12:02,984 --> 00:12:04,455
+several of them show the
+
+339
+00:12:04,455 --> 00:12:06,233
+airplane striking the ground,
+
+340
+00:12:06,233 --> 00:12:08,318
+followed by multiple explosions as
+
+341
+00:12:08,318 --> 00:12:10,218
+the impact sequence progressed.
+
+342
+00:12:10,418 --> 00:12:12,136
+Now the physical evidence.
+
+343
+00:12:12,136 --> 00:12:13,061
+On the runway,
+
+344
+00:12:13,061 --> 00:12:16,365
+investigators documented a series of scrape marks,
+
+345
+00:12:16,365 --> 00:12:18,347
+beginning about five thousand,
+
+346
+00:12:18,347 --> 00:12:20,527
+eight hundred and eight feet from
+
+347
+00:12:20,527 --> 00:12:23,104
+the approach end of runway three-three,
+
+348
+00:12:23,104 --> 00:12:24,492
+forty-two feet to the
+
+349
+00:12:24,492 --> 00:12:26,078
+right of the centerline,
+
+350
+00:12:26,078 --> 00:12:27,465
+on a heading of about
+
+351
+00:12:27,465 --> 00:12:29,844
+three thirty-eight degrees magnetic.
+
+352
+00:12:29,844 --> 00:12:31,099
+A wide area of fuel
+
+353
+00:12:31,099 --> 00:12:32,817
+residue was also observed,
+
+354
+00:12:32,817 --> 00:12:35,526
+extending about fifty-seven feet near the
+
+355
+00:12:35,526 --> 00:12:37,178
+right edge of the runway.
+
+356
+00:12:37,378 --> 00:12:39,054
+The airplane then left the
+
+357
+00:12:39,054 --> 00:12:40,665
+right side of the runway,
+
+358
+00:12:40,665 --> 00:12:42,406
+into the grass safety area,
+
+359
+00:12:42,406 --> 00:12:44,146
+about twenty degrees to the
+
+360
+00:12:44,146 --> 00:12:45,951
+right of the runway heading.
+
+361
+00:12:46,151 --> 00:12:48,511
+The wreckage path included the right
+
+362
+00:12:48,511 --> 00:12:50,478
+winglet and both winglet tips,
+
+363
+00:12:50,478 --> 00:12:52,249
+sections of the windshield,
+
+364
+00:12:52,249 --> 00:12:53,560
+the main entry door,
+
+365
+00:12:53,560 --> 00:12:55,068
+flight deck components,
+
+366
+00:12:55,068 --> 00:12:56,183
+and engine parts.
+
+367
+00:12:56,183 --> 00:12:58,871
+The debris field was about twelve hundred
+
+368
+00:12:58,871 --> 00:13:00,772
+and seventy feet long and one
+
+369
+00:13:00,772 --> 00:13:02,608
+hundred and fifty feet wide.
+
+370
+00:13:02,808 --> 00:13:05,407
+The airplane came to rest upside down,
+
+371
+00:13:05,407 --> 00:13:08,279
+on a magnetic heading of three fifty-five.
+
+372
+00:13:08,279 --> 00:13:09,099
+The cockpit,
+
+373
+00:13:09,099 --> 00:13:11,561
+cabin and tail showed thermal damage
+
+374
+00:13:11,561 --> 00:13:14,638
+consistent with a prolonged post-impact fire.
+
+375
+00:13:14,638 --> 00:13:16,553
+The wings remained attached.
+
+376
+00:13:16,553 --> 00:13:20,314
+Photographs taken immediately after the accident showed
+
+377
+00:13:20,314 --> 00:13:23,049
+the nose and main landing gear extended.
+
+378
+00:13:23,249 --> 00:13:25,499
+The report states that there was no
+
+379
+00:13:25,499 --> 00:13:27,749
+evidence of a pre-impact separation
+
+380
+00:13:27,749 --> 00:13:29,420
+of any airplane component,
+
+381
+00:13:29,420 --> 00:13:31,220
+flight control or structure.
+
+382
+00:13:31,220 --> 00:13:33,405
+The two engines remained partially
+
+383
+00:13:33,405 --> 00:13:35,012
+attached to their pylons.
+
+384
+00:13:35,012 --> 00:13:36,427
+Both contained debris,
+
+385
+00:13:36,427 --> 00:13:38,162
+and a significant amount of
+
+386
+00:13:38,162 --> 00:13:39,833
+firefighting foam and ice.
+
+387
+00:13:39,833 --> 00:13:42,469
+The report draws no conclusion from this.
+
+388
+00:13:42,869 --> 00:13:45,125
+The airport closed after the crash.
+
+389
+00:13:45,125 --> 00:13:47,189
+According to local news reports,
+
+390
+00:13:47,189 --> 00:13:50,025
+it reopened at noon on January twenty-ninth.
+
+391
+00:13:50,025 --> 00:13:52,604
+Airport officials said severe weather on
+
+392
+00:13:52,604 --> 00:13:55,183
+the field was slowing the investigation.
+
+393
+00:13:55,383 --> 00:13:57,208
+The airplane was recovered to a
+
+394
+00:13:57,208 --> 00:14:00,033
+secure storage facility for further examination.
+
+395
+00:14:00,433 --> 00:14:02,555
+The NTSB classifies this as
+
+396
+00:14:02,555 --> 00:14:04,599
+a Class Two investigation.
+
+397
+00:14:04,599 --> 00:14:05,385
+The F A A,
+
+398
+00:14:05,385 --> 00:14:08,687
+the Transportation Safety Board of Canada,
+
+399
+00:14:08,687 --> 00:14:13,482
+and the aircraft manufacturer, Bombardier, are participating.
+
+400
+00:14:13,682 --> 00:14:16,375
+The preliminary report says a transcript of
+
+401
+00:14:16,375 --> 00:14:19,381
+the cockpit voice recorder content applicable to
+
+402
+00:14:19,381 --> 00:14:21,636
+the accident flight will be released
+
+403
+00:14:21,636 --> 00:14:24,204
+as part of the investigation. Until then,
+
+404
+00:14:24,204 --> 00:14:26,458
+what we know about the cockpit comes
+
+405
+00:14:26,458 --> 00:14:28,024
+from the N T S B summary.
+
+406
+00:14:28,224 --> 00:14:30,251
+Every page of the preliminary
+
+407
+00:14:30,251 --> 00:14:32,558
+report carries the same sentence.
+
+408
+00:14:32,558 --> 00:14:34,725
+This information is preliminary
+
+409
+00:14:34,725 --> 00:14:36,263
+and subject to change.
+
+410
+00:14:36,663 --> 00:14:38,544
+So what is still unknown?
+
+411
+00:14:38,544 --> 00:14:40,275
+The NTSB has not stated
+
+412
+00:14:40,275 --> 00:14:42,232
+why the accident happened.
+
+413
+00:14:42,232 --> 00:14:43,436
+That is what the
+
+414
+00:14:43,436 --> 00:14:44,941
+final report is for,
+
+415
+00:14:44,941 --> 00:14:47,048
+and final reports often take
+
+416
+00:14:47,048 --> 00:14:48,177
+a year or more.
+
+417
+00:14:48,377 --> 00:14:50,904
+The preliminary report lists six
+
+418
+00:14:50,904 --> 00:14:54,299
+areas of ongoing work: aircraft operations,
+
+419
+00:14:54,299 --> 00:14:58,957
+aircraft performance, flight recorders, airport operations,
+
+420
+00:14:58,957 --> 00:15:02,036
+survival factors and human performance.
+
+421
+00:15:02,236 --> 00:15:04,170
+The report does not give findings
+
+422
+00:15:04,170 --> 00:15:05,459
+in any of those areas.
+
+423
+00:15:05,659 --> 00:15:07,233
+Those are open items.
+
+424
+00:15:07,233 --> 00:15:09,106
+They are not conclusions.
+
+425
+00:15:09,106 --> 00:15:11,205
+Until the NTSB publishes its
+
+426
+00:15:11,205 --> 00:15:13,603
+analysis and its probable cause,
+
+427
+00:15:13,603 --> 00:15:16,601
+nobody outside the investigation can say
+
+428
+00:15:16,601 --> 00:15:19,074
+what each of these numbers means.
+
+429
+00:15:19,474 --> 00:15:21,281
+This was LAST CONTACT.
+
+430
+00:15:21,281 --> 00:15:23,581
+Every crash leaves a record.
+
+431
+00:15:23,581 --> 00:15:25,306
+We read it carefully,
+
+432
+00:15:25,306 --> 00:15:27,853
+and we tell you where it stops.
