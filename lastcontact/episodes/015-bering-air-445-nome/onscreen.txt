@@ -1,0 +1,143 @@
+ON-SCREEN TEXT FOR EPISODE 015 (Bering Air 445). Verify each against the sources.
+
+== CARDS (index.html) ==
+RECONSTRUCTION FROM NTSB DATA · MOTION BETWEEN DATA POINTS INTERPOLATED
+ILLUSTRATIVE MODEL · CESSNA 208 · NOT THE ACCIDENT AIRPLANE
+TIME (AKST)
+—
+ALTITUDE
+—
+AIRSPEED
+—
+BANK · PITCH
+—
+NTSB AIR-26-05 · FINAL REPORT
+NTSB FINAL REPORT · AIR-26-05 · RELEASED JULY 30, 2026
+Bering Air
+445
+FEBRUARY 6, 2025 · NORTON SOUND, ALASKA
+Cessna 208B Caravan · N321BA · 1 pilot + 9 passengers
+Source: NTSB final report AIR-26-05 and public docket ANC25MA018
+THE DESCENT · ALASKA TIME (AKST) · FEBRUARY 6, 2025
+What the airplane's data shows
+Source: NTSB final report AIR-26-05 · times as published
+WEIGHT · POUNDS
+The numbers in the NTSB report
+Source: NTSB final report AIR-26-05 · takeoff weight estimate is the NTSB's
+WHAT THE NTSB FOUND · OVERSIGHT
+Outside the cockpit
+OPERATOR
+No formal flight risk assessment process or flight release tool, and none required
+OPERATOR
+Outside Nome, the go/no-go decision was left solely to the pilot
+RULES
+Dispatchers for these operators are not required to be certificated
+FAA
+Oversight inadequate to identify growth and complexity as risk factors
+FAA
+Every assessment from 2022 to 2025 found no action required
+Source: NTSB final report AIR-26-05
+THE NTSB'S OWN WORDS · FINAL REPORT AIR-26-05
+PROBABLE CAUSE
+“…the pilot’s inadequate airspeed management due to workload and degraded situation awareness, and his improper inputs leading up to and during the aerodynamic stall.”
+ALSO CAUSAL
+Operation of the airplane above maximum gross weight, which reduced the stall margin.
+CONTRIBUTING
+The operator’s inadequate safety management · the FAA’s inadequate oversight.
+NTSB RECOMMENDATIONS
+Two new · four repeated
+NEW
+Upset prevention and recovery training for most charter and air taxi operators
+NEW
+Explicit FAA surveillance criteria for fast-growing operators
+REPEATED
+Certificated dispatchers · flight data monitoring · single-engine load manifests · crash-resistant recorders
+MARCH 2026
+NWS icing forecasts for Alaska to include potential supercooled large droplet conditions
+Source: NTSB final report AIR-26-05
+WHAT THE RECORD CANNOT SHOW
+Open questions
+Which weather sources did the pilot check before the flight?
+Did he know about the two forecasts issued while he waited at Unalakleet?
+What did he see, hear or say in the last 34 seconds? There was no cockpit recorder.
+Source: NTSB final report AIR-26-05
+Last
+Contact
+BASED ON NTSB FINAL REPORT AIR-26-05 AND ITS PUBLIC DOCKET
+Independent channel · not affiliated with the NTSB, the FAA, Bering Air or any other party
+
+== SCENE.JS DATA (clock rows, weights, HUD events, markers) ==
+const EVENTS = [[-99, ''], [13.5, '15:19:35 · 99 KT · LOW AIRSPEED AWARENESS + AUTOPILOT DISCONNECT'], [26, '15:19:46 · PITCH 10–12° UP · 89 KT'], [37.5, '~15:19:57 · HEADING ~200° · ~3,100 FT'], [42.9, '15:20:03 · LAST AVIONICS DATA · 2,100 FT · 64° LEFT BANK · 30° NOSE DOWN']];
+const CLK = [['15:11', 'Pilot reports beginning a descent · ~50 mi east of Nome', 'd2'], ['15:12', 'Nome: both runways temporarily closed for deicing', 'd2'], ['15:14', 'Controller suggests slowing down · pilot acknowledges', 'd3'], ['~15:14', 'Power cut 688 → 290 HP · airspeed ~160 → toward 114 kt', 'd4'], ['15:14:55', 'Weather data: moderate or greater icing, likely SLD', 'd4'], ['15:15:30', 'Level at 6,000 ft · power up · ~126 kt', 'd6'], ['15:16', 'Cleared down to 4,000 ft', 'd6'], ['15:18', 'Power down · airspeed begins to fall again', 'd6'], ['15:19:20', 'Level at 4,000 ft · ~118 kt · nose rising to ~9°', 'd8']];
+const WT = [['Basic maximum takeoff weight', 8807, 'h1', 'var(--green)'], ['FAA-approved modification (not usable for known or forecast icing)', 9062, 'h1', 'var(--green)'], ['Takeoff weight in the pilot’s flight report', 9044, 'h3', 'var(--amber)'], ['NTSB estimate of actual takeoff weight', 9798, 'h3', 'var(--red)']];
+$('ev').textContent = e; $('ev').style.opacity = 1; }
+$('ev').textContent = k === 'e5' ? '15:20:07 · CONTROLLER: CLIMB AND MAINTAIN 4,000 FT · NO RESPONSE HEARD' : k === 'e6' ? 'LAST ADS-B 15:20:09 · 1,325 FT  ·  SATELLITE TRACKING 15:20:17 · 200 FT' : k === 'e7' ? '15:20:18 · LOW ALTITUDE ALERT · NO RESPONSE' : 'AUTOPILOT DISCONNECT → LAST ADS-B POSITION: 34 SECONDS (OUR ARITHMETIC FROM NTSB TIMES)';
+
+Keyframes used in 3D: ALT/IAS/HDG/BANK/PITCH:
+const ALT = K([[-40, 4000], [0, 4000], [4, 4000], [26, 3900], [29, 3800], [37.5, 3100], [43, 2100], [49, 1325], [57, 200]]);
+const IAS = K([[-40, 120], [-4, 118], [4, 118], [15, 99], [26, 89], [34, 72], [43, 70]]);
+const HDG = K([[-40, 260], [29, 260], [37.5, 200], [43, 200]]);
+const BANK = K([[-40, 0], [26, 0], [31, 8], [37.5, 25], [41, 45], [43, 64]]);   // + = left wing down (NTSB: 64 deg left at 15:20:03)
+const PITCH = K([[-40, 2], [-4, 2], [4, 9], [15, 9], [26, 12], [31, 3], [37.5, -12], [43, -30]]);
+
+== PHOTO/FIGURE LABELS (plan.py) ==
+# visual plan EP015 (NTSB AIR-26-05). pools resolved in mkseg.
+NT='NTSB FINAL REPORT AIR-26-05 · '; DK='NTSB DOCKET ANC25MA018 · '
+def P(f,lab,crop=None): return ('photo',f'ph/{f}.jpg',lab,crop) if crop else ('photo',f'ph/{f}.jpg',lab)
+def D(n): return ('card',n)
+def MU(*a): return ('multi',list(a))
+def C3(k): return ('3d',k)
+pr=('pool','pr'); cg=('pool','cg')
+MAP=P('map',NT+'FIG. 1 · GROUND TRACK, UNALAKLEET TO NOME')
+ACFT=P('acft',DK+'PERFORMANCE STUDY · FIG. 2 · THE ACCIDENT AIRPLANE, N321BA')
+TKS=P('tks',NT+'FIG. 2 · SURFACES PROTECTED BY THE TKS SYSTEM')
+G1K=P('g1000',NT+'FIG. 3 · TKS SWITCHES ON THE INSTRUMENT PANEL')
+YOKE=P('yoke',NT+'FIG. 4 · CONTROL WHEEL, AUTOPILOT DISCONNECT BUTTON (TEXTRON)')
+APAN=P('apanel',NT+'FIG. 5 · AUTOPILOT MODE CONTROLLER, ACCIDENT AIRPLANE')
+WRK=P('wreckcockpit',NT+'FIG. 5 (INSET) · MODE CONTROLLER LOCATION ON THE PANEL')
+PLAC=P('placard',NT+'FIG. 6 · LOW AIRSPEED AWARENESS PANEL LIGHT (TEXTRON)')
+LIFT=P('laa',NT+'FIG. 7 · EXAMPLE LIFT DETECTOR VANE (TEXTRON)')
+FC=P('icefcst',NT+'FIG. 8 · ALASKA AVIATION WEATHER UNIT ICING FORECAST, VALID 1500')
+BEA=P('beacon',NT+'FIG. 9 · VERTICAL STABILIZER WITH ICE ACCUMULATION')
+TICE=P('tail_ice',DK+'PERFORMANCE STUDY · FIG. 4 · ICE ON THE WRECKAGE (SOME FORMED AFTER IMPACT)')
+CARDS=P('cards',DK+'FLIGHT DATA FACTUAL REPORT · FIG. 1 · THE TWO SD CARDS, AS RECEIVED')
+FAST=P('fast',DK+'FLIGHT DATA FACTUAL REPORT · FIG. 5 · P&W FAST SYSTEM, AS RECEIVED')
+GE=P('gearth',DK+'FLIGHT DATA FACTUAL REPORT · FIG. 6 · END OF G1000 DATA (15:20:03) AND LAST RECEIVED POSITION')
+PFD=P('pfd2',DK+'SYSTEMS GROUP REPORT · FIG. 8 · GARMIN DISPLAY UNIT, AS RECEIVED')
+PFD1=P('pfd1',DK+'SYSTEMS GROUP REPORT · FIG. 7 · PRIMARY FLIGHT DISPLAY NO. 1')
+PFD3=P('pfd3',DK+'SYSTEMS GROUP REPORT · FIG. 9 · GARMIN GDU 1050A DISPLAY UNIT')
+GIA=P('gia',DK+'SYSTEMS GROUP REPORT · FIG. 5 · THE TWO GIA 64W UNITS')
+def PL(f,n,c=None): return P(f,DK+f'PERFORMANCE STUDY · FIG. {n}',c)
+PLAN={
+'o1':C3('cruise'),'o2':PL('p_last','LAST MINUTE OF DATA',(0,.07,1,.40)),'o3':C3('d'),
+'o4':MU(CARDS,PFD,GIA),'o5':P('hdr','NTSB.GOV · FINAL REPORT AIR-26-05'),'o6':D('case'),
+'a1':ACFT,'a2':MU(G1K,P('acft',DK+'PERFORMANCE STUDY · FIG. 2 · THE ACCIDENT AIRPLANE, N321BA',(.25,.1,.85,.8))),
+'a4':MAP,'a5':MU(P('map',NT+'FIG. 1 · GROUND TRACK, UNALAKLEET TO NOME',(.4,0,1,.8)),PL('p_alt2','ALTITUDE AND AIRSPEED, LAST 15 MINUTES',(0,.08,1,.40))),
+'a6':MU(YOKE,APAN),
+'b1':MU(CARDS,PFD1,FAST),'b2':MU(TKS,G1K),'b3':MU(P('tks',NT+'FIG. 2 · SURFACES PROTECTED BY THE TKS SYSTEM',(.0,.0,1,.6)),G1K),'b4':MU(PLAC,LIFT,YOKE),
+'c1':P('map',NT+'FIG. 1 · GROUND TRACK, UNALAKLEET TO NOME',(.2,.1,.9,.9)),'c2':FC,'c3':MU(P('icefcst',NT+'FIG. 8 · AAWU ICING FORECAST, VALID 1500',(.1,.0,.9,.7)),pr),'c4':pr,
+'d2':MU(PL('p_alt2','ALTITUDE AND AIRSPEED, LAST 15 MINUTES',(0,.08,1,.40)),D('clock')),'d3':D('clock'),'d4':MU(D('clock'),PL('p_ias','AIRSPEED, WHOLE FLIGHT')),
+'d6':MU(PL('p_ias','AIRSPEED, WHOLE FLIGHT'),PL('p_hp','CALCULATED HORSEPOWER')),
+'d8':C3('d'),
+'e1':C3('d'),'e2':MU(C3('d'),PL('p_att','PITCH, BANK AND HEADING, LAST MINUTE',(0,.07,1,.40))),'e3':MU(C3('d'),PL('p_att','PITCH, BANK AND HEADING, LAST MINUTE',(0,.62,1,.97))),'e4':MU(C3('d'),PL('p_last','ALTITUDE, CLIMB RATE AND AIRSPEED, LAST MINUTE',(0,.07,1,.40))),'e5':C3('d'),'e6':MU(GE,C3('d')),'e7':C3('d'),
+'e8':PL('p_last','LAST MINUTE OF DATA · AUTOPILOT DISCONNECT AND STALL MARKERS',(0,.07,1,.40)),
+'f1':cg,'f2':MU(WRK,PFD3,APAN),'f3':MU(BEA,TICE),
+'g2':MU(PL('p_aoa','ANGLE OF ATTACK'),PL('p_pitch','PITCH ATTITUDE')),
+'g3':MU(P('p_clcurve',DK+'PERFORMANCE STUDY · EFFECT OF ICE ON LIFT COEFFICIENT (NASA)'),PL('p_cl','LIFT COEFFICIENT, LAST MINUTE',(0,.07,1,.40))),
+'h1':D('wt'),'h3':MU(D('wt'),P('r_eng',DK+'FLIGHT DATA FACTUAL REPORT · ENGINE AND FUEL DATA')),
+'h4':MU(P('r_eng',DK+'FLIGHT DATA FACTUAL REPORT · ENGINE AND FUEL DATA'),CARDS),
+'h7':P('r_eng',DK+'FLIGHT DATA FACTUAL REPORT · ENGINE AND FUEL DATA'),
+'i1':D('org'),'i3':MU(D('org'),P('risk',NT+'FIG. 10 · LEVEL OF CONCERN DECISION MATRIX, FAA ORDER 8900.1')),
+'j2':MU(P('ap_bar',DK+'FLIGHT DATA FACTUAL REPORT · FIG. 3 · AFCS STATUS BOX, AUTOMATIC DISCONNECT'),P('r_ap',DK+'FLIGHT DATA FACTUAL REPORT · FIG. 2 · AFCS ENGAGED')),
+'j3':MU(PL('p_pitch','PITCH ATTITUDE'),PL('p_aoa','ANGLE OF ATTACK')),
+'k1':D('cause'),'k2':D('cause'),'k3':D('cause'),
+'m1':D('recs'),'m3':D('recs'),
+'q1':D('unk'),'q2':D('unk'),'z1':D('end'),'z2':D('end'),
+}
+
+
+== THUMBNAILS ==
+A: 3D render (chip 3D RECONSTRUCTION) + red panel '64°' 'LEFT BANK · LAST DATA' + tag NTSB + 'BERING AIR 445' / 'NTSB FINAL REPORT'.
+B: question panel 'NO BLACK BOX. WHAT DID IT SHOW?' + official photo of N321BA + tag NTSB.
+Title candidates: 'Bering Air 445: The Memory Card That Held the Whole Flight'; 'Bering Air 445: The Final 34 Seconds of Recorded Data'.
+FILE FOOTAGE label: 'FILE FOOTAGE · U.S. COAST GUARD HELICOPTER ICE LANDING OFF NOME, 2012 · DVIDS · NOT THE ACCIDENT'
