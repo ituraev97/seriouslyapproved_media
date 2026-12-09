@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-07)
+# FIX FIRST — automatic health check of this channel (2026-12-09)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -256,18 +256,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,309,944 | 21 min | Flight Investigator (9,600 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
-- 994,899 | 19 min | AP Way (5,160 subs, 2 mo) | The REAL Cause of Deadly Learjet 60 Crash in Florida | vFsx0ioIi4g
-- 671,243 | 28 min | The US Sun (42,500 subs, 11 mo) | Final 30 seconds of terror for 9 screaming Learjet passengers killed in crash | The US Sun | ANNuVIqe8e8
-- 548,563 | 19 min | Airborne Aviation (2,550 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
-- 520,785 | 28 min | Pro Filmaya (17,300 subs, 13 mo) | Plane Crash Ke Bad Akela Aadmi Fas Gya Artic Ke Barfile Maidan Me ( Arctic Movie Explain In Hindi  | 4W7-RjdzK9w
-- 492,306 | 35 min | Razzu kaliya (9,370 subs, 7 mo) | Plane Crash Ke Baad Barfili Wadi Mein Phans Gaya Pilot, Zinda Bachna Namumkin Tha! | svbYpkHqMwQ
-- 477,498 | 22 min | Rewynd3D (15,100 subs, 2 mo) | What Happened Inside the United Airline Flight 175? | GZLfUvXO84A
-- 414,740 | 29 min | Raymond Whitaker (58,400 subs, 5 mo) | Funeral Director Explains 9 Things Done to Aaliyah's Body After the Overloaded Plane Crash | JkuZBCRUaOE
-- 401,680 | 15 min | Tatium (2,090 subs, 2 mo) | Florida Learjet Crash: How All 9 Were Found and Named | 5y65hDEAOO8
-- 400,444 | 29 min | AfterRadar (3,410 subs, 4 mo) | The Learjet Mystery SOLVED? | Reasons behind the Crash | 8gRsVB8_O18
-- 394,160 | 12 min | Wealth Unframed (1,660 subs, 2 mo) | Learjet Crash Update: The Black Box Is Out. Who Was Flying? | Lgy-JWFRx0Y
-- 390,050 | 20 min | ZN Explain (51,100 subs, 7 mo) | Plane Crash Se To Bach Gayi Par Samundar Mein Maut Pakki Hai | The One 2022 Movie Explained in Hindi | st8avWfsek4
-- 355,888 | 29 min | Winter is Coming (3,710 subs, 2 mo) | Investigators Went Back to the Learjet Crash Site — What They Found Is Disturbing | _QFbHWRMRuE
-- 299,624 | 48 min | AfterRadar (3,410 subs, 4 mo) | The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash | hQuzTQLLt1g
-- 3,051,379 | 13 min | Flying for Money (81,700 subs, 62 mo) | Learjet 60 Crash: What Was She Trying to Tell the Captain? | LktQRU8OD4Y
+- 1,311,066 | 21 min | Flight Investigator (9,600 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
+- 550,174 | 19 min | Airborne Aviation (2,560 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
+- 494,622 | 35 min | Razzu kaliya (9,430 subs, 7 mo) | Plane Crash Ke Baad Barfili Wadi Mein Phans Gaya Pilot, Zinda Bachna Namumkin Tha! | svbYpkHqMwQ
+- 492,842 | 22 min | Rewynd3D (15,300 subs, 2 mo) | What Happened Inside the United Airline Flight 175? | GZLfUvXO84A
+- 420,420 | 29 min | Raymond Whitaker (61,300 subs, 5 mo) | Funeral Director Explains 9 Things Done to Aaliyah's Body After the Overloaded Plane Crash | JkuZBCRUaOE
+- 412,545 | 15 min | Tatium (2,110 subs, 2 mo) | Florida Learjet Crash: How All 9 Were Found and Named | 5y65hDEAOO8
+- 410,613 | 20 min | ZN Explain (51,500 subs, 7 mo) | Plane Crash Se To Bach Gayi Par Samundar Mein Maut Pakki Hai | The One 2022 Movie Explained in Hindi | st8avWfsek4
+- 400,756 | 29 min | AfterRadar (3,510 subs, 4 mo) | The Learjet Mystery SOLVED? | Reasons behind the Crash | 8gRsVB8_O18
+- 394,242 | 12 min | Wealth Unframed (1,670 subs, 2 mo) | Learjet Crash Update: The Black Box Is Out. Who Was Flying? | Lgy-JWFRx0Y
+- 371,475 | 29 min | Winter is Coming (3,820 subs, 2 mo) | Investigators Went Back to the Learjet Crash Site — What They Found Is Disturbing | _QFbHWRMRuE
+- 300,897 | 48 min | AfterRadar (3,510 subs, 4 mo) | The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash | hQuzTQLLt1g
+- 285,849 | 19 min | The Last Viewing (2,380 subs, 1 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
+- 274,737 | 16 min | AP Way (5,390 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
+- 1,555,881 | 26 min | Polarisyn (23,000 subs, 241 mo) | Everyone Blamed the Pilots. Then This Came Out… | Na336mhIlt4
+- 1,404,012 | 11 min | Flying for Money (81,700 subs, 62 mo) | Learjet 60 Crash: What the NTSB Found—and What’s Missing | pMeSwUYHD0c
