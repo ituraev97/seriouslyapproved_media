@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-09)
+# FIX FIRST — automatic health check of this channel (2026-12-10)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -256,18 +256,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,311,066 | 21 min | Flight Investigator (9,600 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
-- 550,174 | 19 min | Airborne Aviation (2,560 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
-- 494,622 | 35 min | Razzu kaliya (9,430 subs, 7 mo) | Plane Crash Ke Baad Barfili Wadi Mein Phans Gaya Pilot, Zinda Bachna Namumkin Tha! | svbYpkHqMwQ
-- 492,842 | 22 min | Rewynd3D (15,300 subs, 2 mo) | What Happened Inside the United Airline Flight 175? | GZLfUvXO84A
-- 420,420 | 29 min | Raymond Whitaker (61,300 subs, 5 mo) | Funeral Director Explains 9 Things Done to Aaliyah's Body After the Overloaded Plane Crash | JkuZBCRUaOE
-- 412,545 | 15 min | Tatium (2,110 subs, 2 mo) | Florida Learjet Crash: How All 9 Were Found and Named | 5y65hDEAOO8
-- 410,613 | 20 min | ZN Explain (51,500 subs, 7 mo) | Plane Crash Se To Bach Gayi Par Samundar Mein Maut Pakki Hai | The One 2022 Movie Explained in Hindi | st8avWfsek4
-- 400,756 | 29 min | AfterRadar (3,510 subs, 4 mo) | The Learjet Mystery SOLVED? | Reasons behind the Crash | 8gRsVB8_O18
-- 394,242 | 12 min | Wealth Unframed (1,670 subs, 2 mo) | Learjet Crash Update: The Black Box Is Out. Who Was Flying? | Lgy-JWFRx0Y
-- 371,475 | 29 min | Winter is Coming (3,820 subs, 2 mo) | Investigators Went Back to the Learjet Crash Site — What They Found Is Disturbing | _QFbHWRMRuE
-- 300,897 | 48 min | AfterRadar (3,510 subs, 4 mo) | The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash | hQuzTQLLt1g
-- 285,849 | 19 min | The Last Viewing (2,380 subs, 1 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
-- 274,737 | 16 min | AP Way (5,390 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
-- 1,555,881 | 26 min | Polarisyn (23,000 subs, 241 mo) | Everyone Blamed the Pilots. Then This Came Out… | Na336mhIlt4
-- 1,404,012 | 11 min | Flying for Money (81,700 subs, 62 mo) | Learjet 60 Crash: What the NTSB Found—and What’s Missing | pMeSwUYHD0c
+- 1,311,396 | 21 min | Flight Investigator (9,610 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
+- 550,831 | 19 min | Airborne Aviation (2,600 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
+- 496,058 | 35 min | Razzu kaliya (9,440 subs, 7 mo) | Plane Crash Ke Baad Barfili Wadi Mein Phans Gaya Pilot, Zinda Bachna Namumkin Tha! | svbYpkHqMwQ
+- 417,798 | 15 min | Tatium (2,120 subs, 2 mo) | Florida Learjet Crash: How All 9 Were Found and Named | 5y65hDEAOO8
+- 400,969 | 29 min | AfterRadar (3,640 subs, 4 mo) | The Learjet Mystery SOLVED? | Reasons behind the Crash | 8gRsVB8_O18
+- 394,286 | 12 min | Wealth Unframed (1,670 subs, 2 mo) | Learjet Crash Update: The Black Box Is Out. Who Was Flying? | Lgy-JWFRx0Y
+- 380,911 | 29 min | Winter is Coming (3,870 subs, 2 mo) | Investigators Went Back to the Learjet Crash Site — What They Found Is Disturbing | _QFbHWRMRuE
+- 301,810 | 16 min | AP Way (5,500 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
+- 301,459 | 48 min | AfterRadar (3,640 subs, 4 mo) | The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash | hQuzTQLLt1g
+- 289,964 | 19 min | The Last Viewing (2,430 subs, 1 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
+- 269,704 | 23 min | The Last Viewing (2,430 subs, 1 mo) | What the Pilot Who Found Buddy Holly's Plane Saw That Morning | GlKvJIIhVzk
+- 221,686 | 25 min | Death Decoded (16,200 subs, 8 mo) | What It Feels Like To Die In The Florida LEARJET 60 Crash (According to Science) | i7UwWPZlgD4
+- 212,929 | 10 min | Sec by sec (1,440 subs, 3 mo) | 17 Other Jets Were in the Same Sky. Only the Florida Learjet Fell. | tT8TTH12-Ho
+- 204,347 | 23 min | True Survival Stories (11,800 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
+- 1,404,422 | 11 min | Flying for Money (81,700 subs, 62 mo) | Learjet 60 Crash: What the NTSB Found—and What’s Missing | pMeSwUYHD0c
