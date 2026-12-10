@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-10
+# Ideas for today — 2026-12-11
 
 Written automatically by the analytics dashboard. Verdict: 13 140 просм. при 10 подписчиках; лучшие шортсы про находки NTSB — 1 018–1 290 просм. (score 6.1–7.8), а 4 лонга за 7 дней — 0–4 просм.
 
