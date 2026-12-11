@@ -273,18 +273,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,311,396 | 21 min | Flight Investigator (9,610 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
-- 550,831 | 19 min | Airborne Aviation (2,600 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
-- 496,058 | 35 min | Razzu kaliya (9,440 subs, 7 mo) | Plane Crash Ke Baad Barfili Wadi Mein Phans Gaya Pilot, Zinda Bachna Namumkin Tha! | svbYpkHqMwQ
-- 417,798 | 15 min | Tatium (2,120 subs, 2 mo) | Florida Learjet Crash: How All 9 Were Found and Named | 5y65hDEAOO8
-- 400,969 | 29 min | AfterRadar (3,640 subs, 4 mo) | The Learjet Mystery SOLVED? | Reasons behind the Crash | 8gRsVB8_O18
-- 394,286 | 12 min | Wealth Unframed (1,670 subs, 2 mo) | Learjet Crash Update: The Black Box Is Out. Who Was Flying? | Lgy-JWFRx0Y
-- 380,911 | 29 min | Winter is Coming (3,870 subs, 2 mo) | Investigators Went Back to the Learjet Crash Site — What They Found Is Disturbing | _QFbHWRMRuE
-- 301,810 | 16 min | AP Way (5,500 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
-- 301,459 | 48 min | AfterRadar (3,640 subs, 4 mo) | The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash | hQuzTQLLt1g
-- 289,964 | 19 min | The Last Viewing (2,430 subs, 1 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
-- 269,704 | 23 min | The Last Viewing (2,430 subs, 1 mo) | What the Pilot Who Found Buddy Holly's Plane Saw That Morning | GlKvJIIhVzk
-- 221,686 | 25 min | Death Decoded (16,200 subs, 8 mo) | What It Feels Like To Die In The Florida LEARJET 60 Crash (According to Science) | i7UwWPZlgD4
-- 212,929 | 10 min | Sec by sec (1,440 subs, 3 mo) | 17 Other Jets Were in the Same Sky. Only the Florida Learjet Fell. | tT8TTH12-Ho
-- 204,347 | 23 min | True Survival Stories (11,800 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
-- 1,404,422 | 11 min | Flying for Money (81,700 subs, 62 mo) | Learjet 60 Crash: What the NTSB Found—and What’s Missing | pMeSwUYHD0c
+- 1,311,662 | 21 min | Flight Investigator (9,600 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
+- 551,627 | 19 min | Airborne Aviation (2,610 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
+- 424,399 | 15 min | Tatium (2,120 subs, 2 mo) | Florida Learjet Crash: How All 9 Were Found and Named | 5y65hDEAOO8
+- 401,143 | 29 min | AfterRadar (3,920 subs, 4 mo) | Is The Learjet Accident Really Solved? | Reasons behind the Fall | 8gRsVB8_O18
+- 394,327 | 12 min | Wealth Unframed (1,680 subs, 2 mo) | Learjet Crash Update: The Black Box Is Out. Who Was Flying? | Lgy-JWFRx0Y
+- 387,245 | 29 min | Winter is Coming (3,930 subs, 2 mo) | Investigators Went Back to the Learjet Crash Site — What They Found Is Disturbing | _QFbHWRMRuE
+- 316,554 | 16 min | AP Way (5,620 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
+- 301,949 | 48 min | AfterRadar (3,920 subs, 4 mo) | The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash | hQuzTQLLt1g
+- 293,966 | 19 min | The Last Viewing (2,480 subs, 1 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
+- 275,505 | 23 min | The Last Viewing (2,480 subs, 1 mo) | What the Pilot Who Found Buddy Holly's Plane Saw That Morning | GlKvJIIhVzk
+- 222,628 | 25 min | Death Decoded (16,300 subs, 8 mo) | What It Feels Like To Die In The Florida LEARJET 60 Crash (According to Science) | i7UwWPZlgD4
+- 213,130 | 10 min | Sec by sec (1,440 subs, 3 mo) | 17 Other Jets Were in the Same Sky. Only the Florida Learjet Fell. | tT8TTH12-Ho
+- 207,077 | 23 min | True Survival Stories (11,800 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
+- 205,332 | 9 min | Prometheus History (39,800 subs, 18 mo) | The Worst Airplane Crashes Ever | bDhssbVUGno
+- 196,076 | 32 min | Raymond Whitaker (63,800 subs, 5 mo) | Funeral Director Explains 9 Things Done to Buddy Holly’s Body After The Day the Music Died | aLtolzfJyGc
