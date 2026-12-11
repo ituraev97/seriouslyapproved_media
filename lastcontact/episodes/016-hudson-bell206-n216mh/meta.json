@@ -32,10 +32,18 @@
  ],
  "duration": "14:42",
  "youtube_long": {
-  "run": "lc-016-long2"
+  "run": "lc-016-long3",
+  "videoId": "KjxnNEGooFI",
+  "url": "https://youtu.be/KjxnNEGooFI"
  },
  "shorts": {
-  "lc-016-s1": "2026-12-11 09:00 ET",
-  "lc-016-s2": "2026-12-11 17:30 ET"
+  "lc-016-s1": {
+   "videoId": "0PAh6OaHtSk",
+   "publishAt": "2026-12-11T14:00:00Z"
+  },
+  "lc-016-s2": {
+   "videoId": "rSHC3w3_Qoo",
+   "publishAt": "2026-12-11T22:30:00Z"
+  }
  }
 }
