@@ -1,0 +1,41 @@
+{
+ "channel": "lastcontact",
+ "title": "A Bird Struck This Helicopter Over the Hudson",
+ "description": "On April 10, 2025, a Bell 206L-4 tour helicopter broke up in the air over the Hudson River near Jersey City, New Jersey. On December 10, 2026, the NTSB released its final report (AIR-26-07). This video walks through what that report says: the flight data, the wreckage, the rotor blades, the bird remains, the certification rules, the information available about bird hazards, the missing recorders, the probable cause and the recommendations.\n\nEverything stated as a finding or cause is attributed to the NTSB. Where we do our own arithmetic (for example, that about 14 percent of the 4,007 reported bird strikes involved a bird heavier than 2.2 pounds), we say so. The 3D shot is an illustrative model, not the accident helicopter, and it does not depict the breakup. This channel is independent and is not affiliated with the NTSB, the FAA or any operator. No names of crew, passengers or staff are used. Narration is a synthetic AI voice.\n\nCHAPTERS\n0:00 The last data point\n0:32 The report\n0:57 The flight\n2:23 The breakup\n3:08 The wreckage\n4:14 Ruling things out\n5:06 The rotor blades\n6:04 The bird remains\n7:14 Why a goose matters\n8:04 The rule gap\n9:26 Bird-hazard forecasting\n10:44 The pulse light\n11:24 No recorders\n12:18 The NTSB probable cause\n12:52 Recommendations\n13:46 What the record cannot show\n\nSOURCES\nNTSB Aviation Investigation Report AIR-26-07, investigation ERA25MA171: https://www.ntsb.gov/investigations/Pages/ERA25MA171.aspx\nNTSB press release, December 10, 2026: https://www.ntsb.gov/news/press-releases/Pages/nr-20261210.aspx\nNTSB public docket ERA25MA171: https://data.ntsb.gov/Docket/?NTSBNumber=ERA25MA171\n\nFOOTAGE AND GRAPHICS\nNTSB B-roll and report figures and photographs (U.S. government works, public domain), labeled on screen. Short news clips of the NTSB's wreckage examination, press briefing and report graphics are labeled on screen with the outlet name (WPLG Local 10, CBS News Chicago, CBS New York, CBS News 24/7, ABC7 New York, ABC7 Chicago with a Flightradar24 graphic, as broadcast).\n3D model: Bell 206 (Non Textured) by Claudius (Sketchfab), CC BY 4.0, https://sketchfab.com/3d-models/bell206non-textured-fcb2a4bd322e4bb2b03f6c1b1c6dd0c5\nSky lighting: Poly Haven HDRI \"Kloofendal 48d Partly Cloudy (Pure Sky)\", CC0.\n\nMUSIC AND SOUND (CC BY)\n\"Kissing Streams\" by Rivers and Leaves — CC BY — https://www.jamendo.com/track/1665671\n\"Sad Piano\" by Alexander Blu — CC BY — https://www.jamendo.com/track/1476512\n\"Soft Orange Glow\" by Josh Woodward — CC BY — https://www.jamendo.com/track/215756\n\"Far Away\" by VITNE — CC BY — https://www.jamendo.com/track/1447645\n\"Ghost\" by madelyn munsell — CC BY — https://www.jamendo.com/track/1174818\n\"2 Impact Wet\" by original_sound — CC BY — https://freesound.org/people/original_sound/sounds/376818\n\"Cinematic Impact Boom Drama 2022\" by EminYILDIRIM — CC BY — https://freesound.org/people/EminYILDIRIM/sounds/648155\n\"Page Turn (1)\" by DrMinky — CC BY — https://freesound.org/people/DrMinky/sounds/167047\n\"Suspense Whoosh/Transition 01\" by tyops — CC BY — https://freesound.org/people/tyops/sounds/275145\n\"Whoosh Transitional Sound\" by alirabiei — CC BY — https://freesound.org/people/alirabiei/sounds/491854\n\"cinematic boom 130730_06.wav\" by klankbeeld — CC BY — https://freesound.org/people/klankbeeld/sounds/195790\n\n#planecrash #aviation #NTSB #aircrashinvestigation #aviationsafety",
+ "tags": [
+  "NTSB",
+  "Hudson River helicopter",
+  "Bell 206",
+  "helicopter crash",
+  "bird strike",
+  "NTSB final report",
+  "AIR-26-07",
+  "Jersey City",
+  "aviation",
+  "air crash investigation",
+  "plane crash"
+ ],
+ "categoryId": "27",
+ "publishAt": "2026-12-11T19:00:00Z",
+ "type": "long",
+ "containsSyntheticMedia": false,
+ "comment": "Which finding in the NTSB report stood out to you most, and why? Music and sound credits are in the description (CC BY).",
+ "voice": "Chatterbox Turbo lc",
+ "scheduled": "2026-12-11 14:00 ET",
+ "packaging_ack": true,
+ "cut_lines_from_voice": [
+  "m1",
+  "p1",
+  "i1",
+  "i2",
+  "b2"
+ ],
+ "duration": "14:42",
+ "youtube_long": {
+  "run": "lc-016-long2"
+ },
+ "shorts": {
+  "lc-016-s1": "2026-12-11 09:00 ET",
+  "lc-016-s2": "2026-12-11 17:30 ET"
+ }
+}

@@ -1,0 +1,4 @@
+# Research EP016
+Case chosen 2026-12-11: NTSB final report AIR-26-07 (ERA25MA171) press release 2026-12-10 - the freshest U.S. case with official material (hours old). Not in used_cases.json (ep009/007 are the 2009 Hudson A320 ditching, a different event).
+Demand (YouTube Data API, 2026-12-11): news clips of the final report same day (CBS NY, ABC7, FOX5); first small-channel explainers posted 2026-12-11 (One Small Cause, Root Cause Files, Open Dossier, News Today); earlier docket/prelim coverage 12k-65k views per news clip; Captain Steeeve 2025 videos on the case. Competition is just starting -> window is open. Ideas: ideas/next.md P1 20261211-lastcontact-1.
+Fact-check: independent agent, 9 FIX items applied (c2 721 ft, d1 four findings, e4 attribution, f4 average body mass, h2 exact quote, h3, i2, o11, o12, m1 heliport METAR) + notes.
