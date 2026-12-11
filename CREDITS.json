@@ -344,5 +344,13 @@
   "livery": "blue/white private livery (Robinson R66; no license-clean R44/Bell 407 found)",
   "materials": "R66_Body / Exterior_Base = paint; Glass, Skids, Blade_Main, Blur_Main (rotor blur disc - hide for still rotor), full cockpit gauges.",
   "note": "glTF Y-up; nose +Z; length 12.27 units -> scale x0.9533 for real length (extent xyz [11.07, 3.6, 12.27])."
+ },
+ "bell206": {
+  "title": "Bell 206 (Non Textured)",
+  "author": "Claudius",
+  "profile": "https://sketchfab.com/",
+  "url": "https://sketchfab.com/3d-models/bell206non-textured-fcb2a4bd322e4bb2b03f6c1b1c6dd0c5",
+  "license": "CC Attribution",
+  "note": "SketchUp edge lines drawn as Line objects (hide them); nose = +x; remove original 4 blade triangles and add own 2-blade rotor (Bell 206 has two blades)"
  }
 }
