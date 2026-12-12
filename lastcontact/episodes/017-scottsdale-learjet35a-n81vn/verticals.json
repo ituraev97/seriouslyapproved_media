@@ -1,0 +1,293 @@
+[
+ {
+  "file": "pub/s1.mp4",
+  "type": "short",
+  "duration_s": 25.8,
+  "size_mb": 7.1,
+  "source_line_ids": [
+   "o1(from \"A Learjet thirty-five A touches down\")",
+   "o2",
+   "o3"
+  ],
+  "template": "3D-led (reconstruction + figure)",
+  "title": "NTSB: Learjet Touched Down, 20 Seconds to Impact #shorts",
+  "description": "A Learjet touches down before the aiming point markings in clear weather. Then, by our arithmetic, about 20 seconds to impact (NTSB WPR25FA088).\nFull breakdown on the channel. #planecrash #aviation #NTSB #shorts",
+  "scorecard": {
+   "hook": 3,
+   "payoff": 2,
+   "fresh": 2,
+   "clarity": 1,
+   "total": 8
+  },
+  "qa_gate": {
+   "verdict": "PASS",
+   "raw_verdict": "WARN",
+   "fails": [],
+   "picture_share": 0.621,
+   "mix_voice_over_bg_db": 16.5,
+   "note": "warn: text-blocks heuristic only",
+   "repeat_share": 0.0,
+   "srvrep": "sampled 0.0 corrected 0.0"
+  },
+  "labels": "all burned-in labels re-drawn full width in footer band y1566-1750 (3D plates, figure captions, FILE FOOTAGE, card text/footnotes)"
+ },
+ {
+  "file": "pub/s2.mp4",
+  "type": "short",
+  "duration_s": 41.5,
+  "size_mb": 3.8,
+  "source_line_ids": [
+   "c1",
+   "c2",
+   "c3",
+   "c4"
+  ],
+  "template": "document/figure-led (NTSB Fig. 2 golf-course video)",
+  "title": "NTSB: 11 Seconds of Video on Short Final #shorts",
+  "description": "An 11-second golf-course video shows the left main gear trailing aft on short final, per the NTSB final report (WPR25FA088).\nFull breakdown on the channel. #planecrash #aviation #NTSB #shorts",
+  "scorecard": {
+   "hook": 3,
+   "payoff": 2,
+   "fresh": 2,
+   "clarity": 1,
+   "total": 8
+  },
+  "qa_gate": {
+   "verdict": "PASS",
+   "raw_verdict": "WARN",
+   "fails": [],
+   "picture_share": 0.588,
+   "mix_voice_over_bg_db": 15.7,
+   "note": "warn: text-blocks heuristic only",
+   "repeat_share": 0.0,
+   "srvrep": "sampled 0.0 corrected 0.0"
+  },
+  "labels": "all burned-in labels re-drawn full width in footer band y1566-1750 (3D plates, figure captions, FILE FOOTAGE, card text/footnotes)"
+ },
+ {
+  "file": "pub/s3.mp4",
+  "type": "short",
+  "duration_s": 36.3,
+  "size_mb": 6.2,
+  "source_line_ids": [
+   "f5",
+   "f6",
+   "g1"
+  ],
+  "template": "photo/docket-led (NTSB docket photos + diagram card)",
+  "title": "NTSB: The Pin Was Not in the Casting #shorts",
+  "description": "The NTSB found the aft trunnion pin still in the fitting on the spar, not in the casting, with a large pile of grease below it (WPR25FA088).\nFull breakdown on the channel. #planecrash #aviation #NTSB #shorts",
+  "scorecard": {
+   "hook": 3,
+   "payoff": 3,
+   "fresh": 2,
+   "clarity": 1,
+   "total": 9
+  },
+  "qa_gate": {
+   "verdict": "PASS",
+   "raw_verdict": "WARN",
+   "fails": [],
+   "picture_share": 0.615,
+   "mix_voice_over_bg_db": 22.5,
+   "note": "warn: text-blocks heuristic only",
+   "repeat_share": 0.0,
+   "srvrep": "sampled 0.0 corrected 0.0"
+  },
+  "labels": "all burned-in labels re-drawn full width in footer band y1566-1750 (3D plates, figure captions, FILE FOOTAGE, card text/footnotes)"
+ },
+ {
+  "file": "pub/s4.mp4",
+  "type": "short",
+  "duration_s": 34.0,
+  "size_mb": 7.9,
+  "source_line_ids": [
+   "o7 (from \"A pin that was not within its casting\")",
+   "o8",
+   "+2.0 s on-screen end card \"Full story on the channel.\""
+  ],
+  "template": "footage-led trailer + end card",
+  "title": "NTSB: Pin Not in Place, a 2-Hour Check #shorts",
+  "description": "A pin not within its casting. A service bulletin inspection the NTSB estimates at about two hours per airplane. NTSB WPR25FA088.\nFull breakdown on the channel. #planecrash #aviation #NTSB #shorts",
+  "scorecard": {
+   "hook": 3,
+   "payoff": 2,
+   "fresh": 2,
+   "clarity": 1,
+   "total": 8
+  },
+  "qa_gate": {
+   "verdict": "PASS",
+   "raw_verdict": "WARN",
+   "fails": [],
+   "picture_share": 0.615,
+   "mix_voice_over_bg_db": 17.2,
+   "note": "warn: text-blocks heuristic only",
+   "repeat_share": 0.0,
+   "srvrep": "sampled 0.0 corrected 0.0"
+  },
+  "labels": "all burned-in labels re-drawn full width in footer band y1566-1750 (3D plates, figure captions, FILE FOOTAGE, card text/footnotes)"
+ },
+ {
+  "file": "pub/t1.mp4",
+  "type": "tiktok",
+  "duration_s": 73.3,
+  "size_mb": 15.6,
+  "source_line_ids": [
+   "b1",
+   "b2",
+   "b4",
+   "b5",
+   "b6"
+  ],
+  "template": "document/CVR-text-led",
+  "title": null,
+  "caption": "Nearly five minutes before landing, the cockpit voice recorder picked up something. Here is what the NTSB printed in its report on the Scottsdale Learjet 35A accident. #planecrash #aviation #NTSB #aviationtiktok #fyp",
+  "qa_gate": {
+   "verdict": "PASS",
+   "raw_verdict": "FAIL",
+   "fails": [],
+   "picture_share": 0.615,
+   "mix_voice_over_bg_db": 18.6,
+   "note": "warn: text-blocks heuristic only; raw FAIL is only the 60 s Shorts cap, not applicable to TikTok",
+   "repeat_share": 0.0,
+   "srvrep": "sampled 0.0 corrected 0.0"
+  },
+  "labels": "all burned-in labels re-drawn full width in footer band y1566-1750 (3D plates, figure captions, FILE FOOTAGE, card text/footnotes)"
+ },
+ {
+  "file": "pub/t2.mp4",
+  "type": "tiktok",
+  "duration_s": 69.5,
+  "size_mb": 12.7,
+  "source_line_ids": [
+   "h1",
+   "h2",
+   "h3",
+   "h4",
+   "h5"
+  ],
+  "template": "photo/diagram-led",
+  "title": null,
+  "caption": "The June 2024 hard-landing inspection and what the NTSB concluded about the aft trunnion pin installation (Scottsdale Learjet 35A, WPR25FA088). #planecrash #aviation #NTSB #aviationtiktok #fyp",
+  "qa_gate": {
+   "verdict": "PASS",
+   "raw_verdict": "FAIL",
+   "fails": [],
+   "picture_share": 0.615,
+   "mix_voice_over_bg_db": 18.2,
+   "note": "warn: text-blocks heuristic only; raw FAIL is only the 60 s Shorts cap, not applicable to TikTok",
+   "repeat_share": 0.0,
+   "srvrep": "sampled 0.0 corrected 0.0"
+  },
+  "labels": "all burned-in labels re-drawn full width in footer band y1566-1750 (3D plates, figure captions, FILE FOOTAGE, card text/footnotes)"
+ },
+ {
+  "file": "pub/t3.mp4",
+  "type": "tiktok",
+  "duration_s": 77.4,
+  "size_mb": 17.6,
+  "source_line_ids": [
+   "k1",
+   "k2",
+   "k3",
+   "k4",
+   "k5"
+  ],
+  "template": "text-card + file-footage-led",
+  "title": null,
+  "caption": "Three earlier events the NTSB lists where Learjet gear disconnected because the retaining bolt was not engaged through the aft pin: 1995, 2001, 2008. #planecrash #aviation #NTSB #aviationtiktok #fyp",
+  "qa_gate": {
+   "verdict": "PASS",
+   "raw_verdict": "FAIL",
+   "fails": [],
+   "picture_share": 0.615,
+   "mix_voice_over_bg_db": 18.4,
+   "note": "warn: text-blocks heuristic only; raw FAIL is only the 60 s Shorts cap, not applicable to TikTok",
+   "repeat_share": 0.0,
+   "srvrep": "sampled 0.0 corrected 0.0"
+  },
+  "labels": "all burned-in labels re-drawn full width in footer band y1566-1750 (3D plates, figure captions, FILE FOOTAGE, card text/footnotes)"
+ },
+ {
+  "file": "pub/t4.mp4",
+  "type": "tiktok",
+  "duration_s": 69.2,
+  "size_mb": 11.2,
+  "source_line_ids": [
+   "l1",
+   "l2",
+   "l3",
+   "m1"
+  ],
+  "template": "card/figure-led",
+  "title": null,
+  "caption": "The NTSB probable cause and findings for the Scottsdale Learjet 35A landing-gear accident, and the urgent recommendation it sent the FAA. The NTSB does not assign fault or blame. #planecrash #aviation #NTSB #aviationtiktok #fyp",
+  "qa_gate": {
+   "verdict": "PASS",
+   "raw_verdict": "FAIL",
+   "fails": [],
+   "picture_share": 0.615,
+   "mix_voice_over_bg_db": 17.6,
+   "note": "warn: text-blocks heuristic only; raw FAIL is only the 60 s Shorts cap, not applicable to TikTok",
+   "repeat_share": 0.0,
+   "srvrep": "sampled 0.0 corrected 0.0"
+  },
+  "labels": "all burned-in labels re-drawn full width in footer band y1566-1750 (3D plates, figure captions, FILE FOOTAGE, card text/footnotes)"
+ },
+ {
+  "file": "pub/t5.mp4",
+  "type": "tiktok",
+  "duration_s": 66.1,
+  "size_mb": 12.1,
+  "source_line_ids": [
+   "m4",
+   "m5",
+   "m6"
+  ],
+  "template": "card/figure-led (n1 dropped: repeated-shot share failed with n1/n2)",
+  "title": null,
+  "caption": "The NTSB wrote the FAA decision not to issue an AD was incommensurate with the safety risk. Per Bombardier, about 12% of 1,883 airplanes had reportedly done the inspection (our arithmetic: about 226). #planecrash #aviation #NTSB #aviationtiktok #fyp",
+  "qa_gate": {
+   "verdict": "PASS",
+   "raw_verdict": "FAIL",
+   "fails": [],
+   "picture_share": 0.615,
+   "mix_voice_over_bg_db": 16.3,
+   "note": "warn: text-blocks heuristic only; raw FAIL is only the 60 s Shorts cap, not applicable to TikTok",
+   "repeat_share": 0.0,
+   "srvrep": "sampled 0.0 corrected 0.0"
+  },
+  "labels": "all burned-in labels re-drawn full width in footer band y1566-1750 (3D plates, figure captions, FILE FOOTAGE, card text/footnotes)"
+ },
+ {
+  "file": "pub/t6.mp4",
+  "type": "tiktok",
+  "duration_s": 89.9,
+  "size_mb": 17.0,
+  "source_line_ids": [
+   "d1",
+   "d2",
+   "d3",
+   "d4",
+   "d5",
+   "d6",
+   "e1",
+   "e4"
+  ],
+  "template": "3D/figure-led + file footage (e2/e3 dropped to fit 90 s)",
+  "title": null,
+  "caption": "Touchdown to impact, by the NTSB timing, and how the occupants got out: the Scottsdale Learjet 35A accident per the NTSB final report. #planecrash #aviation #NTSB #aviationtiktok #fyp",
+  "qa_gate": {
+   "verdict": "PASS",
+   "raw_verdict": "FAIL",
+   "fails": [],
+   "picture_share": 0.615,
+   "mix_voice_over_bg_db": 16.7,
+   "note": "warn: text-blocks heuristic only; raw FAIL is only the 60 s Shorts cap, not applicable to TikTok",
+   "repeat_share": 0.0,
+   "srvrep": "sampled 0.0 corrected 0.0"
+  },
+  "labels": "all burned-in labels re-drawn full width in footer band y1566-1750 (3D plates, figure captions, FILE FOOTAGE, card text/footnotes)"
+ }
+]
