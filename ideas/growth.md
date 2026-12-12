@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-11)
+# FIX FIRST — automatic health check of this channel (2026-12-12)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -270,21 +270,3 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 ## Voice
 - This channel's voice: Chatterbox Turbo, relay voice "lc" (=lc_a), calm male. Kokoro is retired (2026-11-29): if the relay is late, move the post, never voice with Kokoro.
 - Voice audit 2026-11-28: long narration too calm (pitch variation 3.2). Use tone "hype" for the emergency moments (engine failure, impact, the mayday call) on ~25% of paragraphs; keep context calm. Target 150–165 wpm, no pause > 0.6 s.
-
-## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
-views | minutes | channel (subs, channel age) | title | id
-- 1,311,662 | 21 min | Flight Investigator (9,600 subs, 2 mo) | NTSB: Shocking New Details in Florida Learjet Crash | bhBZT-lgNFE
-- 551,627 | 19 min | Airborne Aviation (2,610 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
-- 424,399 | 15 min | Tatium (2,120 subs, 2 mo) | Florida Learjet Crash: How All 9 Were Found and Named | 5y65hDEAOO8
-- 401,143 | 29 min | AfterRadar (3,920 subs, 4 mo) | Is The Learjet Accident Really Solved? | Reasons behind the Fall | 8gRsVB8_O18
-- 394,327 | 12 min | Wealth Unframed (1,680 subs, 2 mo) | Learjet Crash Update: The Black Box Is Out. Who Was Flying? | Lgy-JWFRx0Y
-- 387,245 | 29 min | Winter is Coming (3,930 subs, 2 mo) | Investigators Went Back to the Learjet Crash Site — What They Found Is Disturbing | _QFbHWRMRuE
-- 316,554 | 16 min | AP Way (5,620 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
-- 301,949 | 48 min | AfterRadar (3,920 subs, 4 mo) | The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash | hQuzTQLLt1g
-- 293,966 | 19 min | The Last Viewing (2,480 subs, 1 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
-- 275,505 | 23 min | The Last Viewing (2,480 subs, 1 mo) | What the Pilot Who Found Buddy Holly's Plane Saw That Morning | GlKvJIIhVzk
-- 222,628 | 25 min | Death Decoded (16,300 subs, 8 mo) | What It Feels Like To Die In The Florida LEARJET 60 Crash (According to Science) | i7UwWPZlgD4
-- 213,130 | 10 min | Sec by sec (1,440 subs, 3 mo) | 17 Other Jets Were in the Same Sky. Only the Florida Learjet Fell. | tT8TTH12-Ho
-- 207,077 | 23 min | True Survival Stories (11,800 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
-- 205,332 | 9 min | Prometheus History (39,800 subs, 18 mo) | The Worst Airplane Crashes Ever | bDhssbVUGno
-- 196,076 | 32 min | Raymond Whitaker (63,800 subs, 5 mo) | Funeral Director Explains 9 Things Done to Buddy Holly’s Body After The Day the Music Died | aLtolzfJyGc
