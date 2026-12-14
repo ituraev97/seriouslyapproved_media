@@ -1,5 +1,6 @@
 # FIX FIRST — automatic health check of this channel (2026-12-14)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
+- REJECTED by the QA gate and never re-released: "Alaska 1282: The 4 Bolts the NTSB Found Missing From the Door Plug" (long): stills: frozen picture > 2 s (1x, 2 s total): 15.9s (2.0s). Fix exactly this and re-request with a new run id before making anything new.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
 
