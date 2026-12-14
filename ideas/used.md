@@ -5,3 +5,5 @@ lc-013-kamaka-n689ka-honolulu | 2026-12-05 | Honolulu Caravan Crash, 2 Dead: Why
 20261211-lastcontact-1 | 2026-12-11 | A Bird Struck This Helicopter Over the Hudson
 - 2026-12-11 EP016 Bell 206L-4 N216MH Hudson River (NTSB AIR-26-07 final report)
 20261212-lastcontact | 2026-12-12 | Scottsdale Learjet Veered Off Runway: What the NTSB Found
+20261214-lastcontact | 2026-12-14 | Alaska 1282: The 4 Bolts the NTSB Found Missing From the Door Plug
+- 2026-12-14 EP018 Alaska 1282 B737-9 door plug (NTSB AIR-25-04 final report; fallback case)

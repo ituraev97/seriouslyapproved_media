@@ -1,0 +1,3 @@
+{"A":{"left":{"img":"img/plug_hole.jpg","cover":true,"pos":"50% 55%"},"right":{"number":"4 BOLTS","label":"MISSING BEFORE DELIVERY"},
+ "split":0.52,"tag":"NTSB","line1":"ALASKA 1282 DOOR PLUG","line2":"WHAT THE NTSB FOUND","line2color":"red","size1":96,"size2":90,"seal":false},
+ "B":{"left":{"q":["HOW DOES","A DOOR PLUG","LEAVE A 737?"]},"right":{"img":"img/plug_closed.jpg","cover":true,"pos":"50% 50%"},"split":0.5,"tag":"NTSB","seal":false}}

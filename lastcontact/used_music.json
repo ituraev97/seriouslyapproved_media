@@ -29,6 +29,16 @@
     "music_investigative_01.mp3",
     "music_investigative_01.mp3"
    ]
+  },
+  {
+   "id": "lc-018",
+   "tracks": [
+    "music_documentary_02.mp3",
+    "music_documentary_01.mp3",
+    "music_calm_02.mp3",
+    "music_calm_04.mp3",
+    "music_calm_01.mp3"
+   ]
   }
  ]
 }
