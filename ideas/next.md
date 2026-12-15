@@ -1,46 +1,46 @@
-# Ideas for today — 2026-12-14
+# Ideas for today — 2026-12-15
 
-Written automatically by the analytics dashboard. Verdict: Shorts на 202 медиане и дают 4–6x (xOLfd7_u5Ck 1 290, score 6,39), а четыре лонга за 7 дней набрали 5 / 7 / 3 / 2 просмотров (медиана 22).
+Written automatically by the analytics dashboard. Verdict: Shorts 3–5x медианы 250 (xOLfd7_u5Ck 1 291, KIFq7-g7IHM 1 169, 0PAh6OaHtSk 1 099, hot 4,4), лонги 0 / 5 / 7 / 4 при медиане 16 — лонги ниже медианы четыре раза подряд.
 
-## 20261213-lastcontact-1 · P1 · short
-**Learjet 60: What the Recorded Data Shows About the Last 90 Seconds, per the NTSB Preliminary Report #shorts**
+## 20261215-lastcontact-1 · P1 · short
+**Florida Learjet 60: What the NTSB Has Actually Said About the Captain #shorts**
 
-Why: Радар: Flying for Money «Florida Learjet 60 Crash — What About the Captain?» (zKTvsaG_0cE) — 28 492 просмотра за 3,9 ч, outlier 49,1; поиск «learjet 60» 51 и «learjet 60 crash» 40; без причины и вины до финального отчёта.
-Evidence: https://youtu.be/zKTvsaG_0cE, https://youtu.be/rSHC3w3_Qoo
+Why: Радар: Flying for Money «Florida Learjet 60 Crash — What About the Captain?» (zKTvsaG_0cE) — 163 325 просмотров за 28 ч, outlier 33,4; запросы аудитории «learjet 60» 51 и «learjet 60 crash» 40.
+Evidence: https://youtu.be/zKTvsaG_0cE
 
-## 20261213-lastcontact-3 · P1 · short
-**Flagler Beach Emergency Landing: What Is Known So Far (No NTSB Finding Yet) #shorts**
+## 20261215-lastcontact-2 · P1 · short
+**Flight 5342: NTSB and Families Ask Congress for Final Action #shorts**
 
-Why: Новости 2–10 ч назад (News4JAX, TMZ, Daily Beast): биплан с отцом и сыном перевернулся при аварийной посадке на пляже; пока без выводов NTSB.
+Why: Новость 1–4 ч: NTSB (.gov) и C-SPAN — брифинг NTSB и семей рейса 5342 с призывом к Конгрессу; наш лонг srnTPvjrWuI («Potomac Midair») — единственный выше медианы (29, score 1,81).
+Evidence: https://youtu.be/srnTPvjrWuI
+
+## 20261215-lastcontact-3 · P2 · short
+**Southwest 554: Why the NTSB Wants Smoke in the Simulator #shorts**
+
+Why: Новость 10,6 ч: MiGFlug «Southwest Flight 554: The NTSB Wants Smoke in the Simulator»; запросы «southwest 1380» 8 говорят о спросе на Southwest.
 Evidence: —
 
-## 20261212-lastcontact-3 · P2 · short
-**Asiana 214: What the NTSB Final Report Says About the Final Approach #shorts**
+## 20261215-lastcontact-4 · P2 · short
+**Asiana 214: What the NTSB Documented in the Final Seconds #shorts**
 
-Why: Поиск YouTube: «asiana flight 214» 43 и «asiana airlines flight 214» 3; свой Short TUv0SBHPpzU — 711 просмотров.
-Evidence: https://youtu.be/TUv0SBHPpzU
+Why: Запросы аудитории «asiana flight 214» 43, «asiana airlines flight 214» 3, «asiana 214 crash» 2 — второй по величине спрос после Learjet; своих видео по теме в последних 30 нет.
+Evidence: —
 
-## 20261213-lastcontact-4 · P2 · short
-**UPS 2976: What the NTSB Documented About the Engine Pylon Bearing #shorts**
+## 20261215-lastcontact-5 · P3 · long
+**Asiana 214: What the NTSB Final Report Found at San Francisco**
 
-Why: Поиск «ups flight 2976» / «ups 2976 cvr» (6 + 4 + 4); свои Shorts fRr_b2JwoL4 — 550 просмотров.
-Evidence: https://youtu.be/fRr_b2JwoL4
-
-## 20261207-lastcontact-1 · P3 · long
-**Learjet 60 Crash in Florida: What the NTSB Has Said So Far**
-
-Why: Единственный лонг: поиск «learjet 60» 51 + «learjet 60 crash» 40; конкуренты Last Known Track — 480 506 и AfterRadar — 303 478 просмотров по теме; при этом наши лонги 2–7 просмотров.
-Evidence: https://youtu.be/zKTvsaG_0cE, https://youtu.be/tzmA0Pjra0Q
+Why: Лонги канала ниже медианы 16 четыре раза подряд, поэтому один лонг: тема с самым большим непокрытым спросом («asiana flight 214» 43).
+Evidence: —
 
 ## What works on this channel now
-- xOLfd7_u5Ck «NTSB: Cable Wear and a Bent Rod in the Flap System» — 1 290 просмотров, score 6,39; KIFq7-g7IHM «What the NTSB Lab Found in the Left Wing» — 1 168, score 5,78.
-- 0PAh6OaHtSk «A 9-inch dent in a helicopter blade» — 1 098 (hot 5,44); LumXd9WqHp8 «33 Seconds of Recorded Data: Bangor Challenger 650» — 1 020.
-- Паттерн: одна находка отчёта NTSB + число, 24–35 с; поисковые запросы «learjet 60» 51, «asiana flight 214» 43, «learjet 60 crash» 40.
+- 0PAh6OaHtSk «A 9-inch dent in a helicopter blade» — 1 099 просмотров, hot 4,4; xOLfd7_u5Ck «Cable Wear and a Bent Rod…» 1 291 (5,16), avg view 45,7%.
+- r6iSfRz6SIc «Pin Not in Place, a 2-Hour Check» 974 (3,9) и Lkqy5jlW_V4 «Learjet Touched Down, 20 Seconds to Impact» 966 (3,86).
+- Закономерность: один физический факт из отчёта NTSB, 25–35 с; поиск аудитории «learjet 60» 51 и «learjet 60 crash» 40.
 
 ## What does not work
-- Лонги: WRYV2RHlzsc 5, KjxnNEGooFI 7, tYUUQluFa5E 3, LpBa1sJrzCA 2 — все ниже медианы 22.
-- Справочные Shorts без находки: KFiZvgz5W2w «The FAA Holdover Table» 32, nFYaQ6yq_mQ «15,214 Close Helicopter-Airplane Encounters at DCA» 42.
-- uYvR551T2ps «No Black Box, But a Memory Card: Bering Air 445» — 42 просмотра (score 0,21): без «находки» NTSB.
+- Лонги: QW6m6yxamiI 0, tYUUQluFa5E 4, WRYV2RHlzsc 5, KjxnNEGooFI 7 (score 0,0–0,44).
+- Shorts-статистика без образа: KFiZvgz5W2w «FAA Holdover Table» 35 (0,14), nFYaQ6yq_mQ 42 (0,17), 2F-5szEqr-Q 18 (0,07), uYvR551T2ps 42.
+- Лонги по новым отчётам не берут поиск: srnTPvjrWuI Potomac Midair 29 (1,81) — единственный лонг выше медианы.
 
 ## Fix
-Сократить лонги с 4 в неделю до 1–2 и привязывать их к темам с поисковым спросом (2 / 3 / 5 / 7 просмотров у последних четырёх).
+Сократить расписание лонгов «Пн/Ср/Пт/Сб»: четыре лонга за 7 дней дали 0–7 просмотров каждый.
