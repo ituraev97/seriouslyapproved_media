@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-15)
+# FIX FIRST — automatic health check of this channel (2026-12-16)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -273,18 +273,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 602,001 | 21 min | Crosswind Files (1,050 subs, 2 mo) | MH370: What the Wreckage Tells Us | CUbgq-gH6I0
-- 553,998 | 19 min | Airborne Aviation (2,920 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
-- 442,956 | 15 min | Tatium (2,150 subs, 2 mo) | Florida Learjet Crash: How All 9 Were Found and Named | 5y65hDEAOO8
-- 401,584 | 29 min | AfterRadar (4,350 subs, 5 mo) | Is The Learjet Accident Really Solved? | Reasons behind the Fall | 8gRsVB8_O18
-- 328,801 | 16 min | AP Way (6,000 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
-- 325,132 | 18 min | AP Way (6,000 subs, 2 mo) | The TRAGIC Last Seconds of Stevie Ray Vaughan! | gQuy0crb0MU
-- 309,703 | 19 min | The Last Viewing (2,750 subs, 2 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
-- 303,981 | 48 min | AfterRadar (4,350 subs, 5 mo) | The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash | hQuzTQLLt1g
-- 297,671 | 23 min | The Last Viewing (2,750 subs, 2 mo) | What the Pilot Who Found Buddy Holly's Plane Saw That Morning | GlKvJIIhVzk
-- 248,055 | 90 min | AfterRadar (4,350 subs, 5 mo) | The NEW Hunt for Malaysian Flight 370 | S1QY-_zTnuc
-- 216,762 | 23 min | True Survival Stories (12,600 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
-- 179,581 | 34 min | Crime Scene Uncovered  (2,110 subs, 2 mo) | NEW NTSB Updates: 5 Shocking Findings in the Learjet N722BD Crash | -D06dBbSSm8
-- 164,461 | 14 min | The Last Viewing (2,750 subs, 2 mo) | What the Men Who Found Jim Reeves' Plane Saw in the Woods | 1vAAmnSvllo
-- 134,198 | 48 min | Aviation Files (11,800 subs, 13 mo) | MH370: The Co-Pilot’s Phone Was Detected AFTER It Vanished | kKqA0lhqucE
-- 128,722 | 26 min | Raymond Whitaker (68,000 subs, 5 mo) | Funeral Director Explains 9 Things Done to Patsy Cline's Body After the Plane Crashed in the Woods | BFdgKFWx3fU
+- 604,059 | 21 min | Crosswind Files (1,050 subs, 2 mo) | MH370: What the Wreckage Tells Us | CUbgq-gH6I0
+- 554,558 | 19 min | Airborne Aviation (3,040 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
+- 448,736 | 15 min | Tatium (2,160 subs, 2 mo) | Florida Learjet Crash: How All 9 Were Found and Named | 5y65hDEAOO8
+- 401,664 | 29 min | AfterRadar (4,380 subs, 5 mo) | Is The Learjet Accident Really Solved? | Reasons behind the Fall | 8gRsVB8_O18
+- 333,974 | 18 min | AP Way (6,050 subs, 2 mo) | The TRAGIC Last Seconds of Stevie Ray Vaughan! | gQuy0crb0MU
+- 329,994 | 16 min | AP Way (6,050 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
+- 314,798 | 19 min | The Last Viewing (2,800 subs, 2 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
+- 304,521 | 48 min | AfterRadar (4,380 subs, 5 mo) | The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash | hQuzTQLLt1g
+- 302,372 | 23 min | The Last Viewing (2,800 subs, 2 mo) | What the Pilot Who Found Buddy Holly's Plane Saw That Morning | GlKvJIIhVzk
+- 260,032 | 90 min | AfterRadar (4,380 subs, 5 mo) | The NEW Hunt for Malaysian Flight 370 | S1QY-_zTnuc
+- 217,858 | 23 min | True Survival Stories (12,700 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
+- 168,569 | 14 min | The Last Viewing (2,800 subs, 2 mo) | What the Men Who Found Jim Reeves' Plane Saw in the Woods | 1vAAmnSvllo
+- 136,684 | 48 min | Aviation Files (11,800 subs, 13 mo) | MH370: The Co-Pilot’s Phone Was Detected AFTER It Vanished | kKqA0lhqucE
+- 131,423 | 26 min | Raymond Whitaker (69,100 subs, 5 mo) | Funeral Director Explains 9 Things Done to Patsy Cline's Body After the Plane Crashed in the Woods | BFdgKFWx3fU
+- 123,289 | 15 min | JETNEXUS (1,820 subs, 1 mo) | America's C-5B Galaxy Crash | tYjk8VPQ1WM
