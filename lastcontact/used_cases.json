@@ -121,5 +121,11 @@
   "scheduled": "2026-12-14 14:00 ET",
   "youtube_long": "lc-018-long2 (relay) videoId QW6m6yxamiI; shorts 5Y76hbVe6zo RpxueVuINnQ Ol9tJeLDlJM uZSg8TQMO-I; 6 TikToks via Metricool",
   "basis": "NTSB final report figures + NTSB B-roll/board meeting/hearing/briefing video (public domain) + news-carried NTSB feeds (labelled) + 3D 737-800 (illustrative, someone353 CC BY); fallback case (no fresher case with new official material); 85 % real footage/figures"
+ },
+ {
+  "ep": "019",
+  "case": "NTSB UPDATE: DCA midair collision (PSA 5342 / Army PAT25), 2025-01-29, NTSB DCA25MA108 / AIR-26-02 \u2014 status of the 50 recommendations, Dec 15 2026 NTSB+Families briefing",
+  "scheduled": "pending (relays offline at 2026-12-16 run)",
+  "basis": "NTSB final report + NTSB YouTube public-domain footage (requested) + NTSB briefing Dec 15"
  }
 ]
