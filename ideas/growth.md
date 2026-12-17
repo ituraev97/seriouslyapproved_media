@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-16)
+# FIX FIRST — automatic health check of this channel (2026-12-17)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -273,18 +273,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 604,059 | 21 min | Crosswind Files (1,050 subs, 2 mo) | MH370: What the Wreckage Tells Us | CUbgq-gH6I0
-- 554,558 | 19 min | Airborne Aviation (3,040 subs, 2 mo) | The Learjet Mystery SOLVED? | They Took Off with a Broken Plane | VkzLWNdgm4I
-- 448,736 | 15 min | Tatium (2,160 subs, 2 mo) | Florida Learjet Crash: How All 9 Were Found and Named | 5y65hDEAOO8
-- 401,664 | 29 min | AfterRadar (4,380 subs, 5 mo) | Is The Learjet Accident Really Solved? | Reasons behind the Fall | 8gRsVB8_O18
-- 333,974 | 18 min | AP Way (6,050 subs, 2 mo) | The TRAGIC Last Seconds of Stevie Ray Vaughan! | gQuy0crb0MU
-- 329,994 | 16 min | AP Way (6,050 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
-- 314,798 | 19 min | The Last Viewing (2,800 subs, 2 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
-- 304,521 | 48 min | AfterRadar (4,380 subs, 5 mo) | The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash | hQuzTQLLt1g
-- 302,372 | 23 min | The Last Viewing (2,800 subs, 2 mo) | What the Pilot Who Found Buddy Holly's Plane Saw That Morning | GlKvJIIhVzk
-- 260,032 | 90 min | AfterRadar (4,380 subs, 5 mo) | The NEW Hunt for Malaysian Flight 370 | S1QY-_zTnuc
-- 217,858 | 23 min | True Survival Stories (12,700 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
-- 168,569 | 14 min | The Last Viewing (2,800 subs, 2 mo) | What the Men Who Found Jim Reeves' Plane Saw in the Woods | 1vAAmnSvllo
-- 136,684 | 48 min | Aviation Files (11,800 subs, 13 mo) | MH370: The Co-Pilot’s Phone Was Detected AFTER It Vanished | kKqA0lhqucE
-- 131,423 | 26 min | Raymond Whitaker (69,100 subs, 5 mo) | Funeral Director Explains 9 Things Done to Patsy Cline's Body After the Plane Crashed in the Woods | BFdgKFWx3fU
-- 123,289 | 15 min | JETNEXUS (1,820 subs, 1 mo) | America's C-5B Galaxy Crash | tYjk8VPQ1WM
+- 604,975 | 21 min | Crosswind Files (1,060 subs, 2 mo) | MH370: What the Wreckage Tells Us | CUbgq-gH6I0
+- 555,102 | 19 min | Airborne Aviation (3,260 subs, 2 mo) | The Same Learjet, 6 Months Earlier: What ATC Heard Over New Jersey | VkzLWNdgm4I
+- 401,811 | 29 min | AfterRadar (4,420 subs, 5 mo) | Is The Learjet Accident Really Solved? | Reasons behind the Fall | 8gRsVB8_O18
+- 346,221 | 20 min | Airborne Aviation (3,260 subs, 2 mo) | "32,000 Feet Per Minute" Is the Transponder's Limit, Not the Learjet's | vSwCjYSmwyM
+- 339,630 | 18 min | AP Way (6,100 subs, 2 mo) | The TRAGIC Last Seconds of Stevie Ray Vaughan! | gQuy0crb0MU
+- 331,082 | 16 min | AP Way (6,100 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
+- 320,032 | 19 min | The Last Viewing (2,840 subs, 2 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
+- 306,481 | 23 min | The Last Viewing (2,840 subs, 2 mo) | What the Pilot Who Found Buddy Holly's Plane Saw That Morning | GlKvJIIhVzk
+- 269,648 | 90 min | AfterRadar (4,420 subs, 5 mo) | The NEW Hunt for Malaysian Flight 370 | S1QY-_zTnuc
+- 248,946 | 18 min | Contrail (863 subs, 1 mo) | What Really Happened to JFK Jr.’s Flight? (3D NTSB Reconstruction) | O2MVwxnp7lU
+- 219,226 | 23 min | True Survival Stories (12,700 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
+- 172,971 | 14 min | The Last Viewing (2,840 subs, 2 mo) | What the Men Who Found Jim Reeves' Plane Saw in the Woods | 1vAAmnSvllo
+- 171,249 | 21 min | Airborne Aviation (3,260 subs, 2 mo) | Florida Learjet Crash: The Evidence That Changes Everything | BWavQ5XnIpk
+- 142,906 | 18 min | Não Faz Sentido (6,140 subs, 8 mo) | Por que só ela saiu viva do avião que caiu na Amazônia? | dVb69hE3O_Q
+- 967,081 | 28 min | Canada 360 (7,400 subs, 154 mo) | Learjet 60 Crash: New Evidence Reveals a Terrifying Twist! | 6XoVMxz4lrA
