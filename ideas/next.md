@@ -1,46 +1,45 @@
-# Ideas for today — 2026-12-17
+# Ideas for today — 2026-12-18
 
-Written automatically by the analytics dashboard. Verdict: Shorts работают (xOLfd7_u5Ck 1 291, 0PAh6OaHtSk 1 103, LumXd9WqHp8 1 025 при медиане 253), лонги слабые (7 / 16 / 12 при медиане 24), но Jazz 646 (1v-9NupH9CA) — 186, score 7,75.
-
-## 20261216-lastcontact-3 · P1 · short
-**Hail vs. a Jet's Nose: What an NTSB Report Says About Flying Into a Hail Core #shorts**
-
-Why: Прорыв конкурента ZO8Y8n-iWXs «Hail Ripped the Nose Off This Plane» (reci, outlier 153, 37 439 просмотров за 33 ч).
-Evidence: https://youtu.be/ZO8Y8n-iWXs
-
-## 20261217-lastcontact-2 · P1 · short
-**LaGuardia: 2 Controllers Were Fired for Leaving Early the Night a Jet Struck a Truck, a Memo Shows #shorts**
-
-Why: Новость ≤3 дней: NBC News «2 LaGuardia controllers fired for leaving early on night jet struck truck, memo shows»; наш лонг Jazz 646 1v-9NupH9CA — score 7,75.
-Evidence: https://youtu.be/1v-9NupH9CA, https://youtu.be/xOLfd7_u5Ck
+Written automatically by the analytics dashboard. Verdict: Shorts дают рост (0PAh6OaHtSk 1 105, score 4,35; r6iSfRz6SIc 975, 3,84; медиана 254), лонги слабые (последние три: 7 / 16 / 21 при медиане 25); Jazz 646 (1v-9NupH9CA) — 190, score 7,6; 7 дней: 6 132 просмотра.
 
 ## 20261215-lastcontact-1 · P1 · short
 **Florida Learjet 60: The NTSB Says No Flight Data Recorder Was Installed. What Investigators Still Have #shorts**
 
-Why: Новость ≤3 дней: FOX10 «Learjet that crashed in Florida had no flight data recorder installed, NTSB says»; конкурент er35Sd7d_dw (outlier 20,3, 2,5 ч).
-Evidence: https://youtu.be/er35Sd7d_dw, https://youtu.be/Lkqy5jlW_V4
+Why: Радар ≤72 ч: Captain Steeeve IZCpRfNoWvM «NTSB Releases Preliminary Findings on Fatal Learjet Crash» — 388 165 просмотров за 3,9 ч (outlier 55,6); TALEYE er35Sd7d_dw — 4 062 (98,8); новость WaPo 4,8 ч назад.
+Evidence: https://youtu.be/IZCpRfNoWvM, https://youtu.be/er35Sd7d_dw, https://youtu.be/D5n24-d9R94
 
-## 20261217-lastcontact-4 · P2 · short
-**A Boeing 737 Landed Missing 18 Feet of Its Roof: What the NTSB Found at the Lap Joints #shorts**
+## 20261218-lastcontact-2 · P1 · long
+**NTSB Preliminary Report: Learjet 60 in Florida — What the Agency Has Found So Far**
 
-Why: Прорыв конкурента x6tQNIccPt8 «How a Boeing 737 Landed Missing 18 Feet of Its Roof» (outlier 4,0, 11 ч); Aloha 243 — официальный отчёт NTSB.
-Evidence: https://youtu.be/x6tQNIccPt8
+Why: Свежее предварительное NTSB-заключение — единственный тип лонга с результатом (Jazz 646, 1v-9NupH9CA: 190, 7,6); конкуренты: IZCpRfNoWvM — 388 165, l-Y3WHv1z04 — 118 608.
+Evidence: https://youtu.be/1v-9NupH9CA, https://youtu.be/IZCpRfNoWvM, https://youtu.be/l-Y3WHv1z04
 
-## 20261217-lastcontact-5 · P2 · short
-**Learjet 60: The 50,000-Feet-Per-Minute Number, and What NTSB Data Actually Shows #shorts**
+## 20261218-lastcontact-3 · P1 · short
+**NTSB: No Distress Call, a Rain Shower, a Rapid Descent — the Mississippi Crash Preliminary #shorts**
 
-Why: Новость ≤3 дней: ABC «Learjet … was in 50,000 feet-per-minute nosedive»; конкурент vSwCjYSmwyM «32,000 Feet Per Minute Is the Transponder's Limit» — 346 237 просмотров.
-Evidence: https://youtu.be/vSwCjYSmwyM, https://youtu.be/Lkqy5jlW_V4
+Why: Новости ≤5 ч: NY Post «Pilot made no distress call in Mississippi plane crash … NTSB», Gulf Coast News «entered rain shower before rapid plunge».
+Evidence: —
+
+## 20261216-lastcontact-3 · P2 · short
+**Hail vs. a Jet's Nose: What an NTSB Report Says About Flying Into a Hail Core #shorts**
+
+Why: Радар: reci ZO8Y8n-iWXs «Hail Ripped the Nose Off This Plane» — 43 798 просмотров, outlier 91,6; тема — реальный отчёт NTSB.
+Evidence: https://youtu.be/ZO8Y8n-iWXs
+
+## 20261218-lastcontact-5 · P3 · short
+**The ROTOR Act Passed After the Potomac Midair. What NTSB Chair Homendy Said #shorts**
+
+Why: Новость 12,7 ч: заявление председателя NTSB по принятию ROTOR Act; Potomac midair srnTPvjrWuI — 29 просмотров лонг, но тема в поиске зрителей.
+Evidence: https://youtu.be/srnTPvjrWuI
 
 ## What works on this channel now
-- Физическая деталь отчёта NTSB: «Cable Wear and a Bent Rod in the Flap System» (xOLfd7_u5Ck) 1 291, 5,1; «A 9-inch dent in a helicopter blade» (0PAh6OaHtSk) 1 103, 4,36; «NTSB: Pin Not in Place» (r6iSfRz6SIc) 975, 3,85.
-- Лонг «Jazz 646 at LaGuardia» (1v-9NupH9CA) 186, score 7,75 — единственный лонг заметно выше медианы.
-- Паттерн: Short 25–42 с с цифрой/деталью из отчёта и словом NTSB; Learjet «20 Seconds to Impact» (Lkqy5jlW_V4) 964.
+- Короткие «NTSB: …» с одним числом/деталью: z3LjbktRZBY — 971 (3,82), Lkqy5jlW_V4 — 964 (3,8, удержание 88,7%), r6iSfRz6SIc — 975 (3,84).
+- 0PAh6OaHtSk «A 9-inch dent in a helicopter blade» — 1 105 (4,35) и rSHC3w3_Qoo «The data ends at 125 feet» — 773 (3,04): заголовок-деталь без слов NTSB.
+- Единственный сильный лонг — «What the NTSB Has Found So Far» по свежему происшествию: 1v-9NupH9CA — 190 (7,6).
 
 ## What does not work
-- Лонги по финальным отчётам: Alaska 1282 QW6m6yxamiI 7, Scottsdale WRYV2RHlzsc 16, Hudson KjxnNEGooFI 12 — три подряд ниже медианы 24, не рычаг.
-- Alaska 1282 Shorts: uZSg8TQMO-I 41, 5Y76hbVe6zo 86, RpxueVuINnQ 208 — заголовки без цифры.
-- 4 лонга в неделю дают 2–16 просмотров.
+- Лонги по старым/финальным отчётам: QW6m6yxamiI «Alaska 1282» — 7 (0,28), LpBa1sJrzCA «Bangor» — 4 (0,16), IEt84qz2RIs «Honolulu» — 9 (0,36).
+- Door-plug Shorts: uZSg8TQMO-I — 41, 5Y76hbVe6zo — 86 (против 456 у Ol9tJeLDlJM) и uYvR551T2ps «Bering Air 445» — 42.
 
 ## Fix
-Сократить 4 лонга в неделю до 1–2 (последние три 7 / 16 / 12 просмотров), освободить ресурс под Shorts.
+Остановить лонги по финальным отчётам старых аварий (7 / 9 / 4 просмотра) и повторы door-plug Shorts.

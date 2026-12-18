@@ -1,5 +1,6 @@
-# FIX FIRST — automatic health check of this channel (2026-12-17)
+# FIX FIRST — automatic health check of this channel (2026-12-18)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
+- Nothing has been published for 2 days and nothing is scheduled. Publishing a finished, QA-passing video is the FIRST job of this run.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
 
@@ -273,18 +274,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 604,975 | 21 min | Crosswind Files (1,060 subs, 2 mo) | MH370: What the Wreckage Tells Us | CUbgq-gH6I0
-- 555,102 | 19 min | Airborne Aviation (3,260 subs, 2 mo) | The Same Learjet, 6 Months Earlier: What ATC Heard Over New Jersey | VkzLWNdgm4I
-- 401,811 | 29 min | AfterRadar (4,420 subs, 5 mo) | Is The Learjet Accident Really Solved? | Reasons behind the Fall | 8gRsVB8_O18
-- 346,221 | 20 min | Airborne Aviation (3,260 subs, 2 mo) | "32,000 Feet Per Minute" Is the Transponder's Limit, Not the Learjet's | vSwCjYSmwyM
-- 339,630 | 18 min | AP Way (6,100 subs, 2 mo) | The TRAGIC Last Seconds of Stevie Ray Vaughan! | gQuy0crb0MU
-- 331,082 | 16 min | AP Way (6,100 subs, 2 mo) | The REAL Cause of Deadly Air India 171 Crash | PBPNnTbLXC4
-- 320,032 | 19 min | The Last Viewing (2,840 subs, 2 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
-- 306,481 | 23 min | The Last Viewing (2,840 subs, 2 mo) | What the Pilot Who Found Buddy Holly's Plane Saw That Morning | GlKvJIIhVzk
-- 269,648 | 90 min | AfterRadar (4,420 subs, 5 mo) | The NEW Hunt for Malaysian Flight 370 | S1QY-_zTnuc
-- 248,946 | 18 min | Contrail (863 subs, 1 mo) | What Really Happened to JFK Jr.’s Flight? (3D NTSB Reconstruction) | O2MVwxnp7lU
-- 219,226 | 23 min | True Survival Stories (12,700 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
-- 172,971 | 14 min | The Last Viewing (2,840 subs, 2 mo) | What the Men Who Found Jim Reeves' Plane Saw in the Woods | 1vAAmnSvllo
-- 171,249 | 21 min | Airborne Aviation (3,260 subs, 2 mo) | Florida Learjet Crash: The Evidence That Changes Everything | BWavQ5XnIpk
-- 142,906 | 18 min | Não Faz Sentido (6,140 subs, 8 mo) | Por que só ela saiu viva do avião que caiu na Amazônia? | dVb69hE3O_Q
-- 967,081 | 28 min | Canada 360 (7,400 subs, 154 mo) | Learjet 60 Crash: New Evidence Reveals a Terrifying Twist! | 6XoVMxz4lrA
+- 605,507 | 21 min | Crosswind Files (1,070 subs, 2 mo) | MH370: What the Wreckage Tells Us | CUbgq-gH6I0
+- 555,284 | 19 min | Airborne Aviation (3,350 subs, 2 mo) | The Same Learjet, 6 Months Earlier: What ATC Heard Over New Jersey | VkzLWNdgm4I
+- 401,908 | 29 min | AfterRadar (4,450 subs, 5 mo) | Is The Learjet Accident Really Solved? | Reasons behind the Fall | 8gRsVB8_O18
+- 343,525 | 18 min | AP Way (6,140 subs, 2 mo) | The Third Helicopter Out: Stevie Ray Vaughan's Last Flight | gQuy0crb0MU
+- 331,888 | 16 min | AP Way (6,140 subs, 2 mo) | Air India 171: Two Switches, One Second Apart | PBPNnTbLXC4
+- 323,222 | 19 min | The Last Viewing (2,890 subs, 2 mo) | What the Men Who Found Patsy Cline's Plane Saw That Morning | Irb6o5Pwkuk
+- 310,516 | 23 min | The Last Viewing (2,890 subs, 2 mo) | What the Pilot Who Found Buddy Holly's Plane Saw That Morning | GlKvJIIhVzk
+- 304,466 | 17 min | Contrail (937 subs, 1 mo) | The TRAGIC Last Seconds of Buddy Holly Rebuilt in 3D | HqsTvPIfMe4
+- 274,508 | 90 min | AfterRadar (4,450 subs, 5 mo) | The NEW Hunt for Malaysian Flight 370 | S1QY-_zTnuc
+- 271,095 | 18 min | Contrail (937 subs, 1 mo) | What Really Happened to JFK Jr.’s Flight? (3D NTSB Reconstruction) | O2MVwxnp7lU
+- 220,871 | 23 min | True Survival Stories (12,800 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
+- 200,751 | 21 min | Airborne Aviation (3,350 subs, 2 mo) | Florida Learjet Crash: The Evidence That Changes Everything | BWavQ5XnIpk
+- 187,243 | 18 min | Não Faz Sentido (6,360 subs, 8 mo) | Por que só ela saiu viva do avião que caiu na Amazônia? | dVb69hE3O_Q
+- 176,926 | 14 min | The Last Viewing (2,890 subs, 2 mo) | What the Men Who Found Jim Reeves' Plane Saw in the Woods | 1vAAmnSvllo
+- 1,612,653 | 45 min | Postal Silence (5,320 subs, 132 mo) | Did the Search for MH370 Go Right Past It? | Hfm7d_5fN5s
