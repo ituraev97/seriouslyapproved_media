@@ -1,0 +1,3 @@
+{"A":{"left":{"img":"img/area.png","cover":true,"pos":"50% 50%"},"right":{"number":"59 SEC","label":"NTSB ADS-B IN SIMULATION"},
+ "split":0.52,"tag":"NTSB UPDATE","line1":"DCA MIDAIR COLLISION","line2":"WHAT THE NTSB SIMULATED","line2color":"red","size1":104,"size2":84,"seal":false},
+ "B":{"left":{"q":["WHERE DO","THE NTSB'S","50 STAND?"]},"right":{"img":"img/cdti.png","cover":true,"pos":"50% 40%"},"split":0.5,"tag":"NTSB","seal":false}}

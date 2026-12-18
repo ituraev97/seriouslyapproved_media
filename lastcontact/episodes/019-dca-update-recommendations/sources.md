@@ -20,3 +20,16 @@ Post-report (attributed):
 - Dec 14 NTSB media advisory (briefing Dec 15, 2 p.m. ET: Chairwoman, Member Chapman, Families of Flight 5342) https://www.ntsb.gov/news/press-releases/Pages/nr-20261214.aspx
 - Dec 15 briefing quotes, ADS-B In by end of 2031, NDAA FY2027, 7 House Democrats' letter, no standalone vote on schedule — AVweb https://avweb.com/aviation-news/ntsb-families-push-for-rotor-act-passage/
 - NTSB YouTube (US govt, public domain): Media Briefing Dec 15 2026 srf0vuMA62M; DCA briefings 1-5, B-roll, hearing, board meeting, animations (ids in clips.json)
+
+## Verified in this run (2026-12-18)
+- NTSB news release NR20260226 (Feb 26 2026): letter to leaders of House Armed Services and T&I committees signed by the chairwoman + board members Graham, Chapman, Inman; quote "...as it is not fully responsive to the NTSB's recommendations"; "would address a few of our recommendations"; key provisions fall short incl. ADS-B In requirement. — fetched
+- NTSB media advisory nr-20261214: briefing Tue Dec 15 2026, 2 p.m. ET, 6th floor NTSB HQ; chairwoman, Member Chapman, representatives of the Families of Flight 5342. — fetched
+- AVweb (via WebFetch, Dec 2026): quotes "We cannot leave this on the cutting room floor" / "We can't leave this to chance. This has to be done."; ADS-B In by end of 2031; portable receivers; NDAA FY2027; 7 House Democrats letter Friday asking for separate vote; standalone vote not on House schedule as of Tuesday afternoon. AVweb gives no cost statement -> cost clause removed from f2.
+- NOT re-verified this run (sources blocked from the sandbox): KWCH (Dec 3/4 interview, 47 of 50), Senate Commerce Dec 10 release, AVweb Feb 27 article (Feb 24 House vote). Attributed in the script and on screen.
+- Footage (NTSB YouTube, public domain): srf0vuMA62M (Dec 15 briefing; only the chairwoman crops are used, family members and held photos cropped out), 2699dI2czOk, _obibHEafLo (hearing), eQbnkoVcTuI, mZha6unlWZU, FLqp1ZDVT7Q (B-roll), eNEY7rBDlOg, d860IiUhaWo (briefings).
+- Independent fact-check: factcheck.md (22 items; all applied except e4 optional wording and a1/g5 optional). Lines c5, c8, c9, f5 dropped (length/unverified).
+
+## Publish result (2026-12-18)
+- Long: https://youtu.be/KjRtc5lmkTQ (relay run lc-019-long2, publishAt 2026-12-18 19:00Z = 14:00 ET, thumbnail step ok). Run lc-019-long was REJECTED by the relay packaging gate (not uploaded); re-requested with a title naming the flights and packaging_ack.
+- Shorts: goZbkqstLTM (09:00 ET), mAcKttr905g (17:30 ET trailer).
+- Not re-verified in this run: KWCH (47 of 50), Senate Commerce Dec 10 release, AVweb Feb 27.

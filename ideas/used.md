@@ -7,3 +7,4 @@ lc-013-kamaka-n689ka-honolulu | 2026-12-05 | Honolulu Caravan Crash, 2 Dead: Why
 20261212-lastcontact | 2026-12-12 | Scottsdale Learjet Veered Off Runway: What the NTSB Found
 20261214-lastcontact | 2026-12-14 | Alaska 1282: The 4 Bolts the NTSB Found Missing From the Door Plug
 - 2026-12-14 EP018 Alaska 1282 B737-9 door plug (NTSB AIR-25-04 final report; fallback case)
+20261218-lastcontact-2 | 2026-12-18 | DCA Midair Collision: Where the NTSB's 50 Recommendations Stand (topic: NTSB update, not the Learjet prelim)
