@@ -1,6 +1,5 @@
 # FIX FIRST — automatic health check of this channel (2026-12-18)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
-- Nothing has been published for 2 days and nothing is scheduled. Publishing a finished, QA-passing video is the FIRST job of this run.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
 
