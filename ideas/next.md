@@ -1,45 +1,46 @@
-# Ideas for today — 2026-12-18
+# Ideas for today — 2026-12-19
 
-Written automatically by the analytics dashboard. Verdict: Shorts дают рост (0PAh6OaHtSk 1 105, score 4,35; r6iSfRz6SIc 975, 3,84; медиана 254), лонги слабые (последние три: 7 / 16 / 21 при медиане 25); Jazz 646 (1v-9NupH9CA) — 190, score 7,6; 7 дней: 6 132 просмотра.
-
-## 20261215-lastcontact-1 · P1 · short
-**Florida Learjet 60: The NTSB Says No Flight Data Recorder Was Installed. What Investigators Still Have #shorts**
-
-Why: Радар ≤72 ч: Captain Steeeve IZCpRfNoWvM «NTSB Releases Preliminary Findings on Fatal Learjet Crash» — 388 165 просмотров за 3,9 ч (outlier 55,6); TALEYE er35Sd7d_dw — 4 062 (98,8); новость WaPo 4,8 ч назад.
-Evidence: https://youtu.be/IZCpRfNoWvM, https://youtu.be/er35Sd7d_dw, https://youtu.be/D5n24-d9R94
+Written automatically by the analytics dashboard. Verdict: Shorts про Learjet дают 964–975 просмотров (score 3.5, hot 3.5–3.6 при медиане 272), а лонги 1–36 (медиана 26); на радаре Florida Learjet 60 — Captain Steeeve 2.35M просмотров (46.8×).
 
 ## 20261218-lastcontact-2 · P1 · long
 **NTSB Preliminary Report: Learjet 60 in Florida — What the Agency Has Found So Far**
 
-Why: Свежее предварительное NTSB-заключение — единственный тип лонга с результатом (Jazz 646, 1v-9NupH9CA: 190, 7,6); конкуренты: IZCpRfNoWvM — 388 165, l-Y3WHv1z04 — 118 608.
-Evidence: https://youtu.be/1v-9NupH9CA, https://youtu.be/IZCpRfNoWvM, https://youtu.be/l-Y3WHv1z04
+Why: Радар: Captain Steeeve IZCpRfNoWvM — 2 350 181 просмотр (46.8×), TALEYE er35Sd7d_dw — 5 463 (74.6×); в запросах зрителей «learjet 60» (51).
+Evidence: https://youtu.be/IZCpRfNoWvM, https://youtu.be/er35Sd7d_dw
 
-## 20261218-lastcontact-3 · P1 · short
+## 20261215-lastcontact-1 · P1 · short
+**Florida Learjet 60: The NTSB Says No Flight Data Recorder Was Installed. What Investigators Still Have #shorts**
+
+Why: Learjet-Shorts: 975/972/964 (3.5×); тот же рынок запросов.
+Evidence: https://youtu.be/r6iSfRz6SIc, https://youtu.be/z3LjbktRZBY, https://youtu.be/Lkqy5jlW_V4
+
+## 20261218-lastcontact-3 · P2 · short
 **NTSB: No Distress Call, a Rain Shower, a Rapid Descent — the Mississippi Crash Preliminary #shorts**
 
-Why: Новости ≤5 ч: NY Post «Pilot made no distress call in Mississippi plane crash … NTSB», Gulf Coast News «entered rain shower before rapid plunge».
+Why: Новость ≤72 ч (WWLTV): самолёт из Нового Орлеана вошёл в крутую спираль, 6 погибших — NTSB; формат «NTSB:» уже работает.
 Evidence: —
 
-## 20261216-lastcontact-3 · P2 · short
-**Hail vs. a Jet's Nose: What an NTSB Report Says About Flying Into a Hail Core #shorts**
+## 20261219-lastcontact-4 · P2 · short
+**UPS 2976: The NTSB Will Vote on Probable Cause. What Its Docket Already Shows #shorts**
 
-Why: Радар: reci ZO8Y8n-iWXs «Hail Ripped the Nose Off This Plane» — 43 798 просмотров, outlier 91,6; тема — реальный отчёт NTSB.
-Evidence: https://youtu.be/ZO8Y8n-iWXs
+Why: Новость ≤72 ч (WLKY): NTSB назначило дату голосования по вероятной причине катастрофы UPS; наш лонг R1ZjT-Su1lg — 28 (1.08).
+Evidence: https://youtu.be/R1ZjT-Su1lg
 
-## 20261218-lastcontact-5 · P3 · short
-**The ROTOR Act Passed After the Potomac Midair. What NTSB Chair Homendy Said #shorts**
+## 20261219-lastcontact-5 · P3 · short
+**Asiana 214: What the NTSB Said About the Speed on Final Approach #shorts**
 
-Why: Новость 12,7 ч: заявление председателя NTSB по принятию ROTOR Act; Potomac midair srnTPvjrWuI — 29 просмотров лонг, но тема в поиске зрителей.
-Evidence: https://youtu.be/srnTPvjrWuI
+Why: Запрос зрителей «asiana flight 214» (43); лонг tYUUQluFa5E — 36 (1.38).
+Evidence: https://youtu.be/tYUUQluFa5E
 
 ## What works on this channel now
-- Короткие «NTSB: …» с одним числом/деталью: z3LjbktRZBY — 971 (3,82), Lkqy5jlW_V4 — 964 (3,8, удержание 88,7%), r6iSfRz6SIc — 975 (3,84).
-- 0PAh6OaHtSk «A 9-inch dent in a helicopter blade» — 1 105 (4,35) и rSHC3w3_Qoo «The data ends at 125 feet» — 773 (3,04): заголовок-деталь без слов NTSB.
-- Единственный сильный лонг — «What the NTSB Has Found So Far» по свежему происшествию: 1v-9NupH9CA — 190 (7,6).
+- r6iSfRz6SIc (975), z3LjbktRZBY (972), Lkqy5jlW_V4 (964) — «NTSB: …» про Learjet; score 3.5–3.6.
+- 1v-9NupH9CA «Jazz 646 at LaGuardia» — лонг 190 (7.31).
+- Паттерн: «NTSB:» + одна деталь расследования; поисковые запросы зрителей «learjet 60» (51), «learjet 60 crash» (40), «asiana flight 214» (43).
 
 ## What does not work
-- Лонги по старым/финальным отчётам: QW6m6yxamiI «Alaska 1282» — 7 (0,28), LpBa1sJrzCA «Bangor» — 4 (0,16), IEt84qz2RIs «Honolulu» — 9 (0,36).
-- Door-plug Shorts: uZSg8TQMO-I — 41, 5Y76hbVe6zo — 86 (против 456 у Ol9tJeLDlJM) и uYvR551T2ps «Bering Air 445» — 42.
+- Тип «Потомак/DCA»: mAcKttr905g — 16, uZSg8TQMO-I — 41, KjRtc5lmkTQ — 1, goZbkqstLTM — 109 (все ниже медианы 272): не рычаг; не больше одной идеи.
+- Лонги: LpBa1sJrzCA — 4, IEt84qz2RIs — 9, QW6m6yxamiI — 7: ниже медианы 26.
+- 5Y76hbVe6zo «Door Plug» — 86 (0.32): общая тема без нового факта.
 
 ## Fix
-Остановить лонги по финальным отчётам старых аварий (7 / 9 / 4 просмотра) и повторы door-plug Shorts.
+Остановить повторные Shorts про Потомак/DCA (16–109 просмотров) — не более одной идеи.
