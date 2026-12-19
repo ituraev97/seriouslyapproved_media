@@ -128,5 +128,12 @@
   "scheduled": "2026-12-18 14:00 ET",
   "basis": "NTSB final report AIR-26-02 figures + NTSB YouTube public-domain footage (Dec 15 2026 briefing crops, hearing, B-roll) + attributed reporting (AVweb, KWCH, Senate Commerce); no 3D; 77% real footage/figures; 20 lines re-voiced after fact-check",
   "youtube_long": "KjRtc5lmkTQ (upload relay lc-019-long2)"
+ },
+ {
+  "ep": "020",
+  "case": "NTSB UPDATE: Learjet 60 N722BD (Aurora Aviation dba Upper Jets), Greenacres FL, 2026-11-01, NTSB ERA27MA026 - preliminary report published Dec 16 2026 (update to ep003)",
+  "scheduled": "2026-12-19 14:00 ET",
+  "basis": "NTSB ERA27MA026 preliminary report text + figures 1-4, NTSB Nov 2/3 briefings (public domain), labelled local-news excerpts, DVIDS file footage; no 3D; 85% real footage/figs; independent fact-check ~40 fixes",
+  "youtube_long": "upload relay lc-020-long"
  }
 ]

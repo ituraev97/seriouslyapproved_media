@@ -1,0 +1,28 @@
+{
+ "channel": "lastcontact",
+ "title": "Learjet 60: From Mayday to Over 50,000 Feet Per Minute in 73 Seconds",
+ "description": "On November 1, 2026, a Learjet 60 operated by Aurora Aviation (dba Upper Jets) crashed near Greenacres, Florida, shortly after the crew reported a mayday. On December 16, 2026 the NTSB updated its investigation page (ERA27MA026) with its preliminary report. This video walks through what the preliminary report says: the radar-and-ADS-B timeline, the ice and turbulence reports, the mayday call, the impact site, the parts found away from it, and what investigators do not have (no flight data recorder was installed).\n\nPreliminary means preliminary: the NTSB has not determined a probable cause, and neither do we. Everything stated as a finding is attributed to the NTSB. Independent channel, not affiliated with the NTSB, the FAA or any airline. No names of crew, passengers or staff are used. Narration is a synthetic AI voice.\n\nCHAPTERS\n0:00 The mayday call\n1:26 The airplane and the flight\n2:24 Weather deviations\n4:20 Ice and turbulence reports\n7:22 The last 73 seconds\n9:17 The video and the impact site\n10:41 Parts found away from the site\n12:08 No flight data recorder\n13:23 What is still open\n\nSOURCES\n- NTSB investigation ERA27MA026 (preliminary report, updated Dec 16, 2026): https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx\n- NTSB figures 1-4 from the same page: https://www.ntsb.gov/investigations/PublishingImages/ERA27MA026-fig-3.png\n- FAA Aeronautical Information Manual, chapter 7, section 1 (icing and turbulence definitions): https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\n- 49 U.S.C. 1114(c), release of cockpit voice recorder audio: https://www.law.cornell.edu/uscode/text/49/1114\n\nFOOTAGE\nNTSB media briefings, Nov 2 and Nov 3, 2026 (NTSB YouTube channel, U.S. government works): https://www.youtube.com/live/9utTZTQbKz8 and https://www.youtube.com/live/_7aLwIMptyc . News reports, short labelled excerpts with commentary: WPBF 25 https://www.youtube.com/watch?v=nRWCsn7zSTw ; WPLG Local 10 https://www.youtube.com/watch?v=SBW6ZpmrdEM ; WPTV https://www.youtube.com/watch?v=qcOanNQq9r0 ; CBS 12 https://www.youtube.com/watch?v=TvG3V_SuPUA . File footage, not the accident flight or airplane (DVIDS, U.S. Department of Defense, public domain): https://www.dvidshub.net/video/987371 , https://www.dvidshub.net/video/1022425 , https://www.dvidshub.net/video/986834 .\n\nMUSIC AND SOUND (CC BY)\n\"Soft Orange Glow\" by Josh Woodward, \"Sad Piano\" by Alexander Blu, \"Ghost\" by madelyn munsell, \"Kissing Streams\" by Rivers and Leaves, \"Far Away\" by VITNE (jamendo.com); \"Page Turn (1)\" by DrMinky, \"Agogo_Bell_Low_Velocity20.wav\" by pjcohen, \"Whoosh.wav\" by _bepis, \"Suspense Whoosh/Transition 01\" by tyops, \"Page Turn - Please Turn Over (PTO) - paper_turn_over.wav\" by flag2, \"2 Impact Wet\" by original_sound, \"Cinematic Impact Boom Drama 2022\" by EminYILDIRIM, \"Deep Cinematic Impact\" by MeijstroAudio, \"Whoosh Transitional Sound\" by alirabiei (freesound.org).\n\nEvery crash leaves a record. #planecrash #aviation #NTSB #aircrashinvestigation #aviationsafety",
+ "tags": [
+  "plane crash",
+  "Learjet 60",
+  "NTSB",
+  "NTSB preliminary report",
+  "Greenacres Florida",
+  "aviation safety",
+  "air crash investigation",
+  "ERA27MA026",
+  "Upper Jets",
+  "mayday",
+  "flight data recorder",
+  "cockpit voice recorder"
+ ],
+ "categoryId": "27",
+ "defaultLanguage": "en",
+ "defaultAudioLanguage": "en-US",
+ "publishAt": "2026-12-19T19:00:00Z",
+ "madeForKids": false,
+ "containsSyntheticMedia": false,
+ "comment": "Which question in the NTSB's preliminary report do you think the final report will answer first? Sources are in the description.",
+ "type": "long",
+ "packaging_ack": true
+}
