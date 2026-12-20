@@ -1,46 +1,45 @@
-# Ideas for today — 2026-12-19
+# Ideas for today — 2026-12-20
 
-Written automatically by the analytics dashboard. Verdict: Shorts про Learjet дают 964–975 просмотров (score 3.5, hot 3.5–3.6 при медиане 272), а лонги 1–36 (медиана 26); на радаре Florida Learjet 60 — Captain Steeeve 2.35M просмотров (46.8×).
+Written automatically by the analytics dashboard. Verdict: Shorts по Learjet 60 дали 972/636/573 (3.57/2.34/2.11× медианы 272), лонги 0–37 при медиане 31 — последние три (gKfb8HywYLI 0, KjRtc5lmkTQ 3, QW6m6yxamiI 8) ниже.
 
-## 20261218-lastcontact-2 · P1 · long
-**NTSB Preliminary Report: Learjet 60 in Florida — What the Agency Has Found So Far**
+## 20261220-lastcontact-1 · P1 · short
+**NTSB: Preliminary Report on the McMinnville Midair Helicopter Collision — What It Says So Far #shorts**
 
-Why: Радар: Captain Steeeve IZCpRfNoWvM — 2 350 181 просмотр (46.8×), TALEYE er35Sd7d_dw — 5 463 (74.6×); в запросах зрителей «learjet 60» (51).
-Evidence: https://youtu.be/IZCpRfNoWvM, https://youtu.be/er35Sd7d_dw
+Why: Новость ≤72 ч: KOIN/KGW «NTSB report reveals details of deadly helicopter crash near McMinnville» (0.5–21 ч).
+Evidence: https://youtu.be/z3LjbktRZBY
 
-## 20261215-lastcontact-1 · P1 · short
-**Florida Learjet 60: The NTSB Says No Flight Data Recorder Was Installed. What Investigators Still Have #shorts**
+## 20261220-lastcontact-2 · P1 · short
+**NTSB: FedEx Pilots Felt 'Sliding' With No Brakes Before the Miami Overrun #shorts**
 
-Why: Learjet-Shorts: 975/972/964 (3.5×); тот же рынок запросов.
-Evidence: https://youtu.be/r6iSfRz6SIc, https://youtu.be/z3LjbktRZBY, https://youtu.be/Lkqy5jlW_V4
+Why: Новость ≤72 ч: CBS «FedEx cargo jet pilots felt sliding… MIA runway» (53 ч).
+Evidence: https://youtu.be/yGI_G9ZJ33w, https://youtu.be/2cGudIjz7kY
 
 ## 20261218-lastcontact-3 · P2 · short
 **NTSB: No Distress Call, a Rain Shower, a Rapid Descent — the Mississippi Crash Preliminary #shorts**
 
-Why: Новость ≤72 ч (WWLTV): самолёт из Нового Орлеана вошёл в крутую спираль, 6 погибших — NTSB; формат «NTSB:» уже работает.
-Evidence: —
+Why: Новость ≤72 ч: Gulf Coast News «plane entered rain shower before rapid plunge off Mississippi» (52 ч).
+Evidence: https://youtu.be/z3LjbktRZBY
 
-## 20261219-lastcontact-4 · P2 · short
-**UPS 2976: The NTSB Will Vote on Probable Cause. What Its Docket Already Shows #shorts**
+## 20261220-lastcontact-4 · P2 · short
+**A Delta A330 Entered an Active Runway During AAL1147's Landing: What Has Been Confirmed #shorts**
 
-Why: Новость ≤72 ч (WLKY): NTSB назначило дату голосования по вероятной причине катастрофы UPS; наш лонг R1ZjT-Su1lg — 28 (1.08).
-Evidence: https://youtu.be/R1ZjT-Su1lg
+Why: Радар: Captain Steeeve tQkpG5wLqi8 выброс 6.3× за 7 ч (81 247 просм.); вести только по официальным заявлениям FAA/NTSB.
+Evidence: https://youtu.be/tQkpG5wLqi8
 
-## 20261219-lastcontact-5 · P3 · short
-**Asiana 214: What the NTSB Said About the Speed on Final Approach #shorts**
+## 20261220-lastcontact-5 · P3 · long
+**UPS 2976: The NTSB Probable Cause Vote and What the Docket Already Showed**
 
-Why: Запрос зрителей «asiana flight 214» (43); лонг tYUUQluFa5E — 36 (1.38).
-Evidence: https://youtu.be/tYUUQluFa5E
+Why: Один лонг (последние три ниже медианы 31); UPS 2976 уже в соседях YouTube (Margin of Error), vote ожидается; спрос на NTSB-разборы виден по Learjet (966k у Pilot Debrief).
+Evidence: https://youtu.be/xpNIOPD-8vU
 
 ## What works on this channel now
-- r6iSfRz6SIc (975), z3LjbktRZBY (972), Lkqy5jlW_V4 (964) — «NTSB: …» про Learjet; score 3.5–3.6.
-- 1v-9NupH9CA «Jazz 646 at LaGuardia» — лонг 190 (7.31).
-- Паттерн: «NTSB:» + одна деталь расследования; поисковые запросы зрителей «learjet 60» (51), «learjet 60 crash» (40), «asiana flight 214» (43).
+- z3LjbktRZBY «NTSB: 11 Seconds of Video on Short Final» 972 (3.57), yGI_G9ZJ33w «29 Seconds: Climb Request to Mayday» 636 (2.34), 2cGudIjz7kY «73 Seconds…» 573 (2.11).
+- Заголовки «N Seconds» + NTSB: hot 1.9–3.6.
+- Радар конкурентов: Learjet-катастрофа даёт 966k и 3M у Pilot Debrief/Captain Steeeve — спрос огромный.
 
 ## What does not work
-- Тип «Потомак/DCA»: mAcKttr905g — 16, uZSg8TQMO-I — 41, KjRtc5lmkTQ — 1, goZbkqstLTM — 109 (все ниже медианы 272): не рычаг; не больше одной идеи.
-- Лонги: LpBa1sJrzCA — 4, IEt84qz2RIs — 9, QW6m6yxamiI — 7: ниже медианы 26.
-- 5Y76hbVe6zo «Door Plug» — 86 (0.32): общая тема без нового факта.
+- Лонги: gKfb8HywYLI «Learjet 60…» 0, KjRtc5lmkTQ «NTSB's 50 Recommendations» 3, LpBa1sJrzCA «Bangor» 4 — последние три лонга ниже медианы, не рычаг.
+- Shorts про рекомендации/документы NTSB: mAcKttr905g 47 (0.17), uZSg8TQMO-I 41 (0.15).
 
 ## Fix
-Остановить повторные Shorts про Потомак/DCA (16–109 просмотров) — не более одной идеи.
+Замедлить лонги, пока они дают <40 просмотров; Shorts — 2 в день.
