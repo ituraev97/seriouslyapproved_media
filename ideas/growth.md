@@ -252,9 +252,10 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
 - MIX CHECK FIXED (2026-12-06): `tools/cinema/mixcheck.py` used to read 10-13 dB even on a voice-only track (dense narration has no gaps long enough for its old 400 ms window), so many "music too loud: voice only 10-12 dB" rejections were false. It now measures 50 ms frames. If a video was rejected ONLY for mix at 9-12 dB, do not lengthen pauses or rebuild the mix: run the new `qa_gate.py` on the same master and, on PASS, re-request it with a new run id. Music that is really loud (voice less than ~12 dB over it) still fails.
 
-## Last video — measured automatically (2026-12-13)
-"Scottsdale Learjet Veered Off Runway: What the NTSB Found": FIX in the next episode:
-- flat sound: loudness range 1.9 LU (need 4+)
+## Last video — measured automatically (2026-12-20)
+"Learjet 60: From Mayday to Over 50,000 Feet Per Minute in 73 Seconds": FIX in the next episode:
+- flat sound: loudness range 2.1 LU (need 4+)
+- served at 1080p max (1656 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
 - QA 2026-11-29: z7scWirSNdY HELD — plain white CRJ-900 flying TAIL-FIRST for the whole Short. Use aircraft.js (nose-first) + real livery; never one static shot for a whole Short; picture must fill the 9:16 frame; captions; music ≥12 dB under voice (was 7.7).
