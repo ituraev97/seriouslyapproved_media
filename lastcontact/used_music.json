@@ -59,6 +59,18 @@
     "music_somber_04.mp3",
     "music_somber_03.mp3"
    ]
+  },
+  {
+   "id": "lc021",
+   "tracks": [
+    "music_documentary_01.mp3",
+    "music_documentary_02.mp3",
+    "music_documentary_01.mp3",
+    "music_documentary_02.mp3",
+    "music_documentary_01.mp3",
+    "music_documentary_02.mp3",
+    "music_documentary_01.mp3"
+   ]
   }
  ]
 }

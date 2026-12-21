@@ -14,14 +14,14 @@
   "ep": "003",
   "case": "Learjet 60 (Aurora Aviation dba Upper Jet) in-flight breakup and crash near Greenacres, Palm Beach County FL, 2026-11-01 (NTSB ERA27MA026)",
   "scheduled": "2026-11-16 14:00 ET",
-  "basis": "NTSB page updates Nov 5/8/9, NTSB briefings Nov 2-3, FAA statement; no prelim yet — do an 'NTSB update' episode when the preliminary report or CVR info is published",
+  "basis": "NTSB page updates Nov 5/8/9, NTSB briefings Nov 2-3, FAA statement; no prelim yet \u2014 do an 'NTSB update' episode when the preliminary report or CVR info is published",
   "metricool_long": "https://app.metricool.com/planner/calendar?blogId=7805767&openWithPostUuid=-5588209627400548419"
  },
  {
   "ep": "004",
   "case": "UPS 358 (B767-300F N336UP) / Copa 427 (B737-800 HP-1826CMP) taxiway collision, Miami Intl, 2026-11-14 (NTSB investigation; FAA statement)",
   "scheduled": "2026-11-18 14:00 ET",
-  "basis": "FAA statement Nov 14; NTSB statement Nov 15 (via Global News/AP); no prelim yet — do an 'NTSB update' episode when the preliminary report (expected within 30 days) is out",
+  "basis": "FAA statement Nov 14; NTSB statement Nov 15 (via Global News/AP); no prelim yet \u2014 do an 'NTSB update' episode when the preliminary report (expected within 30 days) is out",
   "metricool_long": "https://app.metricool.com/planner/calendar?blogId=7805767&openWithPostUuid=7561906682967181101"
  },
  {
@@ -124,7 +124,7 @@
  },
  {
   "ep": "019",
-  "case": "NTSB UPDATE: DCA midair collision (PSA 5342 / Army PAT25), 2025-01-29, NTSB DCA25MA108 / AIR-26-02 — status of the 50 recommendations, Dec 15 2026 NTSB+Families briefing",
+  "case": "NTSB UPDATE: DCA midair collision (PSA 5342 / Army PAT25), 2025-01-29, NTSB DCA25MA108 / AIR-26-02 \u2014 status of the 50 recommendations, Dec 15 2026 NTSB+Families briefing",
   "scheduled": "2026-12-18 14:00 ET",
   "basis": "NTSB final report AIR-26-02 figures + NTSB YouTube public-domain footage (Dec 15 2026 briefing crops, hearing, B-roll) + attributed reporting (AVweb, KWCH, Senate Commerce); no 3D; 77% real footage/figures; 20 lines re-voiced after fact-check",
   "youtube_long": "KjRtc5lmkTQ (upload relay lc-019-long2)"
@@ -135,5 +135,12 @@
   "scheduled": "2026-12-19 14:00 ET",
   "basis": "NTSB ERA27MA026 preliminary report text + figures 1-4, NTSB Nov 2/3 briefings (public domain), labelled local-news excerpts, DVIDS file footage; no 3D; 85% real footage/figs; independent fact-check ~40 fixes",
   "youtube_long": "gKfb8HywYLI (upload relay lc-020-long3)"
+ },
+ {
+  "ep": "021",
+  "case": "FedEx Express flight 910, MD-11F N605FE, runway 26R overrun, Miami (MIA), 2026-11-25 - NTSB DCA27LA054 preliminary report (released ~Dec 17 2026)",
+  "scheduled": "2026-12-21 14:00 ET",
+  "basis": "NTSB DCA27LA054 preliminary report text + figures 1-3 (CAROL mkey 204238), labelled local-news excerpts, NASA/DVIDS/NTSB B-roll file footage; no 3D; 82% real footage/figs; two independent fact-check passes",
+  "youtube_long": "pending (upload relay lc-021-long)"
  }
 ]

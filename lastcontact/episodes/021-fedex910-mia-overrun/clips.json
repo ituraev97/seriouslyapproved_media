@@ -1,0 +1,116 @@
+[
+ {
+  "name": "wplg_a",
+  "src": "AhYDlZ79SSw",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "wplg_b",
+  "src": "AhYDlZ79SSw",
+  "start": "1:30",
+  "end": "2:33"
+ },
+ {
+  "name": "fox_a",
+  "src": "CnJ0_YTzLG8",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "fox_b",
+  "src": "CnJ0_YTzLG8",
+  "start": "1:30",
+  "end": "3:00"
+ },
+ {
+  "name": "cbsm_a",
+  "src": "60DSWv_pFhs",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "cbsm_b",
+  "src": "60DSWv_pFhs",
+  "start": "1:30",
+  "end": "2:34"
+ },
+ {
+  "name": "cbsp",
+  "src": "rsZdqwCZl8o",
+  "start": "0:00",
+  "end": "0:39"
+ },
+ {
+  "name": "cbsmorn",
+  "src": "sZu1j0Ax6gc",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "nbc",
+  "src": "sn7nK5YjmVA",
+  "start": "0:00",
+  "end": "0:21"
+ },
+ {
+  "name": "newsweek",
+  "src": "c8TYNsYnagU",
+  "start": "0:00",
+  "end": "1:01"
+ },
+ {
+  "name": "ndtv",
+  "src": "-UTU8n_1NzY",
+  "start": "0:00",
+  "end": "1:25"
+ },
+ {
+  "name": "newsau",
+  "src": "ZqZNe1qyCxo",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "nasa1",
+  "src": "CHejQlZCIuU",
+  "start": "0:00",
+  "end": "1:24"
+ },
+ {
+  "name": "nasa2",
+  "src": "qzQkbLOGI4o",
+  "start": "0:00",
+  "end": "1:23"
+ },
+ {
+  "name": "ntsbbr_0",
+  "src": "2W4o1gmxx48",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "ntsbbr_1",
+  "src": "2W4o1gmxx48",
+  "start": "1:30",
+  "end": "3:00"
+ },
+ {
+  "name": "ntsbbr_2",
+  "src": "2W4o1gmxx48",
+  "start": "3:00",
+  "end": "4:30"
+ },
+ {
+  "name": "ntsbbr_3",
+  "src": "2W4o1gmxx48",
+  "start": "4:30",
+  "end": "6:00"
+ },
+ {
+  "name": "ntsbbr_4",
+  "src": "2W4o1gmxx48",
+  "start": "6:00",
+  "end": "7:11"
+ }
+]

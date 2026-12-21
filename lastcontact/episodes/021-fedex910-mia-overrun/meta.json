@@ -1,0 +1,27 @@
+{
+ "channel": "lastcontact",
+ "title": "FedEx Flight 910 Overran Miami Runway 26R: What the NTSB Preliminary Report Says",
+ "description": "On November 25, 2026, FedEx Express flight 910, an MD-11F cargo jet, overran runway 26R at Miami International Airport after landing. On December 17, 2026 the NTSB released its preliminary report (DCA27LA054). This video walks through only what that report says: the data table with times, speeds and distances, the crew's recollections of the braking, the weather reports, the status of the runway surface, and what the report does not contain.\n\nPreliminary means preliminary: the NTSB has not determined a probable cause, and neither do we. Everything stated as a finding is attributed to the NTSB; where we do arithmetic on the report's numbers it is labelled as ours. Independent channel, not affiliated with the NTSB, the FAA, FedEx or any airline. No names of crew or staff are used. Narration is a synthetic AI voice.\n\nCHAPTERS\n0:00 The landing\n1:01 The flight\n2:07 The preliminary report\n3:29 The weather\n4:48 The approach\n5:52 Touchdown\n7:49 The roll-out\n9:34 Where it stopped\n10:23 The airport and runway 26R\n11:54 NOTAM\n12:39 The numbers\n13:36 What the report does not say\n14:29 What is still open\n\nSOURCES\n- NTSB preliminary report DCA27LA054 (figures 1-3 are from the report; Figure 3 is an FAA airport diagram, not for navigation): https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/204238/pdf\n- FAA Aeronautical Information Manual 2-1-2 (PAPI): https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\n- FAA Aeronautical Information Manual 5-1-3 (NOTAMs): https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\n- NASA Langley, \"Runway grooving for increasing tire traction\", Horne and Brooks, 1967 (NTRS 19680012594): https://ntrs.nasa.gov/citations/19680012594\n\nFOOTAGE\nNews reports of the event, short labelled excerpts with commentary: WPLG Local 10 https://www.youtube.com/watch?v=AhYDlZ79SSw ; WSVN / LiveNOW from FOX https://www.youtube.com/watch?v=CnJ0_YTzLG8 ; CBS News Miami https://www.youtube.com/watch?v=60DSWv_pFhs ; CBS Mornings https://www.youtube.com/watch?v=sZu1j0Ax6gc ; NDTV https://www.youtube.com/watch?v=-UTU8n_1NzY . NTSB B-roll from a different, earlier Miami event, not flight 910 (U.S. government work): https://www.youtube.com/watch?v=2W4o1gmxx48 . NASA runway research videos, background only (U.S. government works): https://www.youtube.com/watch?v=CHejQlZCIuU and https://www.youtube.com/watch?v=qzQkbLOGI4o . File footage, not the accident flight or aircraft (DVIDS, U.S. Department of Defense, public domain): https://www.dvidshub.net/video/986914 , https://www.dvidshub.net/video/933540 , https://www.dvidshub.net/video/1010778 , https://www.dvidshub.net/video/1022425 , https://www.dvidshub.net/video/986834 .\n\nMUSIC AND SOUND (CC BY)\n\"Documentary Background\" by Soundrider/Dope \u2014 CC BY \u2014 https://www.jamendo.com/track/1670561; \"The darkest hour\" by zero-project \u2014 CC BY \u2014 https://www.jamendo.com/track/1640794; \"Page Turn (1)\" by DrMinky \u2014 CC BY \u2014 https://freesound.org/people/DrMinky/sounds/167047; \"Whoosh Transitional Sound\" by alirabiei \u2014 CC BY \u2014 https://freesound.org/people/alirabiei/sounds/491854; \"Page Turn - Please Turn Over (PTO) - paper_turn_over.wav\" by flag2 \u2014 CC BY \u2014 https://freesound.org/people/flag2/sounds/63318; \"Whoosh.wav\" by _bepis \u2014 CC BY \u2014 https://freesound.org/people/_bepis/sounds/414422; \"Suspense Whoosh/Transition\" by tyops \u2014 CC BY \u2014 https://freesound.org/people/tyops/sounds/275143; \"Deep Cinematic Impact\" by MeijstroAudio \u2014 CC BY \u2014 https://freesound.org/people/MeijstroAudio/sounds/377303; \"Risers - Horror Whooshes Tension Builder 1.mp3\" by original_sound \u2014 CC BY \u2014 https://freesound.org/people/original_sound/sounds/494981 (jamendo.com, freesound.org).\n\nEvery event leaves a record. #planecrash #aviation #NTSB #aircrashinvestigation #aviationsafety",
+ "tags": [
+  "plane crash",
+  "FedEx 910",
+  "MD-11",
+  "Miami runway overrun",
+  "NTSB",
+  "NTSB preliminary report",
+  "DCA27LA054",
+  "aviation safety",
+  "air crash investigation",
+  "runway 26R",
+  "FedEx MD-11"
+ ],
+ "categoryId": "27",
+ "defaultLanguage": "en",
+ "defaultAudioLanguage": "en-US",
+ "publishAt": "2026-12-21T19:00:00Z",
+ "madeForKids": false,
+ "containsSyntheticMedia": false,
+ "comment": "Which question in the NTSB's preliminary report do you think the final report will answer first? Sources are in the description.",
+ "type": "long",
+ "packaging_ack": true
+}

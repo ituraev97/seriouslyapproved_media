@@ -1,0 +1,3 @@
+{"A":{"left":{"img":"img/map.png","cover":true,"pos":"0% 45%"},"right":{"number":"63 KTS","label":"AT THE RUNWAY END"},
+ "split":0.52,"tag":"NTSB","line1":"FEDEX MD-11 OVERRAN","line2":"MIAMI RUNWAY 26R","line2color":"red","size1":98,"size2":96,"seal":false},
+ "B":{"left":{"q":["WHAT WILL","THE DATA","SHOW?"]},"right":{"img":"img/map.png","cover":true,"pos":"8% 45%"},"split":0.5,"tag":"NTSB","seal":false}}
