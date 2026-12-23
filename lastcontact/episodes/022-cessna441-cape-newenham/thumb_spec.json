@@ -1,0 +1,3 @@
+{"A":{"left":{"img":"img/f1.png","cover":true,"pos":"50% 85%"},"right":{"number":"425 FT","label":"1ST APPROACH · LAST POINT"},
+ "split":0.52,"tag":"NTSB","line1":"CAPE NEWENHAM","line2":"2 APPROACHES","line2color":"red","size1":98,"size2":96,"seal":false},
+ "B":{"left":{"q":["WHAT WILL","THE DATA","SHOW?"]},"right":{"img":"img/f2.png","cover":true,"pos":"50% 60%"},"split":0.5,"tag":"NTSB","seal":false}}
