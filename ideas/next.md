@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-22
+# Ideas for today — 2026-12-23
 
 Written automatically by the analytics dashboard. Verdict: Shorts с таймкодом в заголовке — главный рычаг (z3LjbktRZBY 972 просм. score 3.89, yGI_G9ZJ33w 842 / 2cGudIjz7kY 834 при медиане 250), а три последних лонга (gKfb8HywYLI 10, KjRtc5lmkTQ 5, QW6m6yxamiI 8) ниже медианы 29.5.
 
