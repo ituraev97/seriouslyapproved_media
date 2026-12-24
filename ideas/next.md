@@ -1,44 +1,45 @@
-# Ideas for today — 2026-12-23
+# Ideas for today — 2026-12-24
 
-Written automatically by the analytics dashboard. Verdict: Shorts с таймкодом в заголовке — главный рычаг (z3LjbktRZBY 972 просм. score 3.89, yGI_G9ZJ33w 842 / 2cGudIjz7kY 834 при медиане 250), а три последних лонга (gKfb8HywYLI 10, KjRtc5lmkTQ 5, QW6m6yxamiI 8) ниже медианы 29.5.
+Written automatically by the analytics dashboard. Verdict: Shorts с числом из NTSB работают (медиана 310; 600–1 290 просм., score 2–4, Ed8MUe2dbV4 1 228), лонги колеблются у медианы 12 (6–13), лучший — WRYV2RHlzsc Scottsdale Learjet 98 (8.17).
 
-## 20261221-lastcontact-1 · P1 · short
+## 20261224-lastcontact-1 · P1 · short
+**Amazon Cargo Plane Crash: What the NTSB Has Confirmed So Far, and What It Has Not #shorts**
+
+Why: Новость 9.4 ч: ABC «NTSB investigation underway after Amazon cargo plane crash».
+Evidence: https://youtu.be/Ed8MUe2dbV4, https://youtu.be/2cGudIjz7kY
+
+## 20261224-lastcontact-2 · P1 · short
+**Piper M600 Runway Excursion: What the NTSB Traced to the Nose Landing Gear Design #shorts**
+
+Why: Новость 7.1 ч: Aviation International News «Piper M600 Runway Excursion in 2023 Traced to Nose Landing Gear Design».
+Evidence: https://youtu.be/r6iSfRz6SIc, https://youtu.be/xOLfd7_u5Ck
+
+## 20261224-lastcontact-3 · P2 · long
+**Piper Saratoga on Final to Martha's Vineyard: The NTSB Final Report in 3D**
+
+Why: Выброс конкурента: Contrail «What Really Happened to JFK Jr.'s Flight? (3D NTSB Reconstruction)» O2MVwxnp7lU — 332 896 просм. (08.12); наш сильный формат — 3D по NTSB.
+Evidence: https://youtu.be/O2MVwxnp7lU, https://youtu.be/WRYV2RHlzsc
+
+## 20261221-lastcontact-1 · P2 · short
 **Learjet 60: What the NTSB Has Said About the Descent Rate — and What It Has Not**
 
-Why: Событие №1 в нише: Pilot Debrief «Deadly Learjet Crash» — 1.89 млн просм. за 37 ч (outlier 29.9); наш Ym2eoLGx3YY сейчас 76 просм./час (hot 1.96); поиск «learjet 60» 51 + «learjet 60 crash» 40.
-Evidence: https://youtu.be/xpNIOPD-8vU, https://youtu.be/vSwCjYSmwyM, https://youtu.be/Ym2eoLGx3YY
+Why: Learjet-Shorts дают 617–1 048 (2cGudIjz7kY, Ym2eoLGx3YY); конкурент Airborne Aviation «32,000 Feet Per Minute is the Transponder's Limit» vSwCjYSmwyM — 346 566 просм.
+Evidence: https://youtu.be/vSwCjYSmwyM, https://youtu.be/Ym2eoLGx3YY
 
-## 20261220-lastcontact-4 · P1 · short
-**A Delta A330 Entered an Active Runway During AAL1147's Landing: What Has Been Confirmed #shorts**
+## 20261224-lastcontact-5 · P3 · short
+**Helicopter Hit a Power Line Over West Alton, Illinois: What the NTSB Final Report Found #shorts**
 
-Why: Captain Steeeve «Delta A330 Enters Active Runway During AAL1147's Landing» — 274 922 просм. за 31 ч, outlier 4.99; идея сохранена со вчера.
-Evidence: https://youtu.be/tQkpG5wLqi8
-
-## 20261221-lastcontact-3 · P2 · short
-**Asiana 214: What the NTSB Said About Airspeed on Final (Boeing 777, San Francisco)**
-
-Why: Спрос из поиска зрителей: «asiana flight 214» — 43 запроса (больше, чем «ntsb» 8), а видео по теме у нас нет.
-Evidence: https://youtu.be/Lkqy5jlW_V4, https://youtu.be/z3LjbktRZBY
-
-## 20261221-lastcontact-4 · P2 · long
-**Asiana 214: What the NTSB Final Report Says About the Approach**
-
-Why: Одна лонг-идея: 43 поисковых запроса «asiana flight 214» без нашего видео; лонги Jazz 646 (193) и Learjet Scottsdale (71) показывают, что NTSB-тема с готовым спросом тянет.
-Evidence: https://youtu.be/1v-9NupH9CA, https://youtu.be/WRYV2RHlzsc
-
-## 20261221-lastcontact-5 · P3 · short
-**PAPI Lights: What Four Lights Tell a Pilot on Final #shorts**
-
-Why: Запрос «papi lights» 5 в поиске зрителей + Lkqy5jlW_V4 (Learjet Touched Down, 20 s) — 964 просм., удержание 88.9%.
-Evidence: https://youtu.be/Lkqy5jlW_V4
+Why: Новости 8.9–14.4 ч: RiverBender, Alton Telegraph — NTSB final findings по West Alton.
+Evidence: https://youtu.be/0PAh6OaHtSk, https://youtu.be/KjxnNEGooFI
 
 ## What works on this channel now
-- Shorts «N Seconds»: z3LjbktRZBY «11 Seconds of Video on Short Final» 972 (3.89, удержание 70.5%), yGI_G9ZJ33w «29 Seconds: Climb Request to Mayday» 842 (3.37), Lkqy5jlW_V4 «Learjet Touched Down, 20 Seconds to Impact» 964 (3.86, удержание 88.9%).
-- Лонг 1v-9NupH9CA «Jazz 646 at LaGuardia: What the NTSB Has Found So Far» — 193 просм., score 6.54: предварительные выводы NTSB по свежему событию.
+- Shorts «число + секунды»: Ed8MUe2dbV4 FedEx 910 1 228 (3.96), 2cGudIjz7kY «73 Seconds From Mayday» 1 048 (3.38), yGI_G9ZJ33w 924 (2.98); удержание Lkqy5jlW_V4 88.9%.
+- Лонги про один небольшой самолёт/вертолёт: WRYV2RHlzsc 98 (8.17), tYUUQluFa5E Bering Air 43 (3.58), KjxnNEGooFI Hudson bird strike 38 (3.17).
+- Паттерн: одно число из данных NTSB в заголовке, без причины/вины.
 
 ## What does not work
-- Лонги по финальным отчётам: LpBa1sJrzCA 4, IEt84qz2RIs 9, QW6m6yxamiI 8, KjRtc5lmkTQ 5, gKfb8HywYLI 10 — три последних ниже медианы, поэтому тип «NTSB final report» — максимум одна идея.
-- Shorts-пересказы рекомендаций: mAcKttr905g 47 (0.19), 5Y76hbVe6zo 87, uZSg8TQMO-I 41.
+- Лонги «отчёт NTSB крупного рейса»: KjRtc5lmkTQ (Flight 5342) 6, QW6m6yxamiI (Alaska 1282) 8, LpBa1sJrzCA 4 — ниже медианы.
+- Shorts без числа/секунд: mAcKttr905g 49, uZSg8TQMO-I 41, ZhTewgpViZg 7.
 
 ## Fix
-Сократить лонги про финальные отчёты (4–10 просм.) и сделать главным Short-формат «N секунд» + новости ≤72 ч.
+Сократить лонги по большим рейсам (4–8 просм.), чаще — небольшие борта и вертолёты.
