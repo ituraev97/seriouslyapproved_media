@@ -258,6 +258,7 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - served at 1080p max (1656 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
+- OWNER DECISION 2026-12-24 (full channel audit) — NO LONG VIDEOS, SHORTS ONLY until the owner says otherwise. Numbers: long videos of this channel get a 14-day median of 11 views, its Shorts 346. Do not write, voice, render or request any long video; the upload relay refuses long uploads for this channel (long_per_7d = 0). Put the whole run into Shorts: keep the Shorts cadence, take topics from this channel's own best Shorts, one concrete promise in the first second. This line overrides every older line about long videos.
 - QA 2026-11-29: z7scWirSNdY HELD — plain white CRJ-900 flying TAIL-FIRST for the whole Short. Use aircraft.js (nose-first) + real livery; never one static shot for a whole Short; picture must fill the 9:16 frame; captions; music ≥12 dB under voice (was 7.7).
 - PLANE FLEW BACKWARDS (owner 2026-11-29): Sketchfab models have random nose axes. Load every aircraft ONLY via lastcontact/av/aircraft.js loadAircraft() (nose = -Z after load) + assertNoseFirst() in the pose function; one top-view test frame per aircraft before rendering. See RUNBOOK rule "3D AIRCRAFT ALWAYS NOSE FIRST".
 - MUSIC TOO LOUD (measured 2026-11-29 on the latest long video): the background is only 8.0 dB under the narration (target ≥ 15 dB while speaking, mixcheck.py ≥ 12). Lower the music bed by ~7 dB and duck it harder under the voice in this channel's mix script before the next video.
