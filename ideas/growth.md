@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-24)
+# FIX FIRST — automatic health check of this channel (2026-12-25)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -275,18 +275,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 609,053 | 21 min | Crosswind Files (1,150 subs, 2 mo) | MH370: What the Wreckage Tells Us | CUbgq-gH6I0
-- 400,624 | 17 min | Contrail (1,100 subs, 1 mo) | The TRAGIC Last Seconds of Buddy Holly Rebuilt in 3D | HqsTvPIfMe4
-- 390,093 | 18 min | Não Faz Sentido (7,080 subs, 9 mo) | Por que só ela saiu viva do avião que caiu na Amazônia? | dVb69hE3O_Q
-- 368,960 | 40 min | El Último Testigo (1,580 subs, 1 mo) | Lo Que Encontraron Los BUZOS Cuando Llegaron Al AVIÓN De ROBERTO CLEMENTE | I9gkeiLV1Wo
-- 360,960 | 18 min | AP Way (6,180 subs, 3 mo) | The Third Helicopter Out: Stevie Ray Vaughan's Last Flight | gQuy0crb0MU
-- 346,566 | 20 min | Airborne Aviation (3,350 subs, 2 mo) | "32,000 Feet Per Minute" Is the Transponder's Limit, Not the Learjet's | vSwCjYSmwyM
-- 339,456 | 9 min | Oddly Cubed (943 subs, 3 mo) | How a 4 Year Old Girl Survived a Plane Crash That Killed 156 People | ncpIUR4NxcI
-- 335,244 | 16 min | AP Way (6,180 subs, 3 mo) | Air India 171: Two Switches, One Second Apart | PBPNnTbLXC4
-- 332,727 | 18 min | Contrail (1,100 subs, 1 mo) | What Really Happened to JFK Jr.’s Flight? (3D NTSB Reconstruction) | O2MVwxnp7lU
-- 287,757 | 90 min | AfterRadar (4,580 subs, 5 mo) | The NEW Hunt for Malaysian Flight 370 | S1QY-_zTnuc
-- 231,235 | 10 min | The Phenomenon (618 subs, 1 mo) | PIA 268: Nepal's Deadliest Plane Crash, One Step Too Low | Bhattedanda 1992 | f6IbvRs-Lv8
-- 223,254 | 9 min | Oddly Cubed (943 subs, 3 mo) | How 4 People Survived the Deadliest Plane Crash in History | wmbBfgUF-ys
-- 204,623 | 21 min | Airborne Aviation (3,350 subs, 2 mo) | Florida Learjet Crash: The Evidence That Changes Everything | BWavQ5XnIpk
-- 192,350 | 14 min | The Last Viewing (3,440 subs, 2 mo) | What the Men Who Found Jim Reeves' Plane Saw in the Woods | 1vAAmnSvllo
-- 181,204 | 15 min | Everything Aviation (1,600 subs, 8 mo) | Nobody Is Talking About the Learjet Captain... Here's Why? | Nx2lL7vbUwY
+- 609,583 | 21 min | Crosswind Files (1,160 subs, 2 mo) | MH370: What the Wreckage Tells Us | CUbgq-gH6I0
+- 525,585 | 12 min | BlackboxAnalyst (21,400 subs, 14 mo) | Learjet NTSB Report Reveals a Terrifying Twist | yGeA5zpFZEI
+- 416,031 | 17 min | Contrail (1,130 subs, 1 mo) | The TRAGIC Last Seconds of Buddy Holly Rebuilt in 3D | HqsTvPIfMe4
+- 373,184 | 40 min | El Último Testigo (1,710 subs, 1 mo) | Lo Que Encontraron Los BUZOS Cuando Llegaron Al AVIÓN De ROBERTO CLEMENTE | I9gkeiLV1Wo
+- 362,965 | 18 min | AP Way (6,180 subs, 3 mo) | The Third Helicopter Out: Stevie Ray Vaughan's Last Flight | gQuy0crb0MU
+- 352,970 | 9 min | Oddly Cubed (1,100 subs, 3 mo) | How a 4 Year Old Girl Survived a Plane Crash That Killed 156 People | ncpIUR4NxcI
+- 346,608 | 20 min | Airborne Aviation (3,350 subs, 2 mo) | "32,000 Feet Per Minute" Is the Transponder's Limit, Not the Learjet's | vSwCjYSmwyM
+- 339,152 | 18 min | Contrail (1,130 subs, 1 mo) | What Really Happened to JFK Jr.’s Flight? (3D NTSB Reconstruction) | O2MVwxnp7lU
+- 335,524 | 16 min | AP Way (6,180 subs, 3 mo) | Air India 171: Two Switches, One Second Apart | PBPNnTbLXC4
+- 326,048 | 10 min | Oddly Cubed (1,100 subs, 3 mo) | How a Girl Who Couldn't Swim Survived the Ocean Crash That Killed 152 People | qRMt1fTLjXI
+- 289,503 | 90 min | AfterRadar (4,590 subs, 5 mo) | The NEW Hunt for Malaysian Flight 370 | S1QY-_zTnuc
+- 238,712 | 10 min | The Phenomenon (628 subs, 1 mo) | PIA 268: Nepal's Deadliest Plane Crash, One Step Too Low | Bhattedanda 1992 | f6IbvRs-Lv8
+- 223,830 | 9 min | Oddly Cubed (1,100 subs, 3 mo) | How 4 People Survived the Deadliest Single-Plane Crash in History | wmbBfgUF-ys
+- 204,698 | 21 min | Airborne Aviation (3,350 subs, 2 mo) | Florida Learjet Crash: The Evidence That Changes Everything | BWavQ5XnIpk
+- 182,984 | 15 min | Everything Aviation (1,600 subs, 8 mo) | Nobody Is Talking About the Learjet Captain... Here's Why? | Nx2lL7vbUwY
