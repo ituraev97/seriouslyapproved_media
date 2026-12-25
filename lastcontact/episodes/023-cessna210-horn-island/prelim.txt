@@ -1,0 +1,187 @@
+              Aviation Investigation Preliminary Report
+
+ Location:                      Pascagoula, MS                         Accident Number:   CEN27FA053
+
+ Date & Time:                   November 24, 2026, 14:38 Local         Registration:      N29002
+
+ Aircraft:                      Cessna 210L                            Injuries:          6 Fatal
+
+ Flight Conducted Under:        Part 91: General aviation - Personal
+
+
+
+
+On November 24, 2026, at 1438 central standard time, a Cessna 210L, N29002, was destroyed
+when it was involved in an accident in the Gulf of America near Pascagoula, Mississippi. The
+pilot, pilot-rated passenger, and four passengers were fatally injured. The airplane was
+operated as a Title 14 Code of Federal Regulations Part 91 personal flight.
+
+According to ADS-B and FAA air traffic control data, the airplane departed Lakefront Airport
+(NEW), New Orleans, Louisiana, about 1402 on an instrument flight rules flight plan to Page
+Field Airport (FMY), Fort Myers, Florida. About 1425, the airplane leveled at an altitude of about
+9,200 ft mean sea level (msl) GPS altitude and continued east at a groundspeed of about 150
+to 165 knots. Between 1430 and 1433, the airplane made several track changes between about
+065° and 095° and then maintained a track of about 066° between two areas of rain showers.
+During this time, the Gulfport approach controller advised the pilot of precipitation displayed
+on the controller's radar, and the pilot requested and received approval to deviate around the
+weather. Data from an onboard Appareo Stratus portable ADS-B receiver showed that while the
+airplane passed near the rain showers there were small variations in vertical acceleration and
+bank angle.
+
+At 1436:23, the Gulfport approach controller instructed the pilot to proceed direct to VARRE, an
+en route fix about 92 nm east, and the pilot acknowledged. About 1436:30, the airplane began
+a right turn and at 1437:20, the airplane was established on a track of about 088°, toward
+VARRE and a rain shower cell south of Pascagoula, Mississippi. At 1437:17, the Gulfport
+controller instructed the pilot to contact Mobile approach control. The Gulfport approach
+controller did not provide any weather information to the pilot after the airplane was cleared
+direct to VARRE.
+
+At 1437:43, the Mobile approach controller asked if the pilot was on frequency, and the pilot
+responded affirmatively and reported an altitude of 9,000 ft. Immediately afterward, ADS-B and
+
+Page 1 of 5                                                                                         CEN27FA053
+This information is preliminary and subject to change.
+Stratus data showed the airplane climb about 300 ft per minute and then descend about 650 ft
+per minute, remaining within about 100 ft of its cruise altitude. At 1437:53, the pilot confirmed
+that the airplane was proceeding direct to VARRE, which was the last transmission received
+from the airplane. The Mobile approach controller did not provide any weather information to
+the pilot during their communication.
+
+About 1438:00, as the airplane entered an area of rain shower echoes depicted on weather
+radar, it began a gradual right turn. According to the Stratus data, the right bank angle
+increased through 30° about 1438:10 and through 60° about 1438:15, the pitch attitude
+decreased, and the airplane began to descend. At 1438:19, the airplane descended through
+about 8,400 ft at 10,000 ft per minute (fpm). By 1438:24, the bank angle exceeded 90° and the
+pitch attitude was about 44° nose down. Over the last 18 seconds of data, the airplane's track
+changed about 180° to the right. Vertical acceleration values recorded during the descent
+ranged from about -1.8 g to about +4 g. The Mobile controller attempted to contact the pilot,
+but no response was received. No distress calls or other transmissions from the airplane were
+recorded. The last Stratus and ADS-B data points were both recorded at 1438:28 and showed
+the airplane at 6,300 ft msl, descending about 23,000 to 24,000 fpm at a groundspeed of about
+130 knots, with a right bank angle of about 100°, and a pitch attitude of about 60° nose down.
+The last data point was about 12 nm south-southwest of Trent Lott International Airport (PQL),
+Pascagoula (see figure 1).
+
+
+
+
+Figure 1. N29002 flight track showing the last radio transmission, beginning of the right turn,
+end of the recorded data, and the wreckage location.
+
+
+
+Page 2 of 5                                                                          CEN27FA053
+This information is preliminary and subject to change.
+An Appareo Stratus portable ADS-B receiver and a JPI engine monitor were removed from the
+wreckage during the initial postaccident examination and sent to the NTSB Vehicle Recorders
+Laboratory for data download. The Stratus recorded GPS position, altitude, groundspeed, and
+vertical speed, which were consistent with the ADS-B data, as well as the airplane's heading,
+pitch and bank attitude, and accelerations. The engine monitor recorded engine parameters
+about every 6 seconds. The data showed that engine rpm, manifold pressure, fuel flow, and
+exhaust gas and cylinder head temperatures remained steady during the cruise portion of the
+flight. During the descent, engine rpm increased from about 2,480 to 2,560, and manifold
+pressure increased from about 22 to 25 inches of mercury. The last engine monitor record was
+about 1438:26.
+
+The airplane impacted the water in an area that was about 10 ft deep. The United States Coast
+Guard and local law enforcement agencies located the wreckage and scattered airplane debris
+near the final ADS-B point. Most of the airplane wreckage was recovered on November 28,
+2026, and taken to a secure facility for examination.
+
+The fuselage was recovered from the firewall aft to the tailcone and exhibited significant
+crushing damage and hydraulic deformation, which was more pronounced on the left side. The
+upper cabin structure, including the cabin top skin and the main carry-thru spar, separated
+from the lower cabin section and remained with the right wing. Portions of the left and right
+front door posts and the left upper door sill remained attached to the forward spar attach
+points. The main landing gear were retracted, and the nose landing gear, which remained
+attached to the structure at the lower firewall, was near the retracted position. The carry-thru
+spar was intact and had been painted green in accordance with FAA Airworthiness Directive
+2020-03-16. The left wing main spar upper and lower fittings remained bolted to the carry-thru.
+The upper fittings fractured about 3 inches outboard of the attach point and were jammed
+about 125° upward, while the lower fittings were intact. The left wing main spar web was
+separated and was not identified in the recovered wreckage. The left wing main spar lower cap
+plates and stiffeners fractured near wing station (WS) 39.5 and WS 46. The left wing forward
+spar lugs fractured about 2 inches outboard of the attach point and were jammed about 90°
+upward in the joint.
+
+The right wing was recovered from the root to the outboard section where the flap and aileron
+meet; downward and aft deformation was noted on the spar separations. The right flap was
+retracted.
+
+The vertical stabilizer and rudder remained partially attached to the aft fuselage. Both
+horizontal stabilizer spars fractured near the fuselage centerline. The recovered right half of
+the horizontal stabilizer was bent downward inboard and upward outboard, and its lower
+leading edge was crushed upward.
+
+Flight control continuity was established, through overload separations, from the cockpit
+controls to the rudder, and to the elevator bellcrank in the tailcone; the pushrod from the
+
+Page 3 of 5                                                                          CEN27FA053
+This information is preliminary and subject to change.
+bellcrank to the elevator horn was fractured. Both aileron cables were overload separated near
+the control column pulleys. The elevator trim cables were continuous from the cockpit to the
+autopilot pitch trim servo and were overload separated between the servo and the trim
+actuator. The elevator trim actuator measurement corresponded to a near neutral trim setting.
+In the cockpit, the flap handle was in the up position, the landing gear handle was in the
+retracted position, and the fuel selector handle and valve were positioned to the left fuel tank.
+
+All fracture surfaces examined exhibited features consistent with overstress separation, and
+no preexisting cracks were noted.
+
+The engine and propeller were not recovered. The structure forward of the firewall, the left
+wing outboard of the wing attach fittings, the outboard portion of the right wing, the left half of
+the horizontal stabilizer, the elevators, and the remainder of both aileron control cables were
+not recovered.
+
+The investigation is reviewing the weather information displayed at the Gulfport and Mobile air
+traffic control facilities.
+
+The wreckage has been retained for further examination.
+
+
+
+
+ Aircraft and Owner/Operator Information
+ Aircraft Make:                     Cessna                      Registration:                 N29002
+
+ Model/Series:                      210L                        Aircraft Category:            Airplane
+
+ Amateur Built:
+ Operator:                          On file                     Operating Certificate(s)      None
+                                                                Held:
+ Operator Designator Code:
+ Meteorological Information and Flight Plan
+ Conditions at Accident Site:          IMC                       Condition of Light:              Day
+ Observation Facility, Elevation:      KPQL,9 ft msl             Observation Time:                14:53 Local
+ Distance from Accident Site:          12 Nautical Miles         Temperature/Dew Point:           17°C /12°C
+ Lowest Cloud Condition:                                         Wind Speed/Gusts, Direction:     7 knots / None, 350°
+ Lowest Ceiling:                       Overcast / 2300 ft AGL    Visibility:                      10 miles
+ Altimeter Setting:                    30.07 inches Hg           Type of Flight Plan Filed:       IFR
+ Departure Point:                      New Orleans, LA (NEW)     Destination:                     Fort Myers, FL (FMY)
+
+
+
+
+Page 4 of 5                                                                                              CEN27FA053
+This information is preliminary and subject to change.
+ Wreckage and Impact Information
+ Crew Injuries:                      1 Fatal                      Aircraft Damage:        Destroyed
+ Passenger Injuries:                 5 Fatal                      Aircraft Fire:          None
+ Ground Injuries:                    N/A                          Aircraft Explosion:     None
+ Total Injuries:                     6 Fatal                      Latitude, Longitude:    30.267056,-88.586111
+
+
+ Administrative Information
+ Investigator In Charge (IIC):       Lindberg, Joshua
+ Additional Participating Persons:   Peter Soileau; FAA; Jackson, MS
+                                     Ryan Roth; Textron Aviation; Wichita, KS
+                                     James Foster; Continental Aerospace Technologies; Mobile, AL
+ Investigation Class:                Class 3
+ Note:
+
+
+
+
+Page 5 of 5                                                                                               CEN27FA053
+This information is preliminary and subject to change.
+

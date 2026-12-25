@@ -149,5 +149,15 @@
   "scheduled": "2026-12-23 14:00 ET",
   "basis": "NTSB WPR26FA309 preliminary report text + figures 1-2, labelled news excerpts, DVIDS file footage; no 3D; 73.9% real footage/figs; two independent fact-check passes",
   "youtube_long": "5Dv0JaT3f0k (upload relay lc-022-long)"
+ },
+ {
+  "ep": "023",
+  "case": "Cessna 210L N29002, Part 91, New Orleans Lakefront to Page Field, lost near Pascagoula MS (Horn Island), 2026-11-24 - NTSB CEN27FA053 preliminary report (released 2026-12-17)",
+  "scheduled": "NOT scheduled: long video rejected by upload relay weekly cap (0 long per 7 days); Shorts 2 uploaded (oec5Ox7cFww, XgUGlJfsIdA), 3 TikToks scheduled 2026-12-25",
+  "basis": "NTSB CEN27FA053 prelim text + Figure 1, labelled news excerpts, DVIDS file footage; no 3D; real footage/figs share ~58%; three fact-check passes",
+  "shorts": [
+   "XgUGlJfsIdA",
+   "oec5Ox7cFww"
+  ]
  }
 ]
