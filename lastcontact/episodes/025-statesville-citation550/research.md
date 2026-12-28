@@ -1,0 +1,3 @@
+# EP025 research
+Case: Cessna 550 N257BW, Statesville Regional (SVH), 2025-12-18, 7 fatal, NTSB WPR26MA063 (prelim released 2026-01-30; status ongoing, no probable cause). Freshest-with-official-material choice: no new NTSB items for JFK/Long Beach (no reports); Ryanair 1879 foreign event; this case has full prelim (CVR timeline + GTN data), 2 NTSB briefings, B-roll, 5 photos, and strong YouTube demand (AP Way 73k views Dec 14, Contrail 24k Dec 24; one-year anniversary Dec 18). Not in used_cases.json.
+Rules applied: no names of victims/crew; right-seat passenger/relationships omitted; qualification statements attributed and "no conclusion"; fact-check agent: 23 fixes applied.

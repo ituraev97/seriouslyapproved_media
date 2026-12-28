@@ -164,5 +164,12 @@
   "case": "21 Air flight 7598 (B767 N1997A, for Amazon), Miami 2026-09-06 - NTSB DCA26MA352 prelim: SHORTS/TIKTOK ONLY re-cut (lc-024), no long",
   "episode": "024",
   "date": "2026-12-26"
+ },
+ {
+  "case": "Cessna 550 Citation N257BW, Statesville NC 2025-12-18 - NTSB WPR26MA063 prelim: long NOT published (relay weekly cap), 4 Shorts + 6 TikToks",
+  "episode": "025",
+  "date": "2026-12-28",
+  "scheduled": "Shorts 2026-12-28/29, TikToks 2026-12-28/29",
+  "basis": "NTSB preliminary report, briefings Dec 19/20 2025, B-roll"
  }
 ]

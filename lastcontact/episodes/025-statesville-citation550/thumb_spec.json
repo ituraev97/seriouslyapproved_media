@@ -1,0 +1,37 @@
+{
+ "A": {
+  "left": {
+   "img": "img/w1.jpg",
+   "cover": true,
+   "pos": "40% 50%"
+  },
+  "right": {
+   "number": "942 FT",
+   "label": "LAST RECORDED ALTITUDE"
+  },
+  "split": 0.52,
+  "tag": "NTSB",
+  "line1": "STATESVILLE CESSNA 550",
+  "line2": "9 MINUTES",
+  "line2color": "red",
+  "size1": 90,
+  "size2": 110,
+  "seal": false
+ },
+ "B": {
+  "left": {
+   "q": [
+    "WHAT WAS",
+    "THE \u201cPROBLEM\u201d?"
+   ]
+  },
+  "right": {
+   "img": "img/deb.jpg",
+   "cover": true,
+   "pos": "50% 50%"
+  },
+  "split": 0.5,
+  "tag": "NTSB",
+  "seal": false
+ }
+}
