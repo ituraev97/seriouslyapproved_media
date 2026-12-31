@@ -1,6 +1,6 @@
 # FIX FIRST — automatic health check of this channel (2026-12-31)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
-- No long video for 7 days (expected at least one every 5). Make the long video this run.
+- No long video for 8 days (expected at least one every 5). Make the long video this run.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
 
