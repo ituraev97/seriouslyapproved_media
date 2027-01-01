@@ -1,0 +1,3 @@
+# EP026 (long rebuild of the Statesville case) 
+Case: Cessna 550 N257BW, Statesville NC, 2025-12-18, NTSB WPR26MA063 (prelim; status Ongoing on 2027-01-01). Long of ep025 was never published (relay weekly cap 2026-12-28), rebuilt 2027-01-01 with the same script after a second independent fact-check (24 fixes: removed report pages showing header/operator/names, softened pilot-qualification and instrument lines, consistent time wording).
+Result: 14:47, 1440p, finalize PASS, real share (clips+photos/figs) 61.0%, clips 28.9%, cards 39%. Upload relay REJECTED the long: "weekly cap: 0 LONG per 7 days" (owner-side setting), so not published. Shorts s1/s2 via relay, 3 TikToks via Metricool (lc-fri).

@@ -1,0 +1,34 @@
+{
+ "A": {
+  "left": {
+   "img": "img/w1.jpg",
+   "cover": true,
+   "pos": "40% 50%"
+  },
+  "split": 1,
+  "tag": "NTSB",
+  "line1": "ABOUT 9 MINUTES",
+  "line2": "STATESVILLE CESSNA 550",
+  "line2color": "yellow",
+  "size1": 120,
+  "size2": 78,
+  "seal": false
+ },
+ "B": {
+  "left": {
+   "q": [
+    "WHAT HAPPENED",
+    "IN THOSE",
+    "9 MINUTES?"
+   ]
+  },
+  "right": {
+   "img": "img/deb.jpg",
+   "cover": true,
+   "pos": "50% 50%"
+  },
+  "split": 0.5,
+  "tag": "NTSB",
+  "seal": false
+ }
+}
