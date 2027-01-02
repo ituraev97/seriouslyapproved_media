@@ -1,4 +1,4 @@
-# Ideas for today — 2027-01-01
+# Ideas for today — 2027-01-02
 
 Written automatically by the analytics dashboard. Verdict: 10 Shorts за 7 дней дали 2 697 просм. при медиане 221: лучшие — Ed8MUe2dbV4 (FedEx 910, 1 246, score 5.64) и XgUGlJfsIdA («No Mayday Recorded: 35 Seconds», 1 066, 4.82), но серия Miami 767 (tbcHtIHH4-g 66, uCiE39uZUO0 104, LChW 119) и «No probable cause yet» (7BBf5SBCQEU 32) — ниже медианы.
 
