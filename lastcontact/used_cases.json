@@ -177,5 +177,11 @@
   "episode": "026",
   "date": "2027-01-01",
   "basis": "NTSB preliminary report, briefings, B-roll, 2 fact-check passes"
+ },
+ {
+  "case": "NTSB UPDATE: ROTOR Act signed (NTSB statement 2026-12-31) + DCA midair collision NTSB AIR-26-02 - Shorts/TikTok scripts prepared, NOT published (voice+footage relays offline)",
+  "episode": "027",
+  "date": "2027-01-02",
+  "basis": "NTSB statements Dec 17 and Dec 31 2026, final report AIR-26-02; 21 fact-check fixes applied; see episodes/027-rotor-act-shorts/NEXT.md"
  }
 ]

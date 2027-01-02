@@ -1,0 +1,4 @@
+# lc-027 status (2027-01-02 run): scripts fact-checked (21 FIX applied), cards + plans ready; NOT built/published.
+Blocked: TTS relay (RUN lc-027, voice lc, spec.json) and footage relay (RUN lc-027-fx, clips.json) stayed `pending` for 70+ min; relay server apparently offline. No Kokoro fallback (owner rule). Long: upload relay weekly cap 0 LONG/7 days -> no long.
+Next run: `python3 tools/cinema/tts_client.py status lc-027 --creds /tmp/drive_creds.json`; if ready: `tts_client.py wait lc-027 <work>/tts` (files tts/<k>/<k>_NN.wav) + `footage_client.py wait lc-027-fx <work>/relay`; copy scripts.py cards.py plans.py build.py run_all.py to the work dir, `python3 cards.py`, `python3 run_all.py`, qa_gate each output, upload Shorts via upload_client (meta like episode 024 meta_gen.py), TikToks t1-t6 via Metricool.
+Do NOT edit script text after the voice order (mixed voices).
